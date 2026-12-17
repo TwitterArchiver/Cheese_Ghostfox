@@ -1,0 +1,416 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124061711208722433"
+      ],
+      "media_source_tweet_id": [
+        "2124061720952049856"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "description": "Nature",
+          "id": "1103294729079349250",
+          "name": "Nature"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Nature",
+          "id": "1103294729079349250",
+          "name": "Nature"
+        }
+      }
+    ],
+    "conversation_id": "2124170376192413891",
+    "created_at": "2026-11-21T15:57:37.000Z",
+    "display_text_range": [
+      0,
+      90
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T16:57:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124170376192413891"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1934838538169929733",
+          "start": 3,
+          "username": "jiangdongx6"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/71x0JDWdow",
+          "end": 90,
+          "expanded_url": "https://x.com/jiangdongx6/status/2124061720952049856/photo/1",
+          "media_key": "3_2124061711208722433",
+          "start": 67,
+          "url": "https://t.co/71x0JDWdow"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124170376192413891",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2124061711208722433"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 32
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124061720952049856",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @jiangdongx6: 这不是经济账，这是认知账，80，90这两代的父辈基本没有外形/颜值很重要这个认知，自然不会花这笔钱 https://t.co/71x0JDWdow"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1316,
+        "media_key": "3_2124061711208722433",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXou32GasAEWfXJ.jpg",
+        "width": 1290
+      },
+      {
+        "height": 898,
+        "media_key": "3_2124061711217078272",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXou32IaMAAjnKc.jpg",
+        "width": 1290
+      },
+      {
+        "height": 771,
+        "media_key": "3_2124061711464591360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXou33Da8AAuACF.jpg",
+        "width": 1290
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124061711208722433"
+          ],
+          "media_source_tweet_id": [
+            "2124061720952049856"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Nature",
+              "id": "1103294729079349250",
+              "name": "Nature"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Nature",
+              "id": "1103294729079349250",
+              "name": "Nature"
+            }
+          }
+        ],
+        "conversation_id": "2124170376192413891",
+        "created_at": "2026-11-21T15:57:37.000Z",
+        "display_text_range": [
+          0,
+          90
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T16:57:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124170376192413891"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1934838538169929733",
+              "start": 3,
+              "username": "jiangdongx6"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/71x0JDWdow",
+              "end": 90,
+              "expanded_url": "https://x.com/jiangdongx6/status/2124061720952049856/photo/1",
+              "media_key": "3_2124061711208722433",
+              "start": 67,
+              "url": "https://t.co/71x0JDWdow"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124170376192413891",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124061711208722433"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 32
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124061720952049856",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @jiangdongx6: 这不是经济账，这是认知账，80，90这两代的父辈基本没有外形/颜值很重要这个认知，自然不会花这笔钱 https://t.co/71x0JDWdow"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124061711208722433",
+            "3_2124061711217078272",
+            "3_2124061711464591360"
+          ]
+        },
+        "author_id": "1934838538169929733",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Nature",
+              "id": "1103294729079349250",
+              "name": "Nature"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Nature",
+              "id": "1103294729079349250",
+              "name": "Nature"
+            }
+          }
+        ],
+        "conversation_id": "2124061720952049856",
+        "created_at": "2026-11-21T08:45:52.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T09:45:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124061720952049856"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/71x0JDWdow",
+              "end": 73,
+              "expanded_url": "https://x.com/jiangdongx6/status/2124061720952049856/photo/1",
+              "media_key": "3_2124061711208722433",
+              "start": 50,
+              "url": "https://t.co/71x0JDWdow"
+            },
+            {
+              "display_url": "pic.x.com/71x0JDWdow",
+              "end": 73,
+              "expanded_url": "https://x.com/jiangdongx6/status/2124061720952049856/photo/2",
+              "media_key": "3_2124061711217078272",
+              "start": 50,
+              "url": "https://t.co/71x0JDWdow"
+            },
+            {
+              "display_url": "pic.x.com/71x0JDWdow",
+              "end": 73,
+              "expanded_url": "https://x.com/jiangdongx6/status/2124061720952049856/photo/3",
+              "media_key": "3_2124061711464591360",
+              "start": 50,
+              "url": "https://t.co/71x0JDWdow"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124061720952049856",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124061711208722433"
+          },
+          {
+            "media_key": "3_2124061711217078272"
+          },
+          {
+            "media_key": "3_2124061711464591360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 163,
+          "impression_count": 49290,
+          "like_count": 370,
+          "quote_count": 1,
+          "reply_count": 25,
+          "retweet_count": 32
+        },
+        "reply_settings": "everyone",
+        "text": "这不是经济账，这是认知账，80，90这两代的父辈基本没有外形/颜值很重要这个认知，自然不会花这笔钱 https://t.co/71x0JDWdow"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "afdian.com/a/KiriakigawaN…",
+                "end": 23,
+                "expanded_url": "https://afdian.com/a/KiriakigawaNozomi",
+                "start": 0,
+                "url": "https://t.co/B6FMQpNXft"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2124170376192413891",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1937,
+          "following_count": 1589,
+          "like_count": 30870,
+          "listed_count": 5,
+          "media_count": 961,
+          "tweet_count": 8748
+        },
+        "url": "https://t.co/B6FMQpNXft",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T05:00:45.000Z",
+        "description": "新手入门｜成长记录｜日常杂谈\n分享一些经验，也记录一些想法\n一起交流，一起成长",
+        "id": "1934838538169929733",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2124170348652564812",
+        "name": "我思故我在",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934838538169929733/1792986659",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109331436679647232/tIOeIniw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2610,
+          "following_count": 2031,
+          "like_count": 15000,
+          "listed_count": 4,
+          "media_count": 117,
+          "tweet_count": 13811
+        },
+        "url": "",
+        "username": "jiangdongx6",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

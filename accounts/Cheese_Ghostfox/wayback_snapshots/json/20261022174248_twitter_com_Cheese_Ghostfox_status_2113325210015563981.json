@@ -1,0 +1,354 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2113325201048154112"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2113325210015563981",
+    "created_at": "2026-10-22T17:42:48.000Z",
+    "display_text_range": [
+      0,
+      6
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T18:42:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113325210015563981"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/cy115VsWxE",
+          "end": 30,
+          "expanded_url": "https://x.com/Cheese_Ghostfox/status/2113325210015563981/photo/1",
+          "media_key": "3_2113325201048154112",
+          "start": 7,
+          "url": "https://t.co/cy115VsWxE"
+        },
+        {
+          "display_url": "x.com/zane_os/status…",
+          "end": 54,
+          "expanded_url": "https://twitter.com/zane_os/status/2113284181501542530",
+          "start": 31,
+          "url": "https://t.co/HkPhgzLA7W"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113325210015563981",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2113325201048154112"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113284181501542530",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "与神对话☝😋 https://t.co/cy115VsWxE https://t.co/HkPhgzLA7W"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2400,
+        "media_key": "3_2113325201048154112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVQKEs9bMAAAep4.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1952,
+        "media_key": "3_2113284163453566977",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVPkwAAbwAEGG0c.jpg",
+        "width": 1825
+      },
+      {
+        "height": 2599,
+        "media_key": "3_2113284171439468544",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVPkwdwa8AATWwk.jpg",
+        "width": 1824
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113325201048154112"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2113325210015563981",
+        "created_at": "2026-10-22T17:42:48.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T18:42:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113325210015563981"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/cy115VsWxE",
+              "end": 30,
+              "expanded_url": "https://x.com/Cheese_Ghostfox/status/2113325210015563981/photo/1",
+              "media_key": "3_2113325201048154112",
+              "start": 7,
+              "url": "https://t.co/cy115VsWxE"
+            },
+            {
+              "display_url": "x.com/zane_os/status…",
+              "end": 54,
+              "expanded_url": "https://twitter.com/zane_os/status/2113284181501542530",
+              "start": 31,
+              "url": "https://t.co/HkPhgzLA7W"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113325210015563981",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113325201048154112"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113284181501542530",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "与神对话☝😋 https://t.co/cy115VsWxE https://t.co/HkPhgzLA7W"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113284163453566977",
+            "3_2113284171439468544"
+          ]
+        },
+        "author_id": "1788530078412132352",
+        "conversation_id": "2113284181501542530",
+        "created_at": "2026-10-22T14:59:46.000Z",
+        "display_text_range": [
+          0,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T15:59:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113284181501542530"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/UiGgC1xfOx",
+              "end": 87,
+              "expanded_url": "https://x.com/zane_os/status/2113284181501542530/photo/1",
+              "media_key": "3_2113284163453566977",
+              "start": 64,
+              "url": "https://t.co/UiGgC1xfOx"
+            },
+            {
+              "display_url": "pic.x.com/UiGgC1xfOx",
+              "end": 87,
+              "expanded_url": "https://x.com/zane_os/status/2113284181501542530/photo/1",
+              "media_key": "3_2113284171439468544",
+              "start": 64,
+              "url": "https://t.co/UiGgC1xfOx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113284181501542530",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113284163453566977"
+          },
+          {
+            "media_key": "3_2113284171439468544"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1769,
+          "like_count": 22,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "现在只需要和Gemini 4 Argon 打一声招呼\n\n就可以Pro用户消耗7%的五小时额度\n\n谁敢让Argon背乘法口诀表😱 https://t.co/UiGgC1xfOx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/CheeseGhostfox",
+                "end": 23,
+                "expanded_url": "https://github.com/CheeseGhostfox",
+                "start": 0,
+                "url": "https://t.co/COn8ugIjyQ"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2113325210015563981",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1901,
+          "following_count": 1551,
+          "like_count": 28068,
+          "listed_count": 6,
+          "media_count": 915,
+          "tweet_count": 8378
+        },
+        "url": "https://t.co/COn8ugIjyQ",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2008452174083485698/WaDlss-k_bigger.jpg",
+          "description": "KITE AI ✈️ Money20/20 USA🇺🇸",
+          "url": "https://twitter.com/GoKiteAI",
+          "user_id": [
+            "1841881477371592704"
+          ]
+        },
+        "created_at": "2024-05-09T11:23:03.000Z",
+        "description": "你好，我是Zane!\n喜欢体验各种AI大模型和开发工具\n平常会发一些AI和Web3的新闻\n主要研究方向为TelegramBot生态开发",
+        "id": "1788530078412132352",
+        "is_identity_verified": false,
+        "location": "Tokyo",
+        "most_recent_tweet_id": "2113321073030914429",
+        "name": "Zane",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788530078412132352/1759422876",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1805084052514594816/LDNa5TLe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2055,
+          "following_count": 590,
+          "like_count": 8922,
+          "listed_count": 5,
+          "media_count": 559,
+          "tweet_count": 5058
+        },
+        "url": "",
+        "username": "zane_os",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

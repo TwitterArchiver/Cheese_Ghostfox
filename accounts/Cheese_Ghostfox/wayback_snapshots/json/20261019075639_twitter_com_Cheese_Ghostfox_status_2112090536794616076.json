@@ -1,0 +1,300 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111451993378312193"
+      ],
+      "media_source_tweet_id": [
+        "2111451996817682580"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "conversation_id": "2112090536794616076",
+    "created_at": "2026-10-19T07:56:39.000Z",
+    "display_text_range": [
+      0,
+      57
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T08:56:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112090536794616076"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1827289579805892608",
+          "start": 3,
+          "username": "Japan_speaker"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/6HkziYfKek",
+          "end": 57,
+          "expanded_url": "https://x.com/Japan_speaker/status/2111451996817682580/photo/1",
+          "media_key": "3_2111451993378312193",
+          "start": 34,
+          "url": "https://t.co/6HkziYfKek"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112090536794616076",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2111451993378312193"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 123
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111451996817682580",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Japan_speaker: ここだけ描きたかっただけの話 https://t.co/6HkziYfKek"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 800,
+        "media_key": "3_2111451993378312193",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU1iZqma0AEtv1S.jpg",
+        "width": 600
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111451993378312193"
+          ],
+          "media_source_tweet_id": [
+            "2111451996817682580"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "conversation_id": "2112090536794616076",
+        "created_at": "2026-10-19T07:56:39.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T08:56:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112090536794616076"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1827289579805892608",
+              "start": 3,
+              "username": "Japan_speaker"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/6HkziYfKek",
+              "end": 57,
+              "expanded_url": "https://x.com/Japan_speaker/status/2111451996817682580/photo/1",
+              "media_key": "3_2111451993378312193",
+              "start": 34,
+              "url": "https://t.co/6HkziYfKek"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112090536794616076",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2111451993378312193"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 123
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111451996817682580",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Japan_speaker: ここだけ描きたかっただけの話 https://t.co/6HkziYfKek"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111451993378312193"
+          ]
+        },
+        "author_id": "1827289579805892608",
+        "conversation_id": "2111451996817682580",
+        "created_at": "2026-10-17T13:39:19.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T14:39:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111451996817682580"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/6HkziYfKek",
+              "end": 38,
+              "expanded_url": "https://x.com/Japan_speaker/status/2111451996817682580/photo/1",
+              "media_key": "3_2111451993378312193",
+              "start": 15,
+              "url": "https://t.co/6HkziYfKek"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111451996817682580",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2111451993378312193"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 448,
+          "impression_count": 20238,
+          "like_count": 3516,
+          "quote_count": 5,
+          "reply_count": 7,
+          "retweet_count": 123
+        },
+        "reply_settings": "everyone",
+        "text": "ここだけ描きたかっただけの話 https://t.co/6HkziYfKek"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/CheeseGhostfox",
+                "end": 23,
+                "expanded_url": "https://github.com/CheeseGhostfox",
+                "start": 0,
+                "url": "https://t.co/COn8ugIjyQ"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2112090536794616076",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1858,
+          "following_count": 1544,
+          "like_count": 27665,
+          "listed_count": 6,
+          "media_count": 910,
+          "tweet_count": 8301
+        },
+        "url": "https://t.co/COn8ugIjyQ",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-24T10:19:35.000Z",
+        "description": "20↓大学生\n絵は初心者です🔰\n僕の居場所を探しています。",
+        "id": "1827289579805892608",
+        "is_identity_verified": false,
+        "location": "僕はまだあの頃に取り残されたまま",
+        "most_recent_tweet_id": "2111795469626073167",
+        "name": "見てます",
+        "pinned_tweet_id": "2103838361584873920",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1827289579805892608/1791736142",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110256727925141504/bW47wXmJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 142,
+          "following_count": 67,
+          "like_count": 2040,
+          "listed_count": 2,
+          "media_count": 26,
+          "tweet_count": 87
+        },
+        "url": "",
+        "username": "Japan_speaker",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

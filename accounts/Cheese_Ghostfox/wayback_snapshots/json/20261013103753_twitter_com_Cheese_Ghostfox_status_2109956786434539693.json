@@ -1,0 +1,552 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109902215146319872"
+      ],
+      "media_source_tweet_id": [
+        "2109902219734892891"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1721576765879980032",
+          "name": "Grok Ai"
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1721576765879980032",
+          "name": "Grok Ai"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      }
+    ],
+    "conversation_id": "2109956786434539693",
+    "created_at": "2026-10-13T10:37:53.000Z",
+    "display_text_range": [
+      0,
+      72
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T11:37:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109956786434539693"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2091491509048893442",
+          "start": 3,
+          "username": "RoinexRL"
+        },
+        {
+          "end": 25,
+          "id": "1118496075587809283",
+          "start": 14,
+          "username": "ARGONAUTT3"
+        },
+        {
+          "end": 35,
+          "id": "1777134033584979968",
+          "start": 26,
+          "username": "FrenFox_"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/RF5uB3828I",
+          "end": 72,
+          "expanded_url": "https://x.com/RoinexRL/status/2109902219734892891/photo/1",
+          "media_key": "3_2109902215146319872",
+          "start": 49,
+          "url": "https://t.co/RF5uB3828I"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109956786434539693",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2109902215146319872"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109902219734892891",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @RoinexRL: @ARGONAUTT3 @FrenFox_ Grokによる必死の抵抗 https://t.co/RF5uB3828I"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 506,
+        "media_key": "3_2109902215146319872",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUfg4sybMAAlUAU.jpg",
+        "width": 750
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109902215146319872"
+          ],
+          "media_source_tweet_id": [
+            "2109902219734892891"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2109956786434539693",
+        "created_at": "2026-10-13T10:37:53.000Z",
+        "display_text_range": [
+          0,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T11:37:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109956786434539693"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2091491509048893442",
+              "start": 3,
+              "username": "RoinexRL"
+            },
+            {
+              "end": 25,
+              "id": "1118496075587809283",
+              "start": 14,
+              "username": "ARGONAUTT3"
+            },
+            {
+              "end": 35,
+              "id": "1777134033584979968",
+              "start": 26,
+              "username": "FrenFox_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/RF5uB3828I",
+              "end": 72,
+              "expanded_url": "https://x.com/RoinexRL/status/2109902219734892891/photo/1",
+              "media_key": "3_2109902215146319872",
+              "start": 49,
+              "url": "https://t.co/RF5uB3828I"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109956786434539693",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2109902215146319872"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109902219734892891",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @RoinexRL: @ARGONAUTT3 @FrenFox_ Grokによる必死の抵抗 https://t.co/RF5uB3828I"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109902215146319872"
+          ]
+        },
+        "author_id": "2091491509048893442",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2109472096233640267",
+        "created_at": "2026-10-13T07:01:03.000Z",
+        "display_text_range": [
+          22,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T08:01:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109902219734892891"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1118496075587809283",
+              "start": 0,
+              "username": "ARGONAUTT3"
+            },
+            {
+              "end": 21,
+              "id": "1777134033584979968",
+              "start": 12,
+              "username": "FrenFox_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/RF5uB3828I",
+              "end": 58,
+              "expanded_url": "https://x.com/RoinexRL/status/2109902219734892891/photo/1",
+              "media_key": "3_2109902215146319872",
+              "start": 35,
+              "url": "https://t.co/RF5uB3828I"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109902219734892891",
+        "in_reply_to_user_id": "1118496075587809283",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2109902215146319872"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 32811,
+          "like_count": 249,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109526145721139666",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ARGONAUTT3 @FrenFox_ Grokによる必死の抵抗 https://t.co/RF5uB3828I"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/CheeseGhostfox",
+                "end": 23,
+                "expanded_url": "https://github.com/CheeseGhostfox",
+                "start": 0,
+                "url": "https://t.co/COn8ugIjyQ"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2109956786434539693",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1857,
+          "following_count": 1547,
+          "like_count": 27173,
+          "listed_count": 6,
+          "media_count": 895,
+          "tweet_count": 8187
+        },
+        "url": "https://t.co/COn8ugIjyQ",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-23T11:43:54.000Z",
+        "description": "ロケットリーグエンジョイ勢！\nランクはやりません",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@roinexrl?si=_…",
+                "end": 23,
+                "expanded_url": "https://youtube.com/@roinexrl?si=_wMFTnY2YUnLxS3y",
+                "start": 0,
+                "url": "https://t.co/5BCxxOfP1n"
+              }
+            ]
+          }
+        },
+        "id": "2091491509048893442",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109929322702328039",
+        "name": "Roinex",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2091491509048893442/1790036810",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091491821323165696/mrJzshcs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 41,
+          "following_count": 411,
+          "like_count": 5191,
+          "listed_count": 0,
+          "media_count": 38,
+          "tweet_count": 501
+        },
+        "url": "https://t.co/5BCxxOfP1n",
+        "username": "RoinexRL",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-04-17T12:46:59.000Z",
+        "description": "人类命运共同体",
+        "id": "1118496075587809283",
+        "is_identity_verified": false,
+        "location": "𝙄𝙇𝙍𝙎 🌔",
+        "most_recent_tweet_id": "2109956272296722591",
+        "name": "ARGONAUTT",
+        "pinned_tweet_id": "2109919238744068266",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1118496075587809283/1697178888",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1712649381206536192/yF2hfp6w_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 155,
+          "following_count": 1139,
+          "like_count": 1620,
+          "listed_count": 1,
+          "media_count": 35,
+          "tweet_count": 770
+        },
+        "url": "",
+        "username": "ARGONAUTT3",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-04-08T00:39:49.000Z",
+        "description": "Transformer Lesbian Man 🏳️‍⚧️",
+        "id": "1777134033584979968",
+        "is_identity_verified": false,
+        "location": "Quito",
+        "most_recent_tweet_id": "2109907092442083453",
+        "name": "Fren 🏳️‍⚧️",
+        "pinned_tweet_id": "2084455643550007462",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1777134033584979968/1763682960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1991656479338745856/Qqe5JaFh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 525,
+          "following_count": 3798,
+          "like_count": 98045,
+          "listed_count": 2,
+          "media_count": 594,
+          "tweet_count": 24756
+        },
+        "url": "",
+        "username": "FrenFox_",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

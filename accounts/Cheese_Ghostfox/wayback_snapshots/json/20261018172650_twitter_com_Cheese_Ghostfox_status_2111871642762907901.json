@@ -1,0 +1,313 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111470568587608064"
+      ],
+      "media_source_tweet_id": [
+        "2111470600493641981"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "conversation_id": "2111871642762907901",
+    "created_at": "2026-10-18T17:26:50.000Z",
+    "display_text_range": [
+      0,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T18:26:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111871642762907901"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "815008467031179264",
+          "start": 3,
+          "username": "SuzunamiRei"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/EbDyBenTHX",
+          "end": 49,
+          "expanded_url": "https://x.com/SuzunamiRei/status/2111470600493641981/photo/1",
+          "media_key": "3_2111470568587608064",
+          "start": 26,
+          "url": "https://t.co/EbDyBenTHX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111871642762907901",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2111470568587608064"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 10
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111470600493641981",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @SuzunamiRei: 我逐渐理解一切！ https://t.co/EbDyBenTHX"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1492,
+        "media_key": "3_2111470568587608064",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU1zS4pbQAAu6M2.jpg",
+        "width": 1054
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111470568587608064"
+          ],
+          "media_source_tweet_id": [
+            "2111470600493641981"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "conversation_id": "2111871642762907901",
+        "created_at": "2026-10-18T17:26:50.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T18:26:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111871642762907901"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "815008467031179264",
+              "start": 3,
+              "username": "SuzunamiRei"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/EbDyBenTHX",
+              "end": 49,
+              "expanded_url": "https://x.com/SuzunamiRei/status/2111470600493641981/photo/1",
+              "media_key": "3_2111470568587608064",
+              "start": 26,
+              "url": "https://t.co/EbDyBenTHX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111871642762907901",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2111470568587608064"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 10
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111470600493641981",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @SuzunamiRei: 我逐渐理解一切！ https://t.co/EbDyBenTHX"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111470568587608064"
+          ]
+        },
+        "author_id": "815008467031179264",
+        "conversation_id": "2111470600493641981",
+        "created_at": "2026-10-17T14:53:15.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T15:53:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111470600493641981"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/EbDyBenTHX",
+              "end": 32,
+              "expanded_url": "https://x.com/SuzunamiRei/status/2111470600493641981/photo/1",
+              "media_key": "3_2111470568587608064",
+              "start": 9,
+              "url": "https://t.co/EbDyBenTHX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111470600493641981",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2111470568587608064"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 10,
+          "impression_count": 1850,
+          "like_count": 39,
+          "quote_count": 2,
+          "reply_count": 3,
+          "retweet_count": 10
+        },
+        "reply_settings": "everyone",
+        "text": "我逐渐理解一切！ https://t.co/EbDyBenTHX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/CheeseGhostfox",
+                "end": 23,
+                "expanded_url": "https://github.com/CheeseGhostfox",
+                "start": 0,
+                "url": "https://t.co/COn8ugIjyQ"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2111871642762907901",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1860,
+          "following_count": 1545,
+          "like_count": 27597,
+          "listed_count": 6,
+          "media_count": 907,
+          "tweet_count": 8277
+        },
+        "url": "https://t.co/COn8ugIjyQ",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-12-31T01:35:35.000Z",
+        "description": "=铃/灵 | \n称谪仙瑶宫难留🌙 | \n梦想是给家产写出镇圈神文！！",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.rei.rs",
+                "end": 23,
+                "expanded_url": "https://blog.rei.rs",
+                "start": 0,
+                "url": "https://t.co/Fs2d0c5jFi"
+              }
+            ]
+          }
+        },
+        "id": "815008467031179264",
+        "is_identity_verified": false,
+        "location": "Somewhere in the sea of LCL",
+        "most_recent_tweet_id": "2111861148912103708",
+        "name": "鈴波 靈",
+        "pinned_tweet_id": "2091908289282146308",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/815008467031179264/1773763699",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2066553160865550336/ixB95tcc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 240,
+          "following_count": 392,
+          "like_count": 4998,
+          "listed_count": 0,
+          "media_count": 119,
+          "tweet_count": 3839
+        },
+        "url": "https://t.co/Fs2d0c5jFi",
+        "username": "SuzunamiRei",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

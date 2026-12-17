@@ -1,0 +1,693 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2115491899519680512"
+      ],
+      "media_source_tweet_id": [
+        "2115491918192718004"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596752842752",
+          "name": "Services"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026378521",
+          "name": "Google "
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1395474411180892160",
+          "name": "Google brand conversation"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10026378521",
+          "name": "Google "
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1436053202835689485",
+          "name": "Events"
+        }
+      }
+    ],
+    "conversation_id": "2115505999205527683",
+    "created_at": "2026-10-28T18:08:29.000Z",
+    "display_text_range": [
+      0,
+      82
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T19:08:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115505999205527683"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1737314141126148096",
+          "start": 3,
+          "username": "CryptoJobOrg"
+        },
+        {
+          "end": 25,
+          "id": "20536157",
+          "start": 18,
+          "username": "Google"
+        },
+        {
+          "end": 42,
+          "id": "1743487864934162432",
+          "start": 26,
+          "username": "ArtificialAnlys"
+        },
+        {
+          "end": 58,
+          "id": "4783690002",
+          "start": 43,
+          "username": "GoogleDeepMind"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/SYKhbC4UX2",
+          "end": 82,
+          "expanded_url": "https://x.com/CryptoJobOrg/status/2115491918192718004/photo/1",
+          "media_key": "3_2115491899519680512",
+          "start": 59,
+          "url": "https://t.co/SYKhbC4UX2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115505999205527683",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2115491899519680512"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115491918192718004",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @CryptoJobOrg: @Google @ArtificialAnlys @GoogleDeepMind https://t.co/SYKhbC4UX2"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1206,
+        "media_key": "3_2115491899519680512",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVu8rJwWQAAf5pi.jpg",
+        "width": 1305
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115491899519680512"
+          ],
+          "media_source_tweet_id": [
+            "2115491918192718004"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1395474411180892160",
+              "name": "Google brand conversation"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          }
+        ],
+        "conversation_id": "2115505999205527683",
+        "created_at": "2026-10-28T18:08:29.000Z",
+        "display_text_range": [
+          0,
+          82
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T19:08:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115505999205527683"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1737314141126148096",
+              "start": 3,
+              "username": "CryptoJobOrg"
+            },
+            {
+              "end": 25,
+              "id": "20536157",
+              "start": 18,
+              "username": "Google"
+            },
+            {
+              "end": 42,
+              "id": "1743487864934162432",
+              "start": 26,
+              "username": "ArtificialAnlys"
+            },
+            {
+              "end": 58,
+              "id": "4783690002",
+              "start": 43,
+              "username": "GoogleDeepMind"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/SYKhbC4UX2",
+              "end": 82,
+              "expanded_url": "https://x.com/CryptoJobOrg/status/2115491918192718004/photo/1",
+              "media_key": "3_2115491899519680512",
+              "start": 59,
+              "url": "https://t.co/SYKhbC4UX2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115505999205527683",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2115491899519680512"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115491918192718004",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @CryptoJobOrg: @Google @ArtificialAnlys @GoogleDeepMind https://t.co/SYKhbC4UX2"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115491899519680512"
+          ]
+        },
+        "author_id": "1737314141126148096",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1395474411180892160",
+              "name": "Google brand conversation"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          }
+        ],
+        "conversation_id": "2115489522603466766",
+        "created_at": "2026-10-28T17:12:31.000Z",
+        "display_text_range": [
+          40,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T18:12:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115491918192718004"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "20536157",
+              "start": 0,
+              "username": "Google"
+            },
+            {
+              "end": 24,
+              "id": "1743487864934162432",
+              "start": 8,
+              "username": "ArtificialAnlys"
+            },
+            {
+              "end": 40,
+              "id": "4783690002",
+              "start": 25,
+              "username": "GoogleDeepMind"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/SYKhbC4UX2",
+              "end": 64,
+              "expanded_url": "https://x.com/CryptoJobOrg/status/2115491918192718004/photo/1",
+              "media_key": "3_2115491899519680512",
+              "start": 41,
+              "url": "https://t.co/SYKhbC4UX2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115491918192718004",
+        "in_reply_to_user_id": "20536157",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2115491899519680512"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 3211,
+          "like_count": 28,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115489522603466766",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Google @ArtificialAnlys @GoogleDeepMind https://t.co/SYKhbC4UX2"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/CheeseGhostfox",
+                "end": 23,
+                "expanded_url": "https://github.com/CheeseGhostfox",
+                "start": 0,
+                "url": "https://t.co/COn8ugIjyQ"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2115505999205527683",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1905,
+          "following_count": 1562,
+          "like_count": 28486,
+          "listed_count": 6,
+          "media_count": 918,
+          "tweet_count": 8453
+        },
+        "url": "https://t.co/COn8ugIjyQ",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-20T03:29:20.000Z",
+        "description": "Why settle for a trash salary when you can 3x it in a web3 job.\nGet Hired. FAST! https://t.co/hKnpjn3DeA",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "CryptoJob.org",
+                "end": 104,
+                "expanded_url": "http://CryptoJob.org",
+                "start": 81,
+                "url": "https://t.co/hKnpjn3DeA"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "cryptojob.org",
+                "end": 23,
+                "expanded_url": "https://cryptojob.org",
+                "start": 0,
+                "url": "https://t.co/nKaz3Rj1l5"
+              }
+            ]
+          }
+        },
+        "id": "1737314141126148096",
+        "is_identity_verified": false,
+        "location": "Expat in S.E.A",
+        "most_recent_tweet_id": "2115505854728560663",
+        "name": "CryptoJob.org",
+        "pinned_tweet_id": "2091458134195728623",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1737314141126148096/1791976731",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091116367294693377/ASox453q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9469,
+          "following_count": 142,
+          "like_count": 257,
+          "listed_count": 34,
+          "media_count": 341,
+          "tweet_count": 1315
+        },
+        "url": "https://t.co/nKaz3Rj1l5",
+        "username": "CryptoJobOrg",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-02-10T19:14:39.000Z",
+        "description": "Here to help.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.google/newsletter-sub…",
+                "end": 23,
+                "expanded_url": "https://blog.google/newsletter-subscribe/",
+                "start": 0,
+                "url": "https://t.co/RS3iU87BGe"
+              }
+            ]
+          }
+        },
+        "id": "20536157",
+        "is_identity_verified": false,
+        "location": "Mountain View, CA",
+        "most_recent_tweet_id": "2115497841993114044",
+        "name": "Google",
+        "pinned_tweet_id": "2115489522603466766",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/20536157/1780004508",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042749771337564160/AgOFPEL3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 31902836,
+          "following_count": 299,
+          "like_count": 5611,
+          "listed_count": 89918,
+          "media_count": 38336,
+          "tweet_count": 251976
+        },
+        "url": "https://t.co/RS3iU87BGe",
+        "username": "Google",
+        "verified": true,
+        "verified_type": "business"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-06T04:21:21.000Z",
+        "description": "Independent analysis of AI",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "artificialanalysis.ai",
+                "end": 23,
+                "expanded_url": "http://artificialanalysis.ai/",
+                "start": 0,
+                "url": "https://t.co/hEm5Kv0ktE"
+              }
+            ]
+          }
+        },
+        "id": "1743487864934162432",
+        "is_identity_verified": true,
+        "location": "San Francisco",
+        "most_recent_tweet_id": "2115495794132586843",
+        "name": "Artificial Analysis",
+        "pinned_tweet_id": "1809670091778207901",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1743487864934162432/1775781574",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042402069320290304/A8C1lP07_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 168795,
+          "following_count": 688,
+          "like_count": 2799,
+          "listed_count": 2510,
+          "media_count": 2756,
+          "tweet_count": 3889
+        },
+        "url": "https://t.co/hEm5Kv0ktE",
+        "username": "ArtificialAnlys",
+        "verified": true,
+        "verified_type": "business"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-01-19T13:46:08.000Z",
+        "description": "The engine room of @Google. Building AI safely and responsibly to solve the world’s most complex problems. Join us: https://t.co/jUHQA27iBL",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 26,
+                "start": 19,
+                "username": "Google"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "deepmind.google/careers/",
+                "end": 139,
+                "expanded_url": "https://deepmind.google/careers/",
+                "start": 116,
+                "url": "https://t.co/jUHQA27iBL"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "deepmind.google",
+                "end": 23,
+                "expanded_url": "http://deepmind.google",
+                "start": 0,
+                "url": "https://t.co/uR24kkWGVv"
+              }
+            ]
+          }
+        },
+        "id": "4783690002",
+        "is_identity_verified": false,
+        "location": "London, UK",
+        "most_recent_tweet_id": "2115489359415890211",
+        "name": "Google DeepMind",
+        "pinned_tweet_id": "2115114028338962672",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/4783690002/1782818125",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1695024885070737408/-M-HSH5P_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1589688,
+          "following_count": 267,
+          "like_count": 2936,
+          "listed_count": 18687,
+          "media_count": 1997,
+          "tweet_count": 4608
+        },
+        "url": "https://t.co/uR24kkWGVv",
+        "username": "GoogleDeepMind",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

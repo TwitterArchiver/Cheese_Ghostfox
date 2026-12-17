@@ -1,0 +1,338 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2125489587934068736"
+      ],
+      "media_source_tweet_id": [
+        "2125491800374907137"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "conversation_id": "2125516289292828940",
+    "created_at": "2026-11-25T09:05:48.000Z",
+    "display_text_range": [
+      0,
+      119
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T10:05:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125516289292828940"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1838251760043032576",
+          "start": 3,
+          "username": "masamune_sakaki"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/0iKWeVjoXa",
+          "end": 119,
+          "expanded_url": "https://x.com/masamune_sakaki/status/2125491800374907137/video/1",
+          "media_key": "13_2125489587934068736",
+          "start": 96,
+          "url": "https://t.co/0iKWeVjoXa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125516289292828940",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2125489587934068736"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 21
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125491800374907137",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @masamune_sakaki: いや…プログラムのトレス動画に「手描きを偽装する気か」「人間はそんな描き方しない」って、文句が多いので、人間っぽく描かせた改良版を公開しておくね。… https://t.co/0iKWeVjoXa"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 150625,
+        "height": 720,
+        "media_key": "13_2125489587934068736",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2125489587934068736/img/1clM7wvn-Z29cRu6.jpg",
+        "public_metrics": {
+          "view_count": 4032
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125489587934068736/vid/avc1/480x270/aYB708wC7Cg2w0Gj.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125489587934068736/vid/avc1/640x360/K5UItxqA4BMt9zXo.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125489587934068736/vid/avc1/1280x720/cwvpRUsfFXCvr1aR.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2125489587934068736/pl/RXql-D6irPsdd2pq.m3u8?v=cfc"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2125489587934068736"
+          ],
+          "media_source_tweet_id": [
+            "2125491800374907137"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "conversation_id": "2125516289292828940",
+        "created_at": "2026-11-25T09:05:48.000Z",
+        "display_text_range": [
+          0,
+          119
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T10:05:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125516289292828940"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1838251760043032576",
+              "start": 3,
+              "username": "masamune_sakaki"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/0iKWeVjoXa",
+              "end": 119,
+              "expanded_url": "https://x.com/masamune_sakaki/status/2125491800374907137/video/1",
+              "media_key": "13_2125489587934068736",
+              "start": 96,
+              "url": "https://t.co/0iKWeVjoXa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125516289292828940",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2125489587934068736"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 21
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125491800374907137",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @masamune_sakaki: いや…プログラムのトレス動画に「手描きを偽装する気か」「人間はそんな描き方しない」って、文句が多いので、人間っぽく描かせた改良版を公開しておくね。… https://t.co/0iKWeVjoXa"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2125489587934068736"
+          ]
+        },
+        "author_id": "1838251760043032576",
+        "conversation_id": "2125491800374907137",
+        "created_at": "2026-11-25T07:28:29.000Z",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T08:28:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125491800374907137"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/0iKWeVjoXa",
+              "end": 97,
+              "expanded_url": "https://x.com/masamune_sakaki/status/2125491800374907137/video/1",
+              "media_key": "13_2125489587934068736",
+              "start": 74,
+              "url": "https://t.co/0iKWeVjoXa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125491800374907137",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2125489587934068736"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "いや…プログラムのトレス動画に「手描きを偽装する気か」「人間はそんな描き方しない」って、文句が多いので、人間っぽく描かせた改良版を公開しておくね。\n\nそもそも、これは画像の線をなぞってベクトル化し、ノイズを除いて高解像度にするための技術。手描きの偽装が開発目的じゃないんよ。線を引いてるのはAIではなくAIが書いたプログラム。つまりAIがなくても出来た技術。\n\nまあ……人間の描き方に近づけたので、偽装にも使えてしまう。でもさ…だから何なん？プログラムが人間っぽく線を引くと、具体的に何に困るん？「偽装に使える」だけで技術を否定するの？\n\n同じ絵でも、人が描いたと聞けば褒めて、プログラムだと聞けば評価を下げる。だとしたら、褒めてたのは絵なのか、「人間が苦労したはず」という想像なんかな？"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 38,
+          "impression_count": 7274,
+          "like_count": 127,
+          "quote_count": 9,
+          "reply_count": 9,
+          "retweet_count": 21
+        },
+        "reply_settings": "everyone",
+        "text": "いや…プログラムのトレス動画に「手描きを偽装する気か」「人間はそんな描き方しない」って、文句が多いので、人間っぽく描かせた改良版を公開しておくね。 https://t.co/0iKWeVjoXa"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "afdian.com/a/KiriakigawaN…",
+                "end": 23,
+                "expanded_url": "https://afdian.com/a/KiriakigawaNozomi",
+                "start": 0,
+                "url": "https://t.co/B6FMQpNXft"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2125516289292828940",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1943,
+          "following_count": 1587,
+          "like_count": 31373,
+          "listed_count": 5,
+          "media_count": 967,
+          "tweet_count": 8799
+        },
+        "url": "https://t.co/B6FMQpNXft",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-23T16:19:19.000Z",
+        "description": "キャラクタークリエイター・小説家・シチズンジャーナリスト。AI・アニメ・3DCG・著作権のニュースや論点を、一次資料と現場経験から検証・発信。『アイドルマスター U149』3DCGディレクター、『mobile真三國無双』『朗読少女』開発。東北ずん子企画、ずんだもん発案、デルタもんデザイン。FreePencil2開発。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/megamarsun/per…",
+                "end": 23,
+                "expanded_url": "https://github.com/megamarsun/personal-info-oss",
+                "start": 0,
+                "url": "https://t.co/IhWtdEW3zi"
+              }
+            ]
+          }
+        },
+        "id": "1838251760043032576",
+        "is_identity_verified": true,
+        "location": "練馬区",
+        "most_recent_tweet_id": "2125516269025988973",
+        "name": "榊正宗🫛ずんだもん＆デルタもん発案者",
+        "pinned_tweet_id": "2125506750904230093",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1838251760043032576/1782580676",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078783583398064128/RQ0UDYFL_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11598,
+          "following_count": 3640,
+          "like_count": 217560,
+          "listed_count": 151,
+          "media_count": 8722,
+          "tweet_count": 151959
+        },
+        "url": "https://t.co/IhWtdEW3zi",
+        "username": "masamune_sakaki",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

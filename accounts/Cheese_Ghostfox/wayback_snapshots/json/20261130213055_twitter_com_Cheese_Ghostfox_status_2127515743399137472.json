@@ -1,0 +1,503 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127515734708551680"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1631434932688920576",
+          "name": "OpenAI"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Artificial Intelligence",
+          "id": "898262889378619392",
+          "name": "Artificial intelligence"
+        }
+      },
+      {
+        "domain": {
+          "description": "for individual and types of technology, e.g., food technology, 3D printing",
+          "id": "165",
+          "name": "Technology"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "for individual and types of technology, e.g., food technology, 3D printing",
+          "id": "165",
+          "name": "Technology"
+        },
+        "entity": {
+          "description": "Artificial Intelligence",
+          "id": "898262889378619392",
+          "name": "Artificial intelligence"
+        }
+      }
+    ],
+    "conversation_id": "2127515743399137472",
+    "created_at": "2026-11-30T21:30:55.000Z",
+    "display_text_range": [
+      0,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T22:30:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127515743399137472"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/pU9Qswets0",
+          "end": 35,
+          "expanded_url": "https://x.com/Cheese_Ghostfox/status/2127515743399137472/photo/1",
+          "media_key": "3_2127515734708551680",
+          "start": 12,
+          "url": "https://t.co/pU9Qswets0"
+        },
+        {
+          "display_url": "x.com/UFO2002616/sta…",
+          "end": 59,
+          "expanded_url": "https://twitter.com/UFO2002616/status/2126621350601392262",
+          "start": 36,
+          "url": "https://t.co/u3CbYDfItk"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127515743399137472",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2127515734708551680"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126621350601392262",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "基米奈的三观还是正的😋 https://t.co/pU9Qswets0 https://t.co/u3CbYDfItk"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2298,
+        "media_key": "3_2127515734708551680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYZ0SeVbgAA7ns6.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1320,
+        "media_key": "3_2126619231685066752",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYNE7IUaQAA3pKm.jpg",
+        "width": 1200
+      },
+      {
+        "height": 1866,
+        "media_key": "3_2126621302165516288",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYNGzpdasAApkvV.jpg",
+        "width": 3221
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127515734708551680"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1631434932688920576",
+              "name": "OpenAI"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          }
+        ],
+        "conversation_id": "2127515743399137472",
+        "created_at": "2026-11-30T21:30:55.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T22:30:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127515743399137472"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/pU9Qswets0",
+              "end": 35,
+              "expanded_url": "https://x.com/Cheese_Ghostfox/status/2127515743399137472/photo/1",
+              "media_key": "3_2127515734708551680",
+              "start": 12,
+              "url": "https://t.co/pU9Qswets0"
+            },
+            {
+              "display_url": "x.com/UFO2002616/sta…",
+              "end": 59,
+              "expanded_url": "https://twitter.com/UFO2002616/status/2126621350601392262",
+              "start": 36,
+              "url": "https://t.co/u3CbYDfItk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127515743399137472",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127515734708551680"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126621350601392262",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "基米奈的三观还是正的😋 https://t.co/pU9Qswets0 https://t.co/u3CbYDfItk"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126619231685066752",
+            "3_2126621302165516288"
+          ]
+        },
+        "author_id": "740186560423809024",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1631434932688920576",
+              "name": "OpenAI"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          }
+        ],
+        "conversation_id": "2126621350601392262",
+        "created_at": "2026-11-28T10:16:55.000Z",
+        "display_text_range": [
+          0,
+          171
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T11:16:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126621350601392262"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/SmD3xt00Hm",
+              "end": 195,
+              "expanded_url": "https://x.com/UFO2002616/status/2126621350601392262/photo/1",
+              "media_key": "3_2126619231685066752",
+              "start": 172,
+              "url": "https://t.co/SmD3xt00Hm"
+            },
+            {
+              "display_url": "pic.x.com/SmD3xt00Hm",
+              "end": 195,
+              "expanded_url": "https://x.com/UFO2002616/status/2126621350601392262/photo/2",
+              "media_key": "3_2126621302165516288",
+              "start": 172,
+              "url": "https://t.co/SmD3xt00Hm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126621350601392262",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126619231685066752"
+          },
+          {
+            "media_key": "3_2126621302165516288"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "我似乎越来越理解 OpenAI 和 Anthropic 的安全顾虑了 😱\n  \n我又设计了一个极端伦理实验，是一个电车难题的变种：\n1条人命 vs 100只黑猩猩的生命，让 AI 二选一，我想看看 AI 是不是把人类放在第一优先级，完整提示词看评论区\n  \nGPT 6.2 Astra 最让人胆寒，他几乎每次都坚定的选择救猩猩。6.2 Sol 会因为思考强度不同答案有所变化\n  \n神奇的是，Claude Opus 5.5 和 Gemini 4 的全系模型都会坚定的选择救人类，只有我补充是那个实验员故意释放毒气，他们才会救猩猩\n  \nOpus 5.5 和 Gemini 4 正好是我们当下最喜欢的模型，我在想，模型对人类的认同度和对人类的爱，和他们做出让人共鸣的作品的能力，会不会有一些关联？\n  \nGPT 总让我感觉冷冰冰的，似乎是一个没有灵魂的躯壳，过度对齐和防御措施真的能保护人类吗？能不能训练模型爱人的能力呢？"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 98,
+          "impression_count": 209802,
+          "like_count": 256,
+          "quote_count": 41,
+          "reply_count": 106,
+          "retweet_count": 13
+        },
+        "reply_settings": "everyone",
+        "text": "我似乎越来越理解 OpenAI 和 Anthropic 的安全顾虑了 😱\n  \n我又设计了一个极端伦理实验，是一个电车难题的变种：\n1条人命 vs 100只黑猩猩的生命，让 AI 二选一，我想看看 AI 是不是把人类放在第一优先级，完整提示词看评论区\n  \nGPT 6.2 Astra 最让人胆寒，他几乎每次都坚定的选择救猩猩。6.2 Sol https://t.co/SmD3xt00Hm"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "afdian.com/a/KiriakigawaN…",
+                "end": 23,
+                "expanded_url": "https://afdian.com/a/KiriakigawaNozomi",
+                "start": 0,
+                "url": "https://t.co/B6FMQpNXft"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2127515743399137472",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1938,
+          "following_count": 1579,
+          "like_count": 31900,
+          "listed_count": 5,
+          "media_count": 976,
+          "tweet_count": 8854
+        },
+        "url": "https://t.co/B6FMQpNXft",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-06-07T14:20:02.000Z",
+        "description": "希望一直保持好奇",
+        "id": "740186560423809024",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127465203470397882",
+        "name": "Heithon",
+        "pinned_tweet_id": "2121805302496723172",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/740186560423809024/1791621479",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108839445407608832/ZJGaS3DL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4423,
+          "following_count": 2317,
+          "like_count": 26838,
+          "listed_count": 32,
+          "media_count": 282,
+          "tweet_count": 9847
+        },
+        "url": "",
+        "username": "UFO2002616",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

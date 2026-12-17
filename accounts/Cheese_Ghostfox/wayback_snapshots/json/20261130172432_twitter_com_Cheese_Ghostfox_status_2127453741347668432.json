@@ -1,0 +1,370 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2127453381585473536"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "conversation_id": "2127093089974251667",
+    "created_at": "2026-11-30T17:24:32.000Z",
+    "display_text_range": [
+      10,
+      82
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T18:24:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127453741347668432"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1554803647909097472",
+          "start": 0,
+          "username": "Wilf_Lin"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ScpAvZ0Cnn",
+          "end": 106,
+          "expanded_url": "https://x.com/Cheese_Ghostfox/status/2127453741347668432/video/1",
+          "media_key": "13_2127453381585473536",
+          "start": 83,
+          "url": "https://t.co/ScpAvZ0Cnn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127453741347668432",
+    "in_reply_to_user_id": "1620506107306479617",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2127453381585473536"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127156682866434214",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Wilf_Lin 这是狐使用这个design.md生成的交付物\n狐觉得很有舟味了www\nbtw,这个像素风动态指针可以在狐的主页买到喵(阴暗地打广告ing...) https://t.co/ScpAvZ0Cnn"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 45034,
+        "height": 944,
+        "media_key": "13_2127453381585473536",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2127453381585473536/img/9k1jlwSO-yfU0S5j.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127453381585473536/vid/avc1/728x360/iyBfvHzcecAgE77m.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127453381585473536/vid/avc1/1910x944/Q-02bOY9ETtmum7K.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127453381585473536/vid/avc1/1456x720/N1Kr-lORhZgN3tYB.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2127453381585473536/pl/DbKWwE_wheUSZiWJ.m3u8"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127453381585473536/vid/avc1/546x270/S9yU7vVpRC1tqNu3.mp4"
+          }
+        ],
+        "width": 1910
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2127453381585473536"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "conversation_id": "2127093089974251667",
+        "created_at": "2026-11-30T17:24:32.000Z",
+        "display_text_range": [
+          10,
+          82
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T18:24:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127453741347668432"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1554803647909097472",
+              "start": 0,
+              "username": "Wilf_Lin"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ScpAvZ0Cnn",
+              "end": 106,
+              "expanded_url": "https://x.com/Cheese_Ghostfox/status/2127453741347668432/video/1",
+              "media_key": "13_2127453381585473536",
+              "start": 83,
+              "url": "https://t.co/ScpAvZ0Cnn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127453741347668432",
+        "in_reply_to_user_id": "1620506107306479617",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2127453381585473536"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127156682866434214",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Wilf_Lin 这是狐使用这个design.md生成的交付物\n狐觉得很有舟味了www\nbtw,这个像素风动态指针可以在狐的主页买到喵(阴暗地打广告ing...) https://t.co/ScpAvZ0Cnn"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1620506107306479617",
+        "conversation_id": "2127093089974251667",
+        "created_at": "2026-11-29T21:44:08.000Z",
+        "display_text_range": [
+          10,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T22:44:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127156682866434214"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1554803647909097472",
+              "start": 0,
+              "username": "Wilf_Lin"
+            }
+          ],
+          "urls": [
+            {
+              "description": "讲鹰语.md — 让您的 agent 交付物充斥鹰角叔叔的香甜舟味 · 鹰角旗下游戏界面的 DESIGN.md 设计系统分析（明日方舟 / 明日方舟：终末地），一个风格一份 .md。Unofficial DESIGN.md design-system analyses for Hypergryph titles. One style, one file. - CheeseGhostfox/h...",
+              "display_url": "github.com/CheeseGhostfox…",
+              "end": 43,
+              "expanded_url": "https://github.com/CheeseGhostfox/hypergryph-design-md",
+              "images": [
+                {
+                  "height": 600,
+                  "url": "https://pbs.twimg.com/news_img/2127156730861948928/bHk185on?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2127156730861948928/bHk185on?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 20,
+              "status": 200,
+              "title": "GitHub - CheeseGhostfox/hypergryph-design-md: 讲鹰语.md — 让您的 agent 交付物充斥鹰角叔叔的香甜舟味 · 鹰角旗下游戏界面的 DESIGN.md 设计系统分析（明日方舟 / 明日方舟：终末地），一个风格一份 .md。Unofficial DESIGN.md design-system analyses for Hypergryph titles. One style, one file.",
+              "unwound_url": "https://github.com/CheeseGhostfox/hypergryph-design-md",
+              "url": "https://t.co/8OtWHLGJVT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127156682866434214",
+        "in_reply_to_user_id": "1554803647909097472",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 65,
+          "impression_count": 7346,
+          "like_count": 52,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127093089974251667",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Wilf_Lin try this!\nhttps://t.co/8OtWHLGJVT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "afdian.com/a/KiriakigawaN…",
+                "end": 23,
+                "expanded_url": "https://afdian.com/a/KiriakigawaNozomi",
+                "start": 0,
+                "url": "https://t.co/B6FMQpNXft"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2127453741347668432",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1938,
+          "following_count": 1580,
+          "like_count": 31890,
+          "listed_count": 5,
+          "media_count": 975,
+          "tweet_count": 8849
+        },
+        "url": "https://t.co/B6FMQpNXft",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "description": "朔望月 | 正在前往塔尔西斯 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 45,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 22,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2127452982186746284",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2388,
+          "following_count": 2671,
+          "like_count": 179307,
+          "listed_count": 8,
+          "media_count": 881,
+          "tweet_count": 14692
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

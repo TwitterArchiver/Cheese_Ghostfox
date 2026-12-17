@@ -1,0 +1,533 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1620506107306479617",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596752842752",
+          "name": "Services"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026378521",
+          "name": "Google "
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1395474411180892160",
+          "name": "Google brand conversation"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10026378521",
+          "name": "Google "
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1436053202835689485",
+          "name": "Events"
+        }
+      }
+    ],
+    "conversation_id": "2130632444332425726",
+    "created_at": "2026-12-09T11:55:34.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T12:55:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130632444332425726"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1726435224345800704",
+          "start": 3,
+          "username": "anion_ex"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130632444332425726",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 8
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130544415945216059",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @anion_ex: 什么叫 Nano Banana 3 可以直接编辑音频？？\n\n我刚用 Nano Banana 3 这个生图模型试了一下，给它一张人声的频谱图，让它完成下面三个任务：\n\n1. 去除录音中的白噪音\n2. 加入鸟鸣\n3. 删除一个词，前后自然衔接\n\n居然全部…"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 60400,
+        "height": 1080,
+        "media_key": "13_2130543085709111296",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2130543085709111296/img/eSbrId9HgEU2kbPj.jpg",
+        "public_metrics": {
+          "view_count": 2330
+        },
+        "type": "video",
+        "variants": [
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2130543085709111296/pl/3XXu77mocId4mnI6.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130543085709111296/vid/avc1/480x270/eE6lCvQysKNktJmg.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130543085709111296/vid/avc1/1920x1080/fFPH8FgxBK6vG-ki.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130543085709111296/vid/avc1/1280x720/IbcbUJ_48stunoPk.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130543085709111296/vid/avc1/640x360/GYDO-CDEeH5Pt402.mp4"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1620506107306479617",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1395474411180892160",
+              "name": "Google brand conversation"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          }
+        ],
+        "conversation_id": "2130632444332425726",
+        "created_at": "2026-12-09T11:55:34.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T12:55:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130632444332425726"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1726435224345800704",
+              "start": 3,
+              "username": "anion_ex"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130632444332425726",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 8
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130544415945216059",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @anion_ex: 什么叫 Nano Banana 3 可以直接编辑音频？？\n\n我刚用 Nano Banana 3 这个生图模型试了一下，给它一张人声的频谱图，让它完成下面三个任务：\n\n1. 去除录音中的白噪音\n2. 加入鸟鸣\n3. 删除一个词，前后自然衔接\n\n居然全部…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2130543085709111296"
+          ]
+        },
+        "author_id": "1726435224345800704",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1395474411180892160",
+              "name": "Google brand conversation"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          }
+        ],
+        "conversation_id": "2130544415945216059",
+        "created_at": "2026-12-09T06:05:47.000Z",
+        "display_text_range": [
+          0,
+          136
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T07:00:56.000Z",
+          "edits_remaining": 2,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130543197525061952",
+          "2130543549028639167",
+          "2130544173325635630",
+          "2130544415945216059"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/WgEWzLtv5p",
+              "end": 160,
+              "expanded_url": "https://x.com/anion_ex/status/2130544415945216059/video/1",
+              "media_key": "13_2130543085709111296",
+              "start": 137,
+              "url": "https://t.co/WgEWzLtv5p"
+            },
+            {
+              "display_url": "x.com/anion_ex/statu…",
+              "end": 184,
+              "expanded_url": "https://twitter.com/anion_ex/status/2130382480750637242",
+              "start": 161,
+              "url": "https://t.co/jqWsEx1yXC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130544415945216059",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2130543085709111296"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "x.com/rikard_io/stat…",
+                "end": 414,
+                "expanded_url": "https://x.com/rikard_io/status/2130413584966365362",
+                "start": 391,
+                "url": "https://t.co/4YtwiRd5wu"
+              },
+              {
+                "display_url": "x.com/anion_ex/statu…",
+                "end": 439,
+                "expanded_url": "https://x.com/anion_ex/status/2130382480750637242",
+                "start": 416,
+                "url": "https://t.co/qUIC2rWhSi"
+              }
+            ]
+          },
+          "text": "什么叫 Nano Banana 3 可以直接编辑音频？？\n\n我刚用 Nano Banana 3 这个生图模型试了一下，给它一张人声的频谱图，让它完成下面三个任务：\n\n1. 去除录音中的白噪音\n2. 加入鸟鸣\n3. 删除一个词，前后自然衔接\n\n居然全部完成了，还完成得很好🤯\n\n全部用自然语言提的要求。没有任何额外训练。没有专用音频编辑模型。\n\n我昨晚还提到，这个模型非常强大，\"延续了 Vision Banana 工作的思路，拥有零样本做各种各样的视觉任务，例如分割、检测这类cv任务的能力\"。现在看来，还是大大低估了它。\n\n这是不仅仅要干掉整个视觉任务领域，还准备顺手干掉所有能把数据转换成图片来处理的领域🤯。如果声音的频谱图能编辑，那脑电图、地震波图、雷达信号图……等等呢\n\n难道，只要能画成图，以后就能直接用图像生成模型来理解和编辑了？我觉得这真的太疯狂了\n\nsource: https://t.co/4YtwiRd5wu\n\nhttps://t.co/qUIC2rWhSi"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 39,
+          "impression_count": 5488,
+          "like_count": 63,
+          "quote_count": 7,
+          "reply_count": 11,
+          "retweet_count": 8
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130382480750637242",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "什么叫 Nano Banana 3 可以直接编辑音频？？\n\n我刚用 Nano Banana 3 这个生图模型试了一下，给它一张人声的频谱图，让它完成下面三个任务：\n\n1. 去除录音中的白噪音\n2. 加入鸟鸣\n3. 删除一个词，前后自然衔接\n\n居然全部完成了，还完成得很好🤯 https://t.co/WgEWzLtv5p https://t.co/jqWsEx1yXC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "afdian.com/a/KiriakigawaN…",
+                "end": 23,
+                "expanded_url": "https://afdian.com/a/KiriakigawaNozomi",
+                "start": 0,
+                "url": "https://t.co/B6FMQpNXft"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2130632444332425726",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1961,
+          "following_count": 1594,
+          "like_count": 32977,
+          "listed_count": 5,
+          "media_count": 1003,
+          "tweet_count": 9076
+        },
+        "url": "https://t.co/B6FMQpNXft",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-11-20T03:00:21.000Z",
+        "description": "hi, 我是 anionex\nAI  fan | 二流音乐人. 做了万星+千星开源项目, 上过全球Trending 榜#2\n创造了  https://t.co/PRZqwIOIMT\n虚心学习，持续进步。分享一些可能有用/有趣的东西\n https://t.co/hNwjgURrHU (19k ★)",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "bananaslides.online",
+                "end": 90,
+                "expanded_url": "http://bananaslides.online",
+                "start": 67,
+                "url": "https://t.co/PRZqwIOIMT"
+              },
+              {
+                "display_url": "github.com/anionex",
+                "end": 140,
+                "expanded_url": "http://github.com/anionex",
+                "start": 117,
+                "url": "https://t.co/hNwjgURrHU"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "anionex.me",
+                "end": 23,
+                "expanded_url": "http://anionex.me",
+                "start": 0,
+                "url": "https://t.co/3FDx5YwheG"
+              }
+            ]
+          }
+        },
+        "id": "1726435224345800704",
+        "is_identity_verified": false,
+        "location": "Earth",
+        "most_recent_tweet_id": "2130631678418907581",
+        "name": "anionex",
+        "pinned_tweet_id": "2087910193783025853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1726435224345800704/1795315955",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1726949602950328320/0QaKm7ot_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1113,
+          "following_count": 184,
+          "like_count": 1212,
+          "listed_count": 6,
+          "media_count": 157,
+          "tweet_count": 600
+        },
+        "url": "https://t.co/3FDx5YwheG",
+        "username": "anion_ex",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

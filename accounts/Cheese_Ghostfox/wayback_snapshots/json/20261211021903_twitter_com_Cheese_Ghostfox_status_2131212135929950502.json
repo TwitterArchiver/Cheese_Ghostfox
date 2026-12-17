@@ -1,0 +1,323 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2130990065241477120"
+      ],
+      "media_source_tweet_id": [
+        "2130990070534746601"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "conversation_id": "2131212135929950502",
+    "created_at": "2026-12-11T02:19:03.000Z",
+    "display_text_range": [
+      0,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T03:19:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131212135929950502"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1858123853337427968",
+          "start": 3,
+          "username": "shionnanjou"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/tr9bA2UG2d",
+          "end": 45,
+          "expanded_url": "https://x.com/shionnanjou/status/2130990070534746601/photo/1",
+          "media_key": "3_2130990065241477120",
+          "start": 22,
+          "url": "https://t.co/tr9bA2UG2d"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131212135929950502",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2130990065241477120"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 28
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130990070534746601",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @shionnanjou: 絶対領域 https://t.co/tr9bA2UG2d"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 729,
+        "media_key": "3_2130990065241477120",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZLMLIKa0AAONh5.jpg",
+        "width": 516
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130990065241477120"
+          ],
+          "media_source_tweet_id": [
+            "2130990070534746601"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "conversation_id": "2131212135929950502",
+        "created_at": "2026-12-11T02:19:03.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T03:19:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131212135929950502"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1858123853337427968",
+              "start": 3,
+              "username": "shionnanjou"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/tr9bA2UG2d",
+              "end": 45,
+              "expanded_url": "https://x.com/shionnanjou/status/2130990070534746601/photo/1",
+              "media_key": "3_2130990065241477120",
+              "start": 22,
+              "url": "https://t.co/tr9bA2UG2d"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131212135929950502",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2130990065241477120"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 28
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130990070534746601",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @shionnanjou: 絶対領域 https://t.co/tr9bA2UG2d"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130990065241477120"
+          ]
+        },
+        "author_id": "1858123853337427968",
+        "conversation_id": "2130990070534746601",
+        "created_at": "2026-12-10T11:36:39.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T12:36:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130990070534746601"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/tr9bA2UG2d",
+              "end": 28,
+              "expanded_url": "https://x.com/shionnanjou/status/2130990070534746601/photo/1",
+              "media_key": "3_2130990065241477120",
+              "start": 5,
+              "url": "https://t.co/tr9bA2UG2d"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130990070534746601",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2130990065241477120"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 196,
+          "impression_count": 9708,
+          "like_count": 1750,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 28
+        },
+        "reply_settings": "everyone",
+        "text": "絶対領域 https://t.co/tr9bA2UG2d"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "afdian.com/a/KiriakigawaN…",
+                "end": 23,
+                "expanded_url": "https://afdian.com/a/KiriakigawaNozomi",
+                "start": 0,
+                "url": "https://t.co/B6FMQpNXft"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2131212135929950502",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1966,
+          "following_count": 1591,
+          "like_count": 33191,
+          "listed_count": 5,
+          "media_count": 1007,
+          "tweet_count": 9130
+        },
+        "url": "https://t.co/B6FMQpNXft",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-17T12:23:58.000Z",
+        "description": "コスします ※肌、色とか加工あり\nちょっとｴｯﾁなやつ… https://t.co/X69yjkhOjF\nさぶ @ shionnanjou_sub\nアイコン @ gachimocho",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "shionnanjou.fanbox.cc",
+                "end": 52,
+                "expanded_url": "https://shionnanjou.fanbox.cc/",
+                "start": 29,
+                "url": "https://t.co/X69yjkhOjF"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "marshmallow-qa.com/a086ah02tz0om00",
+                "end": 23,
+                "expanded_url": "https://marshmallow-qa.com/a086ah02tz0om00",
+                "start": 0,
+                "url": "https://t.co/Ous17hScAV"
+              }
+            ]
+          }
+        },
+        "id": "1858123853337427968",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130990070534746601",
+        "name": "南城しおん",
+        "pinned_tweet_id": "2124414656462930142",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1858123853337427968/1782817082",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2070463164668694529/dgnSLiZp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8418,
+          "following_count": 12,
+          "like_count": 167,
+          "listed_count": 27,
+          "media_count": 267,
+          "tweet_count": 941
+        },
+        "url": "https://t.co/Ous17hScAV",
+        "username": "shionnanjou",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

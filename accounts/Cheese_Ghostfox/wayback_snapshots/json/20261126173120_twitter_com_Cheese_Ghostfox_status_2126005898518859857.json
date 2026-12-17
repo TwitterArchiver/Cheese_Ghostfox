@@ -1,0 +1,326 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1620506107306479617",
+    "conversation_id": "2125946431160934527",
+    "created_at": "2026-11-26T17:31:20.000Z",
+    "display_text_range": [
+      27,
+      90
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T18:31:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126005898518859857"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1815289776402206720",
+          "start": 0,
+          "username": "proselyte31"
+        },
+        {
+          "end": 26,
+          "id": "164224930",
+          "start": 13,
+          "username": "MinakoOikawa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126005898518859857",
+    "in_reply_to_user_id": "1815289776402206720",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "这是一个经典谣言喵(\n就算AI企业是个纯畜生,不会对您的输入数据做任何脱敏处理,而且这模型就对您情有独钟(假设泄密率100%)\n那么这些数据从您发送给AI开始再到能被另一个用户在至少两个代际以后的模型中看到也至少要经过数据清洗处理,聚类,纳入训练管线,模型内部迭代,安全对齐和测试,验证发布这么长的周期\n现在快到可怕的AI迭代速度其实是并行研发时间差造成的障眼法\n而如果拒绝使用AI进行高速开发,实际上这个idea被另外一个AI使用者碰撞到并实现的期望时间比这要短得多\n只要没有合规风险,任何项目使用AI(哪怕是理想的畜生AI)进行高速开发都是最优策略\n更别提AI企业会对这些数据进行脱敏,而且一个人的一个idea在权重上压根不可能产生什么可见影响><"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125998804721955031",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@proselyte31 @MinakoOikawa 这是一个经典谣言喵(\n就算AI企业是个纯畜生,不会对您的输入数据做任何脱敏处理,而且这模型就对您情有独钟(假设泄密率100%)"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1620506107306479617",
+        "conversation_id": "2125946431160934527",
+        "created_at": "2026-11-26T17:31:20.000Z",
+        "display_text_range": [
+          27,
+          90
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T18:31:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126005898518859857"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1815289776402206720",
+              "start": 0,
+              "username": "proselyte31"
+            },
+            {
+              "end": 26,
+              "id": "164224930",
+              "start": 13,
+              "username": "MinakoOikawa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126005898518859857",
+        "in_reply_to_user_id": "1815289776402206720",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "这是一个经典谣言喵(\n就算AI企业是个纯畜生,不会对您的输入数据做任何脱敏处理,而且这模型就对您情有独钟(假设泄密率100%)\n那么这些数据从您发送给AI开始再到能被另一个用户在至少两个代际以后的模型中看到也至少要经过数据清洗处理,聚类,纳入训练管线,模型内部迭代,安全对齐和测试,验证发布这么长的周期\n现在快到可怕的AI迭代速度其实是并行研发时间差造成的障眼法\n而如果拒绝使用AI进行高速开发,实际上这个idea被另外一个AI使用者碰撞到并实现的期望时间比这要短得多\n只要没有合规风险,任何项目使用AI(哪怕是理想的畜生AI)进行高速开发都是最优策略\n更别提AI企业会对这些数据进行脱敏,而且一个人的一个idea在权重上压根不可能产生什么可见影响><"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125998804721955031",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@proselyte31 @MinakoOikawa 这是一个经典谣言喵(\n就算AI企业是个纯畜生,不会对您的输入数据做任何脱敏处理,而且这模型就对您情有独钟(假设泄密率100%)"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1815289776402206720",
+        "conversation_id": "2125946431160934527",
+        "created_at": "2026-11-26T17:03:08.000Z",
+        "display_text_range": [
+          31,
+          102
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T18:03:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125998804721955031"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1620506107306479617",
+              "start": 0,
+              "username": "Cheese_Ghostfox"
+            },
+            {
+              "end": 30,
+              "id": "164224930",
+              "start": 17,
+              "username": "MinakoOikawa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125998804721955031",
+        "in_reply_to_user_id": "1620506107306479617",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 15,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125988090942767240",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Cheese_Ghostfox @MinakoOikawa 不是要把idea交给模型，除非是本地模型，我要是把idea交给ai，ai公司可能会用用户对话进行训练，和其他人互动的时候可能就会用我的idea"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "afdian.com/a/KiriakigawaN…",
+                "end": 23,
+                "expanded_url": "https://afdian.com/a/KiriakigawaNozomi",
+                "start": 0,
+                "url": "https://t.co/B6FMQpNXft"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2126005898518859857",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1941,
+          "following_count": 1587,
+          "like_count": 31579,
+          "listed_count": 5,
+          "media_count": 969,
+          "tweet_count": 8817
+        },
+        "url": "https://t.co/B6FMQpNXft",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-22T07:36:37.000Z",
+        "description": "小灰喵@k3m3s9",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 10,
+                "start": 3,
+                "username": "k3m3s9"
+              }
+            ]
+          }
+        },
+        "id": "1815289776402206720",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125998804721955031",
+        "name": "frac",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117285188128624640/JHQ80V9A_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 66,
+          "following_count": 550,
+          "like_count": 3725,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 776
+        },
+        "url": "",
+        "username": "proselyte31",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-07-08T10:19:29.000Z",
+        "description": "Yet another Dev Rel @Kimi_Moonshot / Prev. SWE @Google / 空手道應酬 /  OIer / Cosplay / My views / HRT since 2022.11.12",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 20,
+                "username": "Kimi_Moonshot"
+              },
+              {
+                "end": 54,
+                "start": 47,
+                "username": "Google"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "shuizilong.com",
+                "end": 23,
+                "expanded_url": "http://www.shuizilong.com/",
+                "start": 0,
+                "url": "https://t.co/jcBGh2Sy3p"
+              }
+            ]
+          }
+        },
+        "id": "164224930",
+        "is_identity_verified": false,
+        "location": "Shanghai, China",
+        "most_recent_tweet_id": "2126003204999840006",
+        "name": "小島みなこ 🏳️‍⚧️",
+        "pinned_tweet_id": "2061913149675290987",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/164224930/1681246278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1596711607845130240/1y4atMYq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 32256,
+          "following_count": 6503,
+          "like_count": 101157,
+          "listed_count": 158,
+          "media_count": 2902,
+          "tweet_count": 71056
+        },
+        "url": "https://t.co/jcBGh2Sy3p",
+        "username": "MinakoOikawa",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

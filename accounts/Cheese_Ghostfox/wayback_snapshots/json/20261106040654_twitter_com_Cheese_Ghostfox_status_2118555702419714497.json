@@ -1,0 +1,321 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1620506107306479617",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Television shows from around the world",
+          "id": "3",
+          "name": "TV Shows"
+        },
+        "entity": {
+          "id": "10047282063",
+          "name": "Peluches"
+        }
+      }
+    ],
+    "conversation_id": "2118555702419714497",
+    "created_at": "2026-11-06T04:06:54.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T05:06:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118555702419714497"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1693244031638073344",
+          "start": 3,
+          "username": "XploraSpace"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118555702419714497",
+    "lang": "fr",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 848
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118087647155626233",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @XploraSpace: Note à toutes les agences et entreprises spatiales : les peluches de fusée, ce n’est pas forcément une bonne idée… surtout…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1200,
+        "media_key": "3_2118087640142446592",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWT1fJHWAAAOsff.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1620506107306479617",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10047282063",
+              "name": "Peluches"
+            }
+          }
+        ],
+        "conversation_id": "2118555702419714497",
+        "created_at": "2026-11-06T04:06:54.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T05:06:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118555702419714497"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1693244031638073344",
+              "start": 3,
+              "username": "XploraSpace"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118555702419714497",
+        "lang": "fr",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 848
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118087647155626233",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @XploraSpace: Note à toutes les agences et entreprises spatiales : les peluches de fusée, ce n’est pas forcément une bonne idée… surtout…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118087640142446592"
+          ]
+        },
+        "author_id": "1693244031638073344",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10047282063",
+              "name": "Peluches"
+            }
+          }
+        ],
+        "conversation_id": "2118087647155626233",
+        "created_at": "2026-11-04T21:07:01.000Z",
+        "display_text_range": [
+          0,
+          156
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T22:07:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118087647155626233"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/1etQLOQCyG",
+              "end": 180,
+              "expanded_url": "https://x.com/XploraSpace/status/2118087647155626233/photo/1",
+              "media_key": "3_2118087640142446592",
+              "start": 157,
+              "url": "https://t.co/1etQLOQCyG"
+            },
+            {
+              "display_url": "x.com/linmumu223/sta…",
+              "end": 204,
+              "expanded_url": "https://twitter.com/linmumu223/status/2117783897849380949",
+              "start": 181,
+              "url": "https://t.co/YZOQWyAh9m"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118087647155626233",
+        "lang": "fr",
+        "media_metadata": [
+          {
+            "media_key": "3_2118087640142446592"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 463,
+          "impression_count": 304127,
+          "like_count": 5465,
+          "quote_count": 104,
+          "reply_count": 126,
+          "retweet_count": 848
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117783897849380949",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Note à toutes les agences et entreprises spatiales : les peluches de fusée, ce n’est pas forcément une bonne idée… surtout quand elles ont deux boosters ! 😂 https://t.co/1etQLOQCyG https://t.co/YZOQWyAh9m"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/CheeseGhostfox",
+                "end": 23,
+                "expanded_url": "https://github.com/CheeseGhostfox",
+                "start": 0,
+                "url": "https://t.co/COn8ugIjyQ"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2118555702419714497",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1921,
+          "following_count": 1576,
+          "like_count": 29043,
+          "listed_count": 6,
+          "media_count": 923,
+          "tweet_count": 8540
+        },
+        "url": "https://t.co/COn8ugIjyQ",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-20T12:50:45.000Z",
+        "description": "Xplora - le média qui Xplore l’Espace ! 🌍🚀✨ | Votre source d’informations spatiales 🇫🇷 | Actualités, astronomie… 🪐🛰️🔭 | Aurores, activité du Soleil ☀️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "XploraSpace.com",
+                "end": 23,
+                "expanded_url": "http://XploraSpace.com",
+                "start": 0,
+                "url": "https://t.co/wBSiWSF8Bu"
+              }
+            ]
+          }
+        },
+        "id": "1693244031638073344",
+        "is_identity_verified": false,
+        "location": "Earth",
+        "most_recent_tweet_id": "2118468998429900802",
+        "name": "Xplora",
+        "pinned_tweet_id": "2108265220087140390",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1693244031638073344/1692688867",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1694069120310927360/-ss4yA4y_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 20589,
+          "following_count": 269,
+          "like_count": 7865,
+          "listed_count": 141,
+          "media_count": 8797,
+          "tweet_count": 12672
+        },
+        "url": "https://t.co/wBSiWSF8Bu",
+        "username": "XploraSpace",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

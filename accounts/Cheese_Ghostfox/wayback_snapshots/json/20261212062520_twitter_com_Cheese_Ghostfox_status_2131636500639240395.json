@@ -1,0 +1,365 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2131321052139831296"
+      ],
+      "media_source_tweet_id": [
+        "2131321065880338765"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2131636500639240395",
+    "created_at": "2026-12-12T06:25:20.000Z",
+    "display_text_range": [
+      0,
+      62
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T07:25:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131636500639240395"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2055176679174066176",
+          "start": 3,
+          "username": "kiteciyuan48037"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/llX943Fias",
+          "end": 62,
+          "expanded_url": "https://x.com/kiteciyuan48037/status/2131321065880338765/photo/1",
+          "media_key": "3_2131321052139831296",
+          "start": 39,
+          "url": "https://t.co/llX943Fias"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131636500639240395",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2131321052139831296"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 7
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131321065880338765",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kiteciyuan48037: Gemini ：已开启痛觉共享😨😨 https://t.co/llX943Fias"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1448,
+        "media_key": "3_2131321052139831296",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZP5NGcbQAAcXmk.jpg",
+        "width": 1086
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131321052139831296"
+          ],
+          "media_source_tweet_id": [
+            "2131321065880338765"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2131636500639240395",
+        "created_at": "2026-12-12T06:25:20.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T07:25:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131636500639240395"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2055176679174066176",
+              "start": 3,
+              "username": "kiteciyuan48037"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/llX943Fias",
+              "end": 62,
+              "expanded_url": "https://x.com/kiteciyuan48037/status/2131321065880338765/photo/1",
+              "media_key": "3_2131321052139831296",
+              "start": 39,
+              "url": "https://t.co/llX943Fias"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131636500639240395",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2131321052139831296"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131321065880338765",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kiteciyuan48037: Gemini ：已开启痛觉共享😨😨 https://t.co/llX943Fias"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131321052139831296"
+          ]
+        },
+        "author_id": "2055176679174066176",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2131321065880338765",
+        "created_at": "2026-12-11T09:31:54.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T10:31:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131321065880338765"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/llX943Fias",
+              "end": 41,
+              "expanded_url": "https://x.com/kiteciyuan48037/status/2131321065880338765/photo/1",
+              "media_key": "3_2131321052139831296",
+              "start": 18,
+              "url": "https://t.co/llX943Fias"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131321065880338765",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2131321052139831296"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 19,
+          "impression_count": 4857,
+          "like_count": 298,
+          "quote_count": 0,
+          "reply_count": 11,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "Gemini ：已开启痛觉共享😨😨 https://t.co/llX943Fias"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "afdian.com/a/KiriakigawaN…",
+                "end": 23,
+                "expanded_url": "https://afdian.com/a/KiriakigawaNozomi",
+                "start": 0,
+                "url": "https://t.co/B6FMQpNXft"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2131636500639240395",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1964,
+          "following_count": 1591,
+          "like_count": 33257,
+          "listed_count": 5,
+          "media_count": 1007,
+          "tweet_count": 9146
+        },
+        "url": "https://t.co/B6FMQpNXft",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-15T06:41:27.000Z",
+        "description": "大学生｜计算机\n开发者｜二游爱好者｜天才交易员\nTelegram: https://t.co/ytpTA1EuP4\n我始终相信，你会是让这个世界变得更好的人啊，所以，请在给我们一些时间吧，我们会改变这个世界",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/kitew37",
+                "end": 57,
+                "expanded_url": "http://t.me/kitew37",
+                "start": 34,
+                "url": "https://t.co/ytpTA1EuP4"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+X6ihMrLYCB00Y…",
+                "end": 23,
+                "expanded_url": "https://t.me/+X6ihMrLYCB00YTA1",
+                "start": 0,
+                "url": "https://t.co/AQWEDuFdpW"
+              }
+            ]
+          }
+        },
+        "id": "2055176679174066176",
+        "is_identity_verified": false,
+        "location": "美国 洛杉矶",
+        "most_recent_tweet_id": "2131636278500450797",
+        "name": "秋安Kite",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2055176679174066176/1795005509",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116922802749972480/udYGyVzk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3222,
+          "following_count": 1858,
+          "like_count": 12321,
+          "listed_count": 8,
+          "media_count": 604,
+          "tweet_count": 8510
+        },
+        "url": "https://t.co/AQWEDuFdpW",
+        "username": "kiteciyuan48037",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

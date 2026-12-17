@@ -1,0 +1,498 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124830317890424832"
+      ],
+      "media_source_tweet_id": [
+        "2129606798932140455"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Horoscope",
+          "id": "1068226612380889088",
+          "name": "Horoscope"
+        }
+      },
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "description": "Gemini",
+          "id": "1138860889631629312",
+          "name": "Gemini"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Horoscope",
+          "id": "1068226612380889088",
+          "name": "Horoscope"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gemini",
+          "id": "1138860889631629312",
+          "name": "Gemini"
+        }
+      }
+    ],
+    "conversation_id": "2129815539933753634",
+    "created_at": "2026-12-07T05:49:29.000Z",
+    "display_text_range": [
+      0,
+      76
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T06:49:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129815539933753634"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 46,
+          "start": 39,
+          "tag": "Gemini"
+        },
+        {
+          "end": 52,
+          "start": 47,
+          "tag": "AI拟人"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1970363924941021185",
+          "start": 3,
+          "username": "hhxk233"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/362fDFY65w",
+          "end": 76,
+          "expanded_url": "https://x.com/hhxk233/status/2129606798932140455/photo/1",
+          "media_key": "3_2124830317890424832",
+          "start": 53,
+          "url": "https://t.co/362fDFY65w"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129815539933753634",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2124830317890424832"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 10
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129606798932140455",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @hhxk233: 来点简笔画头像！\n今天的是gemini的头像喵！\n\n#Gemini #AI拟人 https://t.co/362fDFY65w"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1254,
+        "media_key": "3_2124830317890424832",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXzp6pHW0AAdjPs.jpg",
+        "width": 1254
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124830317890424832"
+          ],
+          "media_source_tweet_id": [
+            "2129606798932140455"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Horoscope",
+              "id": "1068226612380889088",
+              "name": "Horoscope"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Gemini",
+              "id": "1138860889631629312",
+              "name": "Gemini"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Horoscope",
+              "id": "1068226612380889088",
+              "name": "Horoscope"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gemini",
+              "id": "1138860889631629312",
+              "name": "Gemini"
+            }
+          }
+        ],
+        "conversation_id": "2129815539933753634",
+        "created_at": "2026-12-07T05:49:29.000Z",
+        "display_text_range": [
+          0,
+          76
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T06:49:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129815539933753634"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 46,
+              "start": 39,
+              "tag": "Gemini"
+            },
+            {
+              "end": 52,
+              "start": 47,
+              "tag": "AI拟人"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1970363924941021185",
+              "start": 3,
+              "username": "hhxk233"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/362fDFY65w",
+              "end": 76,
+              "expanded_url": "https://x.com/hhxk233/status/2129606798932140455/photo/1",
+              "media_key": "3_2124830317890424832",
+              "start": 53,
+              "url": "https://t.co/362fDFY65w"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129815539933753634",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124830317890424832"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 10
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129606798932140455",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @hhxk233: 来点简笔画头像！\n今天的是gemini的头像喵！\n\n#Gemini #AI拟人 https://t.co/362fDFY65w"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124830317890424832"
+          ]
+        },
+        "author_id": "1970363924941021185",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Horoscope",
+              "id": "1068226612380889088",
+              "name": "Horoscope"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Gemini",
+              "id": "1138860889631629312",
+              "name": "Gemini"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Horoscope",
+              "id": "1068226612380889088",
+              "name": "Horoscope"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gemini",
+              "id": "1138860889631629312",
+              "name": "Gemini"
+            }
+          }
+        ],
+        "conversation_id": "2129606798932140455",
+        "created_at": "2026-12-06T16:00:01.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T17:00:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129606798932140455"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 33,
+              "start": 26,
+              "tag": "Gemini"
+            },
+            {
+              "end": 39,
+              "start": 34,
+              "tag": "AI拟人"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/362fDFY65w",
+              "end": 63,
+              "expanded_url": "https://x.com/hhxk233/status/2129606798932140455/photo/1",
+              "media_key": "3_2124830317890424832",
+              "start": 40,
+              "url": "https://t.co/362fDFY65w"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129606798932140455",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124830317890424832"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 32,
+          "impression_count": 3120,
+          "like_count": 205,
+          "quote_count": 0,
+          "reply_count": 8,
+          "retweet_count": 10
+        },
+        "reply_settings": "everyone",
+        "text": "来点简笔画头像！\n今天的是gemini的头像喵！\n\n#Gemini #AI拟人 https://t.co/362fDFY65w"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "afdian.com/a/KiriakigawaN…",
+                "end": 23,
+                "expanded_url": "https://afdian.com/a/KiriakigawaNozomi",
+                "start": 0,
+                "url": "https://t.co/B6FMQpNXft"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2129815539933753634",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1950,
+          "following_count": 1593,
+          "like_count": 32667,
+          "listed_count": 5,
+          "media_count": 998,
+          "tweet_count": 9008
+        },
+        "url": "https://t.co/B6FMQpNXft",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T05:45:51.000Z",
+        "description": "研究 AI 们的炒股能力，比较表现与思路；把这群可爱小家伙的故事画成漫画。AI trading research & cute comics.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ai-comic-hhxk233.pages.dev",
+                "end": 23,
+                "expanded_url": "https://ai-comic-hhxk233.pages.dev/",
+                "start": 0,
+                "url": "https://t.co/4m1JlC4mlJ"
+              }
+            ]
+          }
+        },
+        "id": "1970363924941021185",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2129813636025901251",
+        "name": "hhxk233",
+        "pinned_tweet_id": "2128851831484817800",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1970363924941021185/1796266480",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115964679591690241/k6De_kF-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5054,
+          "following_count": 4602,
+          "like_count": 12112,
+          "listed_count": 7,
+          "media_count": 1010,
+          "tweet_count": 18444
+        },
+        "url": "https://t.co/4m1JlC4mlJ",
+        "username": "hhxk233",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

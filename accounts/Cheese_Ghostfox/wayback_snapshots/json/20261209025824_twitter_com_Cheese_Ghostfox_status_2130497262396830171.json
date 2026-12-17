@@ -1,0 +1,365 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2130142116139634688"
+      ],
+      "media_source_tweet_id": [
+        "2130142125123940364"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "conversation_id": "2130497262396830171",
+    "created_at": "2026-12-09T02:58:24.000Z",
+    "display_text_range": [
+      0,
+      85
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T03:58:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130497262396830171"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 51,
+          "start": 42,
+          "tag": "エンドフィールド"
+        },
+        {
+          "end": 61,
+          "start": 52,
+          "tag": "Endfield"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 19,
+          "id": "3089142667",
+          "start": 3,
+          "username": "64a7ae722eaa46c"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/NkOcEBiEKN",
+          "end": 85,
+          "expanded_url": "https://x.com/64a7ae722eaa46c/status/2130142125123940364/photo/1",
+          "media_key": "3_2130142116139634688",
+          "start": 62,
+          "url": "https://t.co/NkOcEBiEKN"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130497262396830171",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2130142116139634688"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 8
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130142125123940364",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @64a7ae722eaa46c: 管理人 / Endministrator\n#エンドフィールド\n#Endfield https://t.co/NkOcEBiEKN"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1280,
+        "media_key": "3_2130142116139634688",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY_I9_maEAAJCNA.jpg",
+        "width": 768
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130142116139634688"
+          ],
+          "media_source_tweet_id": [
+            "2130142125123940364"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "conversation_id": "2130497262396830171",
+        "created_at": "2026-12-09T02:58:24.000Z",
+        "display_text_range": [
+          0,
+          85
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T03:58:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130497262396830171"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 51,
+              "start": 42,
+              "tag": "エンドフィールド"
+            },
+            {
+              "end": 61,
+              "start": 52,
+              "tag": "Endfield"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 19,
+              "id": "3089142667",
+              "start": 3,
+              "username": "64a7ae722eaa46c"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/NkOcEBiEKN",
+              "end": 85,
+              "expanded_url": "https://x.com/64a7ae722eaa46c/status/2130142125123940364/photo/1",
+              "media_key": "3_2130142116139634688",
+              "start": 62,
+              "url": "https://t.co/NkOcEBiEKN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130497262396830171",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2130142116139634688"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 8
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130142125123940364",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @64a7ae722eaa46c: 管理人 / Endministrator\n#エンドフィールド\n#Endfield https://t.co/NkOcEBiEKN"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130142116139634688"
+          ]
+        },
+        "author_id": "3089142667",
+        "conversation_id": "2130142125123940364",
+        "created_at": "2026-12-08T03:27:13.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T04:27:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130142125123940364"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 30,
+              "start": 21,
+              "tag": "エンドフィールド"
+            },
+            {
+              "end": 40,
+              "start": 31,
+              "tag": "Endfield"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/NkOcEBiEKN",
+              "end": 64,
+              "expanded_url": "https://x.com/64a7ae722eaa46c/status/2130142125123940364/photo/1",
+              "media_key": "3_2130142116139634688",
+              "start": 41,
+              "url": "https://t.co/NkOcEBiEKN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130142125123940364",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2130142116139634688"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 16,
+          "impression_count": 1302,
+          "like_count": 176,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 8
+        },
+        "reply_settings": "everyone",
+        "text": "管理人 / Endministrator\n#エンドフィールド\n#Endfield https://t.co/NkOcEBiEKN"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "afdian.com/a/KiriakigawaN…",
+                "end": 23,
+                "expanded_url": "https://afdian.com/a/KiriakigawaNozomi",
+                "start": 0,
+                "url": "https://t.co/B6FMQpNXft"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2130497262396830171",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1959,
+          "following_count": 1594,
+          "like_count": 32937,
+          "listed_count": 5,
+          "media_count": 1002,
+          "tweet_count": 9064
+        },
+        "url": "https://t.co/B6FMQpNXft",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-03-16T11:13:42.000Z",
+        "description": "AI絵投稿垢　/　AI Art Submission Account\npixiv : https://t.co/sw4fVt3N4n\npatreon : https://t.co/OGkBXXSDJJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/20959004",
+                "end": 66,
+                "expanded_url": "https://www.pixiv.net/users/20959004",
+                "start": 43,
+                "url": "https://t.co/sw4fVt3N4n"
+              },
+              {
+                "display_url": "patreon.com/cw/Wammaaa",
+                "end": 100,
+                "expanded_url": "https://www.patreon.com/cw/Wammaaa",
+                "start": 77,
+                "url": "https://t.co/OGkBXXSDJJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "patreon.com/cw/Wammaaa",
+                "end": 23,
+                "expanded_url": "https://www.patreon.com/cw/Wammaaa",
+                "start": 0,
+                "url": "https://t.co/OGkBXXSDJJ"
+              }
+            ]
+          }
+        },
+        "id": "3089142667",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130486619937644861",
+        "name": "Wammaaa",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037500833278124032/qTVS7ens_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 463,
+          "following_count": 624,
+          "like_count": 186,
+          "listed_count": 3,
+          "media_count": 250,
+          "tweet_count": 250
+        },
+        "url": "https://t.co/OGkBXXSDJJ",
+        "username": "64a7ae722eaa46c",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

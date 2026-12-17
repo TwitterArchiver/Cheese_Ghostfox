@@ -1,0 +1,477 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117441884478144512"
+      ],
+      "media_source_tweet_id": [
+        "2117441904598200450"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1390782787301494785",
+          "name": "Touhou Project"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1390782787301494785",
+          "name": "Touhou Project"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1403427158953922560",
+          "name": "Shooting games"
+        }
+      }
+    ],
+    "conversation_id": "2129775379993014558",
+    "created_at": "2026-12-07T03:09:54.000Z",
+    "display_text_range": [
+      0,
+      110
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T04:09:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129775379993014558"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 67,
+          "start": 57,
+          "tag": "東方Project"
+        },
+        {
+          "end": 73,
+          "start": 68,
+          "tag": "レイマリ"
+        },
+        {
+          "end": 80,
+          "start": 74,
+          "tag": "霧雨魔理沙"
+        },
+        {
+          "end": 86,
+          "start": 81,
+          "tag": "博麗霊夢"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1499778467537162241",
+          "start": 3,
+          "username": "Ysu2211"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/YEFteAmwhR",
+          "end": 110,
+          "expanded_url": "https://x.com/Ysu2211/status/2117441904598200450/photo/1",
+          "media_key": "3_2117441884478144512",
+          "start": 87,
+          "url": "https://t.co/YEFteAmwhR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129775379993014558",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2117441884478144512"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 23
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117441904598200450",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Ysu2211: +* ﾟ ﾟ ﾟ ﾟ ゜ﾟ *+:₂ ₀ ₂ ₆:+* ﾟ ﾟ ﾟ ﾟ ゜ﾟ *+:\n\n#東方Project #レイマリ #霧雨魔理沙 #博麗霊夢 https://t.co/YEFteAmwhR"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2117441884478144512",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWKqLNzagAAgb7M.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117441884478144512"
+          ],
+          "media_source_tweet_id": [
+            "2117441904598200450"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1390782787301494785",
+              "name": "Touhou Project"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1390782787301494785",
+              "name": "Touhou Project"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1403427158953922560",
+              "name": "Shooting games"
+            }
+          }
+        ],
+        "conversation_id": "2129775379993014558",
+        "created_at": "2026-12-07T03:09:54.000Z",
+        "display_text_range": [
+          0,
+          110
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T04:09:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129775379993014558"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 67,
+              "start": 57,
+              "tag": "東方Project"
+            },
+            {
+              "end": 73,
+              "start": 68,
+              "tag": "レイマリ"
+            },
+            {
+              "end": 80,
+              "start": 74,
+              "tag": "霧雨魔理沙"
+            },
+            {
+              "end": 86,
+              "start": 81,
+              "tag": "博麗霊夢"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1499778467537162241",
+              "start": 3,
+              "username": "Ysu2211"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/YEFteAmwhR",
+              "end": 110,
+              "expanded_url": "https://x.com/Ysu2211/status/2117441904598200450/photo/1",
+              "media_key": "3_2117441884478144512",
+              "start": 87,
+              "url": "https://t.co/YEFteAmwhR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129775379993014558",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2117441884478144512"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 23
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117441904598200450",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Ysu2211: +* ﾟ ﾟ ﾟ ﾟ ゜ﾟ *+:₂ ₀ ₂ ₆:+* ﾟ ﾟ ﾟ ﾟ ゜ﾟ *+:\n\n#東方Project #レイマリ #霧雨魔理沙 #博麗霊夢 https://t.co/YEFteAmwhR"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117441884478144512"
+          ]
+        },
+        "author_id": "1499778467537162241",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1390782787301494785",
+              "name": "Touhou Project"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1390782787301494785",
+              "name": "Touhou Project"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1403427158953922560",
+              "name": "Shooting games"
+            }
+          }
+        ],
+        "conversation_id": "1550011106415915009",
+        "created_at": "2026-11-03T02:21:04.000Z",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T03:21:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117441904598200450"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 54,
+              "start": 44,
+              "tag": "東方Project"
+            },
+            {
+              "end": 60,
+              "start": 55,
+              "tag": "レイマリ"
+            },
+            {
+              "end": 67,
+              "start": 61,
+              "tag": "霧雨魔理沙"
+            },
+            {
+              "end": 73,
+              "start": 68,
+              "tag": "博麗霊夢"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/YEFteAmwhR",
+              "end": 97,
+              "expanded_url": "https://x.com/Ysu2211/status/2117441904598200450/photo/1",
+              "media_key": "3_2117441884478144512",
+              "start": 74,
+              "url": "https://t.co/YEFteAmwhR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117441904598200450",
+        "in_reply_to_user_id": "1499778467537162241",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2117441884478144512"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 23,
+          "impression_count": 6518,
+          "like_count": 197,
+          "quote_count": 2,
+          "reply_count": 2,
+          "retweet_count": 23
+        },
+        "referenced_tweets": [
+          {
+            "id": "1985193376896221191",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "+* ﾟ ﾟ ﾟ ﾟ ゜ﾟ *+:₂ ₀ ₂ ₆:+* ﾟ ﾟ ﾟ ﾟ ゜ﾟ *+:\n\n#東方Project #レイマリ #霧雨魔理沙 #博麗霊夢 https://t.co/YEFteAmwhR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "afdian.com/a/KiriakigawaN…",
+                "end": 23,
+                "expanded_url": "https://afdian.com/a/KiriakigawaNozomi",
+                "start": 0,
+                "url": "https://t.co/B6FMQpNXft"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2129775379993014558",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1951,
+          "following_count": 1593,
+          "like_count": 32654,
+          "listed_count": 5,
+          "media_count": 996,
+          "tweet_count": 9000
+        },
+        "url": "https://t.co/B6FMQpNXft",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-03-04T16:07:28.000Z",
+        "description": "🇨🇳 | cosplayer｜Arknights、Touhou and more | 今日も楽しく過ごしましょう✨｜低浮上🥺",
+        "id": "1499778467537162241",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129652775328055414",
+        "name": "元素Ysu",
+        "pinned_tweet_id": "2117441904598200450",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1499778467537162241/1664733168",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2086947006971617280/vem5FmJa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14370,
+          "following_count": 175,
+          "like_count": 2278,
+          "listed_count": 72,
+          "media_count": 556,
+          "tweet_count": 2139
+        },
+        "url": "",
+        "username": "Ysu2211",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

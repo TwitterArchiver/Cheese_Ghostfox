@@ -1,0 +1,304 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1620506107306479617",
+    "conversation_id": "2127565461487538655",
+    "created_at": "2026-12-01T00:48:28.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T01:48:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127565461487538655"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "541561331",
+          "start": 3,
+          "username": "ruize214"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127565461487538655",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 12
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127337660503171572",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ruize214: Hi, 我是来自中国的独立开发者🇨🇳\n\n我正在做《怪兽战线》，这是一款即时战术+轻度肉鸽的策略游戏；玩家操控怪兽摧毁人类岛屿，然后把掠夺资源变得更强\n\n游戏Demo这两天刚刚推出！希望大家都来试试！\n社交媒体好难😭也希望能和大家交上朋友\n\n游戏链接我…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1620506107306479617",
+        "conversation_id": "2127565461487538655",
+        "created_at": "2026-12-01T00:48:28.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T01:48:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127565461487538655"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "541561331",
+              "start": 3,
+              "username": "ruize214"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127565461487538655",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 12
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127337660503171572",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ruize214: Hi, 我是来自中国的独立开发者🇨🇳\n\n我正在做《怪兽战线》，这是一款即时战术+轻度肉鸽的策略游戏；玩家操控怪兽摧毁人类岛屿，然后把掠夺资源变得更强\n\n游戏Demo这两天刚刚推出！希望大家都来试试！\n社交媒体好难😭也希望能和大家交上朋友\n\n游戏链接我…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "541561331",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Video Game Publisher",
+              "id": "1070028312276127746",
+              "name": "Game development"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1403407197669715972",
+              "name": "Indie games"
+            }
+          }
+        ],
+        "conversation_id": "2127337660503171572",
+        "created_at": "2026-11-30T09:43:16.000Z",
+        "display_text_range": [
+          0,
+          165
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T10:43:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127337660503171572"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 139,
+              "start": 130,
+              "tag": "indiedev"
+            },
+            {
+              "end": 148,
+              "start": 140,
+              "tag": "gamedev"
+            },
+            {
+              "end": 165,
+              "start": 149,
+              "tag": "gamedevelopment"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127337660503171572",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 6685,
+          "like_count": 115,
+          "quote_count": 0,
+          "reply_count": 23,
+          "retweet_count": 12
+        },
+        "reply_settings": "everyone",
+        "text": "Hi, 我是来自中国的独立开发者🇨🇳\n\n我正在做《怪兽战线》，这是一款即时战术+轻度肉鸽的策略游戏；玩家操控怪兽摧毁人类岛屿，然后把掠夺资源变得更强\n\n游戏Demo这两天刚刚推出！希望大家都来试试！\n社交媒体好难😭也希望能和大家交上朋友\n\n游戏链接我放评论了\n#indiedev #gamedev #gamedevelopment"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "afdian.com/a/KiriakigawaN…",
+                "end": 23,
+                "expanded_url": "https://afdian.com/a/KiriakigawaNozomi",
+                "start": 0,
+                "url": "https://t.co/B6FMQpNXft"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2127565473260925041",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1938,
+          "following_count": 1579,
+          "like_count": 31920,
+          "listed_count": 5,
+          "media_count": 977,
+          "tweet_count": 8860
+        },
+        "url": "https://t.co/B6FMQpNXft",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-03-31T11:04:05.000Z",
+        "description": "Solo game dev. Making Kaiju Tactic now. Steam link: https://t.co/htg8hSMiJw",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "store.steampowered.com/app/4276390",
+                "end": 75,
+                "expanded_url": "https://store.steampowered.com/app/4276390",
+                "start": 52,
+                "url": "https://t.co/htg8hSMiJw"
+              }
+            ]
+          }
+        },
+        "id": "541561331",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127422402934251530",
+        "name": "MiKi_WishListKaijuInc.",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/541561331/1522490011",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/980020010369261568/5i49cjLc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 78,
+          "following_count": 26,
+          "like_count": 77,
+          "listed_count": 0,
+          "media_count": 23,
+          "tweet_count": 57
+        },
+        "url": "",
+        "username": "ruize214",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

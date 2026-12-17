@@ -1,0 +1,478 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2120584585776173056"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10026378521",
+          "name": "Google "
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1436053202835689485",
+          "name": "Events"
+        }
+      }
+    ],
+    "conversation_id": "2120584620593086611",
+    "created_at": "2026-11-11T18:29:06.000Z",
+    "display_text_range": [
+      0,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T19:29:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120584620593086611"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/4KPDHtBWx0",
+          "end": 34,
+          "expanded_url": "https://x.com/Cheese_Ghostfox/status/2120584620593086611/video/1",
+          "media_key": "13_2120584585776173056",
+          "start": 11,
+          "url": "https://t.co/4KPDHtBWx0"
+        },
+        {
+          "display_url": "x.com/Cheese_Ghostfo…",
+          "end": 58,
+          "expanded_url": "https://twitter.com/Cheese_Ghostfox/status/2120564805966954904",
+          "start": 35,
+          "url": "https://t.co/WpaNY9CLCE"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120584620593086611",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2120584585776173056"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120564805966954904",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "基米奈神异小视频(x https://t.co/4KPDHtBWx0 https://t.co/WpaNY9CLCE"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 10026,
+        "height": 720,
+        "media_key": "13_2120584585776173056",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2120584585776173056/img/i-LP_M1JXvls6VYF.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120584585776173056/vid/avc1/480x270/eNBGOxRZKm4n5lvL.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120584585776173056/vid/avc1/640x360/rGQ39EOyVjj1oHCi.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120584585776173056/vid/avc1/1280x720/VD2LwtBGusOlag2F.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2120584585776173056/pl/X5cKtc5YxRrleNKW.m3u8"
+          }
+        ],
+        "width": 1280
+      },
+      {
+        "height": 1142,
+        "media_key": "3_2120564798756954112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW3CcwEbIAAGOTC.jpg",
+        "width": 962
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2120584585776173056"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          }
+        ],
+        "conversation_id": "2120584620593086611",
+        "created_at": "2026-11-11T18:29:06.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T19:29:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120584620593086611"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/4KPDHtBWx0",
+              "end": 34,
+              "expanded_url": "https://x.com/Cheese_Ghostfox/status/2120584620593086611/video/1",
+              "media_key": "13_2120584585776173056",
+              "start": 11,
+              "url": "https://t.co/4KPDHtBWx0"
+            },
+            {
+              "display_url": "x.com/Cheese_Ghostfo…",
+              "end": 58,
+              "expanded_url": "https://twitter.com/Cheese_Ghostfox/status/2120564805966954904",
+              "start": 35,
+              "url": "https://t.co/WpaNY9CLCE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120584620593086611",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2120584585776173056"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120564805966954904",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "基米奈神异小视频(x https://t.co/4KPDHtBWx0 https://t.co/WpaNY9CLCE"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120564798756954112"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1395474411180892160",
+              "name": "Google brand conversation"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          }
+        ],
+        "conversation_id": "2120564805966954904",
+        "created_at": "2026-11-11T17:10:22.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T18:10:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120564805966954904"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1965856473084473347",
+              "start": 0,
+              "username": "antigravity"
+            },
+            {
+              "end": 24,
+              "id": "1806359170830172162",
+              "start": 14,
+              "username": "GeminiApp"
+            },
+            {
+              "end": 33,
+              "id": "20536157",
+              "start": 26,
+              "username": "Google"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/XiP215tK1N",
+              "end": 165,
+              "expanded_url": "https://x.com/Cheese_Ghostfox/status/2120564805966954904/photo/1",
+              "media_key": "3_2120564798756954112",
+              "start": 142,
+              "url": "https://t.co/XiP215tK1N"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120564805966954904",
+        "in_reply_to_user_id": "1965856473084473347",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2120564798756954112"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 53,
+          "like_count": 2,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "@antigravity \n@GeminiApp \n@Google \nU shoud spit on U fucking product manager 's face and fire that guy\nUse a Gemini on it will be way better😓 https://t.co/XiP215tK1N"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/CheeseGhostfox",
+                "end": 23,
+                "expanded_url": "https://github.com/CheeseGhostfox",
+                "start": 0,
+                "url": "https://t.co/COn8ugIjyQ"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2120584620593086611",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1930,
+          "following_count": 1580,
+          "like_count": 29726,
+          "listed_count": 5,
+          "media_count": 938,
+          "tweet_count": 8605
+        },
+        "url": "https://t.co/COn8ugIjyQ",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2042749771337564160/AgOFPEL3_bigger.jpg",
+          "description": "Google",
+          "url": "https://twitter.com/Google",
+          "user_id": [
+            "20536157"
+          ]
+        },
+        "created_at": "2025-09-10T19:15:00.000Z",
+        "description": "An agent-first software development platform @GoogleDeepMind",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 60,
+                "start": 45,
+                "username": "GoogleDeepMind"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "antigravity.google",
+                "end": 23,
+                "expanded_url": "https://antigravity.google/",
+                "start": 0,
+                "url": "https://t.co/xhI6Xc2eX4"
+              }
+            ]
+          }
+        },
+        "id": "1965856473084473347",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120556425957068918",
+        "name": "Google Antigravity",
+        "pinned_tweet_id": "2117376966059786330",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1965856473084473347/1763427646",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1990585614279049216/-Zz6T2nk_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 209902,
+          "following_count": 20,
+          "like_count": 139,
+          "listed_count": 1498,
+          "media_count": 227,
+          "tweet_count": 452
+        },
+        "url": "https://t.co/xhI6Xc2eX4",
+        "username": "antigravity",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

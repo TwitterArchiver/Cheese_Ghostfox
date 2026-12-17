@@ -1,0 +1,359 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2118922696658669568"
+      ],
+      "media_source_tweet_id": [
+        "2118922760806432988"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "conversation_id": "2119062990863683719",
+    "created_at": "2026-11-07T13:42:41.000Z",
+    "display_text_range": [
+      0,
+      73
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T14:42:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119062990863683719"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 43,
+          "start": 39,
+          "tag": "黄仁勋"
+        },
+        {
+          "end": 49,
+          "start": 45,
+          "tag": "奥特曼"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2086400185807020032",
+          "start": 3,
+          "username": "EnoTZ2009"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/94S9fz258p",
+          "end": 73,
+          "expanded_url": "https://x.com/EnoTZ2009/status/2118922760806432988/video/1",
+          "media_key": "13_2118922696658669568",
+          "start": 50,
+          "url": "https://t.co/94S9fz258p"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119062990863683719",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2118922696658669568"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 111
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118922760806432988",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @EnoTZ2009: 海力士HBM内存被抢疯就给你们拿回去做这个？\n\n#黄仁勋\n #奥特曼 https://t.co/94S9fz258p"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 97500,
+        "height": 720,
+        "media_key": "13_2118922696658669568",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2118922696658669568/img/qBMxAiomLEbj6_6I.jpg",
+        "public_metrics": {
+          "view_count": 45258
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118922696658669568/vid/avc1/480x270/HfDlUtvOy6piIvDY.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118922696658669568/vid/avc1/640x360/qR3dKa2PfSK-Dlqw.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118922696658669568/vid/avc1/1280x720/j563MDNKthWR3hhy.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2118922696658669568/pl/M9VYh93bkYYQSowy.m3u8?v=d59"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2118922696658669568"
+          ],
+          "media_source_tweet_id": [
+            "2118922760806432988"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "conversation_id": "2119062990863683719",
+        "created_at": "2026-11-07T13:42:41.000Z",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T14:42:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119062990863683719"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 43,
+              "start": 39,
+              "tag": "黄仁勋"
+            },
+            {
+              "end": 49,
+              "start": 45,
+              "tag": "奥特曼"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2086400185807020032",
+              "start": 3,
+              "username": "EnoTZ2009"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/94S9fz258p",
+              "end": 73,
+              "expanded_url": "https://x.com/EnoTZ2009/status/2118922760806432988/video/1",
+              "media_key": "13_2118922696658669568",
+              "start": 50,
+              "url": "https://t.co/94S9fz258p"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119062990863683719",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2118922696658669568"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 111
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118922760806432988",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @EnoTZ2009: 海力士HBM内存被抢疯就给你们拿回去做这个？\n\n#黄仁勋\n #奥特曼 https://t.co/94S9fz258p"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2118922696658669568"
+          ]
+        },
+        "author_id": "2086400185807020032",
+        "conversation_id": "2118922760806432988",
+        "created_at": "2026-11-07T04:25:28.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T05:25:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118922760806432988"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 28,
+              "start": 24,
+              "tag": "黄仁勋"
+            },
+            {
+              "end": 34,
+              "start": 30,
+              "tag": "奥特曼"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/94S9fz258p",
+              "end": 58,
+              "expanded_url": "https://x.com/EnoTZ2009/status/2118922760806432988/video/1",
+              "media_key": "13_2118922696658669568",
+              "start": 35,
+              "url": "https://t.co/94S9fz258p"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118922760806432988",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2118922696658669568"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 304,
+          "impression_count": 78212,
+          "like_count": 1155,
+          "quote_count": 10,
+          "reply_count": 46,
+          "retweet_count": 111
+        },
+        "reply_settings": "everyone",
+        "text": "海力士HBM内存被抢疯就给你们拿回去做这个？\n\n#黄仁勋\n #奥特曼 https://t.co/94S9fz258p"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/CheeseGhostfox",
+                "end": 23,
+                "expanded_url": "https://github.com/CheeseGhostfox",
+                "start": 0,
+                "url": "https://t.co/COn8ugIjyQ"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2119062990863683719",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1922,
+          "following_count": 1573,
+          "like_count": 29137,
+          "listed_count": 6,
+          "media_count": 925,
+          "tweet_count": 8550
+        },
+        "url": "https://t.co/COn8ugIjyQ",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-09T10:35:42.000Z",
+        "description": "CPE，物联卡流量卡发烧玩家\n物理机，云主机，服务器爱好者\n科技圈该溜子\n游戏癌晚期",
+        "id": "2086400185807020032",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2119058631140442273",
+        "name": "EnoTZ",
+        "pinned_tweet_id": "2099530125520056538",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2086400185807020032/1786870588",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2086401635018805248/i3Cg7YrY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1736,
+          "following_count": 919,
+          "like_count": 2845,
+          "listed_count": 5,
+          "media_count": 747,
+          "tweet_count": 2755
+        },
+        "url": "",
+        "username": "EnoTZ2009",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

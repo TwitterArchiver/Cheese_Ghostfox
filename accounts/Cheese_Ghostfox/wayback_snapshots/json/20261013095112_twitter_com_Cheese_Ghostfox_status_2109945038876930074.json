@@ -1,0 +1,298 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109686527223881728"
+      ],
+      "media_source_tweet_id": [
+        "2109686791121097139"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "conversation_id": "2109945038876930074",
+    "created_at": "2026-10-13T09:51:12.000Z",
+    "display_text_range": [
+      0,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T10:51:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109945038876930074"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2090803130917421056",
+          "start": 3,
+          "username": "Joinpuig"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Ya7xoMrknq",
+          "end": 50,
+          "expanded_url": "https://x.com/Joinpuig/status/2109686791121097139/photo/1",
+          "media_key": "3_2109686527223881728",
+          "start": 27,
+          "url": "https://t.co/Ya7xoMrknq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109945038876930074",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2109686527223881728"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 83
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109686791121097139",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Joinpuig: 火の燒く雲teto（＾_ https://t.co/Ya7xoMrknq"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2109686527223881728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUccuAqbYAAYaxp.jpg",
+        "width": 3104
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109686527223881728"
+          ],
+          "media_source_tweet_id": [
+            "2109686791121097139"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "conversation_id": "2109945038876930074",
+        "created_at": "2026-10-13T09:51:12.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T10:51:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109945038876930074"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2090803130917421056",
+              "start": 3,
+              "username": "Joinpuig"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Ya7xoMrknq",
+              "end": 50,
+              "expanded_url": "https://x.com/Joinpuig/status/2109686791121097139/photo/1",
+              "media_key": "3_2109686527223881728",
+              "start": 27,
+              "url": "https://t.co/Ya7xoMrknq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109945038876930074",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2109686527223881728"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 83
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109686791121097139",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Joinpuig: 火の燒く雲teto（＾_ https://t.co/Ya7xoMrknq"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109686527223881728"
+          ]
+        },
+        "author_id": "2090803130917421056",
+        "conversation_id": "2109686791121097139",
+        "created_at": "2026-10-12T16:45:01.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T17:45:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109686791121097139"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Ya7xoMrknq",
+              "end": 36,
+              "expanded_url": "https://x.com/Joinpuig/status/2109686791121097139/photo/1",
+              "media_key": "3_2109686527223881728",
+              "start": 13,
+              "url": "https://t.co/Ya7xoMrknq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109686791121097139",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2109686527223881728"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 102,
+          "impression_count": 5521,
+          "like_count": 1223,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 83
+        },
+        "reply_settings": "everyone",
+        "text": "火の燒く雲teto（＾_ https://t.co/Ya7xoMrknq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/CheeseGhostfox",
+                "end": 23,
+                "expanded_url": "https://github.com/CheeseGhostfox",
+                "start": 0,
+                "url": "https://t.co/COn8ugIjyQ"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2109945038876930074",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1857,
+          "following_count": 1546,
+          "like_count": 27162,
+          "listed_count": 6,
+          "media_count": 895,
+          "tweet_count": 8183
+        },
+        "url": "https://t.co/COn8ugIjyQ",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-21T14:10:12.000Z",
+        "description": "「どんな音楽を聴いてるの？」って聞くと「ブルースでちょっと憂鬱な感じの」と言うんだね。じゃあ、次憂鬱になったら呼んでね。君は冷たい青みたいで、大海のように計り知れないんだよ。🥶🫂🧙🧙‍♂️🧞‍♀️🧵🪡🧥👕👖🩲🩳👔🩴🥿🧢🧳🐟🐬🐳🌎❄️💨💧💦🌊🫐🥣🥏",
+        "id": "2090803130917421056",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109855869936824645",
+        "name": "Join",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2090803130917421056/1791706031",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090804038011162624/J6_j1FAj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 548,
+          "following_count": 23,
+          "like_count": 786,
+          "listed_count": 1,
+          "media_count": 45,
+          "tweet_count": 59
+        },
+        "url": "",
+        "username": "Joinpuig",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

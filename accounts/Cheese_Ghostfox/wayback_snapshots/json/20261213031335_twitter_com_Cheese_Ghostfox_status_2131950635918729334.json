@@ -1,0 +1,428 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2131449605909016576"
+      ],
+      "media_source_tweet_id": [
+        "2131544561545556441"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1265660441822281728",
+          "name": "Art"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1537182142450372608",
+          "name": "AI image generation"
+        }
+      }
+    ],
+    "conversation_id": "2131950635918729334",
+    "created_at": "2026-12-13T03:13:35.000Z",
+    "display_text_range": [
+      0,
+      72
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T04:13:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131950635918729334"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 48,
+          "start": 38,
+          "tag": "AIArtwork"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2098309354143502336",
+          "start": 3,
+          "username": "TsuSincxlb"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ciBaVbmlaM",
+          "end": 72,
+          "expanded_url": "https://x.com/TsuSincxlb/status/2131544561545556441/photo/1",
+          "media_key": "3_2131449605909016576",
+          "start": 49,
+          "url": "https://t.co/ciBaVbmlaM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131950635918729334",
+    "lang": "in",
+    "media_metadata": [
+      {
+        "media_key": "3_2131449605909016576"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 14
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131544561545556441",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @TsuSincxlb: Gemini &amp;&amp; Sky #AIArtwork https://t.co/ciBaVbmlaM"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1088,
+        "media_key": "3_2131449605909016576",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZRuH6jacAAfzxG.jpg",
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131449605909016576"
+          ],
+          "media_source_tweet_id": [
+            "2131544561545556441"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1537182142450372608",
+              "name": "AI image generation"
+            }
+          }
+        ],
+        "conversation_id": "2131950635918729334",
+        "created_at": "2026-12-13T03:13:35.000Z",
+        "display_text_range": [
+          0,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T04:13:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131950635918729334"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 48,
+              "start": 38,
+              "tag": "AIArtwork"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2098309354143502336",
+              "start": 3,
+              "username": "TsuSincxlb"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ciBaVbmlaM",
+              "end": 72,
+              "expanded_url": "https://x.com/TsuSincxlb/status/2131544561545556441/photo/1",
+              "media_key": "3_2131449605909016576",
+              "start": 49,
+              "url": "https://t.co/ciBaVbmlaM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131950635918729334",
+        "lang": "in",
+        "media_metadata": [
+          {
+            "media_key": "3_2131449605909016576"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 14
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131544561545556441",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @TsuSincxlb: Gemini &amp;&amp; Sky #AIArtwork https://t.co/ciBaVbmlaM"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131449605909016576"
+          ]
+        },
+        "author_id": "2098309354143502336",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1537182142450372608",
+              "name": "AI image generation"
+            }
+          }
+        ],
+        "conversation_id": "2131544561545556441",
+        "created_at": "2026-12-12T00:20:00.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T01:20:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131544561545556441"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 32,
+              "start": 22,
+              "tag": "AIArtwork"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ciBaVbmlaM",
+              "end": 56,
+              "expanded_url": "https://x.com/TsuSincxlb/status/2131544561545556441/photo/1",
+              "media_key": "3_2131449605909016576",
+              "start": 33,
+              "url": "https://t.co/ciBaVbmlaM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131544561545556441",
+        "lang": "in",
+        "media_metadata": [
+          {
+            "media_key": "3_2131449605909016576"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 79,
+          "impression_count": 5676,
+          "like_count": 338,
+          "quote_count": 0,
+          "reply_count": 14,
+          "retweet_count": 14
+        },
+        "reply_settings": "everyone",
+        "text": "Gemini &amp;&amp; Sky #AIArtwork https://t.co/ciBaVbmlaM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "afdian.com/a/KiriakigawaN…",
+                "end": 23,
+                "expanded_url": "https://afdian.com/a/KiriakigawaNozomi",
+                "start": 0,
+                "url": "https://t.co/B6FMQpNXft"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2131950635918729334",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1963,
+          "following_count": 1591,
+          "like_count": 33301,
+          "listed_count": 5,
+          "media_count": 1008,
+          "tweet_count": 9161
+        },
+        "url": "https://t.co/B6FMQpNXft",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-11T07:16:01.000Z",
+        "description": "𝑨𝑰  𝑨𝑹𝑻 \n学习，探索，创造自己想象中的画面\n很高兴认识你~",
+        "id": "2098309354143502336",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131950372860346511",
+        "name": "TsuSin",
+        "pinned_tweet_id": "2130284669493215502",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2098309354143502336/1796286970",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109244988249051136/I5BKETDm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4683,
+          "following_count": 3911,
+          "like_count": 15776,
+          "listed_count": 9,
+          "media_count": 385,
+          "tweet_count": 9789
+        },
+        "url": "",
+        "username": "TsuSincxlb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

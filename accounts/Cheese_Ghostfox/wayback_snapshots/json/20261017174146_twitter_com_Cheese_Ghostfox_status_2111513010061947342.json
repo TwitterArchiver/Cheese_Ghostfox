@@ -1,0 +1,313 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111424461920714752"
+      ],
+      "media_source_tweet_id": [
+        "2111424605802140131"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "conversation_id": "2111513010061947342",
+    "created_at": "2026-10-17T17:41:46.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T18:41:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111513010061947342"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1977287222899752966",
+          "start": 3,
+          "username": "h_ss_i"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/UdfNI1Fquz",
+          "end": 43,
+          "expanded_url": "https://x.com/h_ss_i/status/2111424605802140131/photo/1",
+          "media_key": "3_2111424461920714752",
+          "start": 20,
+          "url": "https://t.co/UdfNI1Fquz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111513010061947342",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2111424461920714752"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 185
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111424605802140131",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @h_ss_i: らくがき．．． https://t.co/UdfNI1Fquz"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1600,
+        "media_key": "3_2111424461920714752",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU1JXH7awAAe7Ap.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111424461920714752"
+          ],
+          "media_source_tweet_id": [
+            "2111424605802140131"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "conversation_id": "2111513010061947342",
+        "created_at": "2026-10-17T17:41:46.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T18:41:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111513010061947342"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1977287222899752966",
+              "start": 3,
+              "username": "h_ss_i"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/UdfNI1Fquz",
+              "end": 43,
+              "expanded_url": "https://x.com/h_ss_i/status/2111424605802140131/photo/1",
+              "media_key": "3_2111424461920714752",
+              "start": 20,
+              "url": "https://t.co/UdfNI1Fquz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111513010061947342",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2111424461920714752"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 185
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111424605802140131",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @h_ss_i: らくがき．．． https://t.co/UdfNI1Fquz"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111424461920714752"
+          ]
+        },
+        "author_id": "1977287222899752966",
+        "conversation_id": "2111424605802140131",
+        "created_at": "2026-10-17T11:50:29.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T12:50:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111424605802140131"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/UdfNI1Fquz",
+              "end": 31,
+              "expanded_url": "https://x.com/h_ss_i/status/2111424605802140131/photo/1",
+              "media_key": "3_2111424461920714752",
+              "start": 8,
+              "url": "https://t.co/UdfNI1Fquz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111424605802140131",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2111424461920714752"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 334,
+          "impression_count": 15073,
+          "like_count": 2307,
+          "quote_count": 2,
+          "reply_count": 7,
+          "retweet_count": 185
+        },
+        "reply_settings": "everyone",
+        "text": "らくがき．．． https://t.co/UdfNI1Fquz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/CheeseGhostfox",
+                "end": 23,
+                "expanded_url": "https://github.com/CheeseGhostfox",
+                "start": 0,
+                "url": "https://t.co/COn8ugIjyQ"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2111513010061947342",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1860,
+          "following_count": 1548,
+          "like_count": 27490,
+          "listed_count": 6,
+          "media_count": 906,
+          "tweet_count": 8254
+        },
+        "url": "https://t.co/COn8ugIjyQ",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-12T08:16:37.000Z",
+        "description": "コミュニケーション苦手．．．",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "akirame.fanbox.cc",
+                "end": 23,
+                "expanded_url": "http://akirame.fanbox.cc",
+                "start": 0,
+                "url": "https://t.co/6iq4lmqbIa"
+              }
+            ]
+          }
+        },
+        "id": "1977287222899752966",
+        "is_identity_verified": false,
+        "location": "中国",
+        "most_recent_tweet_id": "2111438477418266868",
+        "name": "h s i",
+        "pinned_tweet_id": "1977293895492125026",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1977287222899752966/1773817678",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1977287817618505731/_RDVEGWQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2539,
+          "following_count": 156,
+          "like_count": 1317,
+          "listed_count": 20,
+          "media_count": 52,
+          "tweet_count": 754
+        },
+        "url": "https://t.co/6iq4lmqbIa",
+        "username": "h_ss_i",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,350 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2132741307701633024"
+      ],
+      "media_source_tweet_id": [
+        "2132741313384808560"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "conversation_id": "2132863959908942179",
+    "created_at": "2026-12-15T15:42:49.000Z",
+    "display_text_range": [
+      0,
+      53
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T16:42:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132863959908942179"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1727484819465261056",
+          "start": 3,
+          "username": "illustGuitarist"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/NEEeGDqKsh",
+          "end": 53,
+          "expanded_url": "https://x.com/illustGuitarist/status/2132741313384808560/photo/1",
+          "media_key": "3_2132741307701633024",
+          "start": 30,
+          "url": "https://t.co/NEEeGDqKsh"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132863959908942179",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2132741307701633024"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 454
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132741313384808560",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @illustGuitarist: テトペッテンソン https://t.co/NEEeGDqKsh"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2047,
+        "media_key": "3_2132741307701633024",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZkE62tboAAd2aW.jpg",
+        "width": 1317
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2132741307697405952",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZkE62sbIAAtbGg.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132741307701633024"
+          ],
+          "media_source_tweet_id": [
+            "2132741313384808560"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "conversation_id": "2132863959908942179",
+        "created_at": "2026-12-15T15:42:49.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T16:42:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132863959908942179"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1727484819465261056",
+              "start": 3,
+              "username": "illustGuitarist"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/NEEeGDqKsh",
+              "end": 53,
+              "expanded_url": "https://x.com/illustGuitarist/status/2132741313384808560/photo/1",
+              "media_key": "3_2132741307701633024",
+              "start": 30,
+              "url": "https://t.co/NEEeGDqKsh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132863959908942179",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2132741307701633024"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 454
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132741313384808560",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @illustGuitarist: テトペッテンソン https://t.co/NEEeGDqKsh"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132741307701633024",
+            "3_2132741307697405952"
+          ]
+        },
+        "author_id": "1727484819465261056",
+        "conversation_id": "2132741313384808560",
+        "created_at": "2026-12-15T07:35:28.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T08:35:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132741313384808560"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/NEEeGDqKsh",
+              "end": 32,
+              "expanded_url": "https://x.com/illustGuitarist/status/2132741313384808560/photo/1",
+              "media_key": "3_2132741307701633024",
+              "start": 9,
+              "url": "https://t.co/NEEeGDqKsh"
+            },
+            {
+              "display_url": "pic.x.com/NEEeGDqKsh",
+              "end": 32,
+              "expanded_url": "https://x.com/illustGuitarist/status/2132741313384808560/photo/2",
+              "media_key": "3_2132741307697405952",
+              "start": 9,
+              "url": "https://t.co/NEEeGDqKsh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132741313384808560",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2132741307701633024"
+          },
+          {
+            "media_key": "3_2132741307697405952"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1191,
+          "impression_count": 51832,
+          "like_count": 7768,
+          "quote_count": 4,
+          "reply_count": 9,
+          "retweet_count": 454
+        },
+        "reply_settings": "everyone",
+        "text": "テトペッテンソン https://t.co/NEEeGDqKsh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "afdian.com/a/KiriakigawaN…",
+                "end": 23,
+                "expanded_url": "https://afdian.com/a/KiriakigawaNozomi",
+                "start": 0,
+                "url": "https://t.co/B6FMQpNXft"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2132863959908942179",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1967,
+          "following_count": 1592,
+          "like_count": 33483,
+          "listed_count": 5,
+          "media_count": 1010,
+          "tweet_count": 9212
+        },
+        "url": "https://t.co/B6FMQpNXft",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-11-23T00:31:29.000Z",
+        "description": "「いらすとぎたりすと」って読みます。\nよく絵を描きます。\nこいつは私じゃよ@illustBassist\n\nマシュマロでつ⤵︎\nhttps://t.co/rWcHK83X7J",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 51,
+                "start": 37,
+                "username": "illustBassist"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "marshmallow-qa.com/mdrqt7zq175egh…",
+                "end": 86,
+                "expanded_url": "https://marshmallow-qa.com/mdrqt7zq175egh3?t=VtzjFN&utm_medium=url_text&utm_source=promotion",
+                "start": 63,
+                "url": "https://t.co/rWcHK83X7J"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/channel/UCC8Ot…",
+                "end": 23,
+                "expanded_url": "https://youtube.com/channel/UCC8OtCbAlzym_bBUIzRLqMA",
+                "start": 0,
+                "url": "https://t.co/8ixTZIsLbW"
+              }
+            ]
+          }
+        },
+        "id": "1727484819465261056",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132821771078561973",
+        "name": "Ɩ ıʖˋⳣ ೬ ₹ﾞﾅ ̵̲ױ ⳣ ೬ / いらすとぎたりすと",
+        "pinned_tweet_id": "2103406051504820528",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1727484819465261056/1781483493",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2038519508575649792/DcZcuOvF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4759,
+          "following_count": 29,
+          "like_count": 5102,
+          "listed_count": 10,
+          "media_count": 139,
+          "tweet_count": 384
+        },
+        "url": "https://t.co/8ixTZIsLbW",
+        "username": "illustGuitarist",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

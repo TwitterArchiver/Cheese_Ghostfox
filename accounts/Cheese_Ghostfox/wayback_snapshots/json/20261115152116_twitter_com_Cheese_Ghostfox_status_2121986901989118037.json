@@ -1,0 +1,431 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121855596253384704"
+      ],
+      "media_source_tweet_id": [
+        "2121914103639707794"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596752842752",
+          "name": "Services"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026378521",
+          "name": "Google "
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1395474411180892160",
+          "name": "Google brand conversation"
+        }
+      }
+    ],
+    "conversation_id": "2121986901989118037",
+    "created_at": "2026-11-15T15:21:16.000Z",
+    "display_text_range": [
+      0,
+      54
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T16:21:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121986901989118037"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1446057563561152512",
+          "start": 3,
+          "username": "Luna11054"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/t6OII1mL66",
+          "end": 54,
+          "expanded_url": "https://x.com/Luna11054/status/2121914103639707794/photo/1",
+          "media_key": "3_2121855596253384704",
+          "start": 31,
+          "url": "https://t.co/t6OII1mL66"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121986901989118037",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2121855596253384704"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 66
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121914103639707794",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Luna11054: 眠れる獅子たるGeminiたん https://t.co/t6OII1mL66"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2121855596253384704",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXJYbDdbkAAiMFh.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121855596253384704"
+          ],
+          "media_source_tweet_id": [
+            "2121914103639707794"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1395474411180892160",
+              "name": "Google brand conversation"
+            }
+          }
+        ],
+        "conversation_id": "2121986901989118037",
+        "created_at": "2026-11-15T15:21:16.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T16:21:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121986901989118037"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1446057563561152512",
+              "start": 3,
+              "username": "Luna11054"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/t6OII1mL66",
+              "end": 54,
+              "expanded_url": "https://x.com/Luna11054/status/2121914103639707794/photo/1",
+              "media_key": "3_2121855596253384704",
+              "start": 31,
+              "url": "https://t.co/t6OII1mL66"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121986901989118037",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2121855596253384704"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 66
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121914103639707794",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Luna11054: 眠れる獅子たるGeminiたん https://t.co/t6OII1mL66"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121855596253384704"
+          ]
+        },
+        "author_id": "1446057563561152512",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1395474411180892160",
+              "name": "Google brand conversation"
+            }
+          }
+        ],
+        "conversation_id": "2121914103639707794",
+        "created_at": "2026-11-15T10:32:00.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T11:32:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121914103639707794"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/t6OII1mL66",
+              "end": 39,
+              "expanded_url": "https://x.com/Luna11054/status/2121914103639707794/photo/1",
+              "media_key": "3_2121855596253384704",
+              "start": 16,
+              "url": "https://t.co/t6OII1mL66"
+            },
+            {
+              "display_url": "x.com/gosrum/status/…",
+              "end": 63,
+              "expanded_url": "https://twitter.com/gosrum/status/2121786275296694332",
+              "start": 40,
+              "url": "https://t.co/u1WsTcJS30"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121914103639707794",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2121855596253384704"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 34,
+          "impression_count": 10692,
+          "like_count": 556,
+          "quote_count": 5,
+          "reply_count": 5,
+          "retweet_count": 66
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121786275296694332",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "眠れる獅子たるGeminiたん https://t.co/t6OII1mL66 https://t.co/u1WsTcJS30"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/CheeseGhostfox",
+                "end": 23,
+                "expanded_url": "https://github.com/CheeseGhostfox",
+                "start": 0,
+                "url": "https://t.co/COn8ugIjyQ"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2121986901989118037",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1937,
+          "following_count": 1584,
+          "like_count": 30070,
+          "listed_count": 5,
+          "media_count": 943,
+          "tweet_count": 8648
+        },
+        "url": "https://t.co/COn8ugIjyQ",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-10-07T10:19:45.000Z",
+        "description": "イラスト/動画/ゲーム/ルース/株式投資（日本株個別メイン+米株+インデックス投信）。老後まで2.5億維持が目標。本業は医薬品の臨床開発★最近はAIの擬人化がブーム/Gemini推し。 Clip Studio Paint/Canva/GPT-image2.5.(Geminiたんは私の作った非公式キャラだよ)",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "note.com/luna_11054",
+                "end": 23,
+                "expanded_url": "https://note.com/luna_11054",
+                "start": 0,
+                "url": "https://t.co/yfq9r5sbBV"
+              }
+            ]
+          }
+        },
+        "id": "1446057563561152512",
+        "is_identity_verified": false,
+        "location": "プレイ中のゲーム:TpF3/FEH",
+        "most_recent_tweet_id": "2121935903291736465",
+        "name": "るな @イラスト/ルース収集",
+        "pinned_tweet_id": "2120039317620056246",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1446057563561152512/1794490969",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092978830545993728/fWGErsN8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 49179,
+          "following_count": 712,
+          "like_count": 229198,
+          "listed_count": 293,
+          "media_count": 5187,
+          "tweet_count": 41278
+        },
+        "url": "https://t.co/yfq9r5sbBV",
+        "username": "Luna11054",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

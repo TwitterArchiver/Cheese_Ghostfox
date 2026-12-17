@@ -1,0 +1,279 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1620506107306479617",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "id": "2128020396809084928",
+          "name": "テスト12月"
+        }
+      }
+    ],
+    "conversation_id": "2128218382994694514",
+    "created_at": "2026-12-02T20:02:57.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T21:02:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128218382994694514"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1422847407939674119",
+          "start": 3,
+          "username": "C7Hj4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128218382994694514",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128081868818149522",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @C7Hj4: 男生马上要变成小猫的几个特征：\n1.  说话越来越软，喜欢用喵或者撒娇的语气。\n2.  喜欢被叫小猫乖猫，被摸头会很开心。\n3.  开始喜欢蜷起来、贴着人，或者被抱着。\n4.  对猫耳、猫尾、项圈这类东西越来越有兴趣。\n5.  下意识想撒娇、想被姐姐管、想…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1620506107306479617",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2128020396809084928",
+              "name": "テスト12月"
+            }
+          }
+        ],
+        "conversation_id": "2128218382994694514",
+        "created_at": "2026-12-02T20:02:57.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T21:02:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128218382994694514"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1422847407939674119",
+              "start": 3,
+              "username": "C7Hj4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128218382994694514",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128081868818149522",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @C7Hj4: 男生马上要变成小猫的几个特征：\n1.  说话越来越软，喜欢用喵或者撒娇的语气。\n2.  喜欢被叫小猫乖猫，被摸头会很开心。\n3.  开始喜欢蜷起来、贴着人，或者被抱着。\n4.  对猫耳、猫尾、项圈这类东西越来越有兴趣。\n5.  下意识想撒娇、想被姐姐管、想…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1422847407939674119",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2128020396809084928",
+              "name": "テスト12月"
+            }
+          }
+        ],
+        "conversation_id": "2128081868818149522",
+        "created_at": "2026-12-02T11:00:30.000Z",
+        "display_text_range": [
+          0,
+          134
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T12:00:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128081868818149522"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2128081868818149522",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "男生马上要变成小猫的几个特征：\n1.  说话越来越软，喜欢用喵或者撒娇的语气。\n2.  喜欢被叫小猫乖猫，被摸头会很开心。\n3.  开始喜欢蜷起来、贴着人，或者被抱着。\n4.  对猫耳、猫尾、项圈这类东西越来越有兴趣。\n5.  下意识想撒娇、想被姐姐管、想被宠。\n6.  看镜子的时候，觉得自己再可爱一点就更像小猫了。\n7.  越来越依赖温柔强势的姐姐，想做她的小宠物。\n\n感觉自己马上就要变成小猫了……\n喜欢被漂亮姐姐摸头、叫乖、戴上项圈\n男的别来，只想做姐姐的小猫\n姐姐们看到可以来收我，喵喵喵～"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 925,
+          "like_count": 17,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "男生马上要变成小猫的几个特征：\n1.  说话越来越软，喜欢用喵或者撒娇的语气。\n2.  喜欢被叫小猫乖猫，被摸头会很开心。\n3.  开始喜欢蜷起来、贴着人，或者被抱着。\n4.  对猫耳、猫尾、项圈这类东西越来越有兴趣。\n5.  下意识想撒娇、想被姐姐管、想被宠。\n6."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "afdian.com/a/KiriakigawaN…",
+                "end": 23,
+                "expanded_url": "https://afdian.com/a/KiriakigawaNozomi",
+                "start": 0,
+                "url": "https://t.co/B6FMQpNXft"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2128218382994694514",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1945,
+          "following_count": 1588,
+          "like_count": 32227,
+          "listed_count": 5,
+          "media_count": 987,
+          "tweet_count": 8919
+        },
+        "url": "https://t.co/B6FMQpNXft",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-08-04T09:10:41.000Z",
+        "description": "05 INFP男生 有点社恐 \n🇦🇺读书ing\nAI｜ 外贸｜出海｜二次元｜日常分享\nChiikawa本命是小八",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/%E6%B8%85%E6%9…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/%E6%B8%85%E6%98%BC",
+                "start": 0,
+                "url": "https://t.co/gSTckK9bBG"
+              }
+            ]
+          }
+        },
+        "id": "1422847407939674119",
+        "is_identity_verified": false,
+        "location": "Sydney, New South Wales",
+        "most_recent_tweet_id": "2128150775973224561",
+        "name": "清昼",
+        "pinned_tweet_id": "2102168224800604171",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1422847407939674119/1790081275",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113118844286050304/RrXnVuW3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2353,
+          "following_count": 3231,
+          "like_count": 4699,
+          "listed_count": 3,
+          "media_count": 552,
+          "tweet_count": 2905
+        },
+        "url": "https://t.co/gSTckK9bBG",
+        "username": "C7Hj4",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

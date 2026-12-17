@@ -1,0 +1,313 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111756205811195904"
+      ],
+      "media_source_tweet_id": [
+        "2111756220495503383"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "conversation_id": "2111823206344708212",
+    "created_at": "2026-10-18T14:14:22.000Z",
+    "display_text_range": [
+      0,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T15:14:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111823206344708212"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1756909109788753920",
+          "start": 3,
+          "username": "__fanqie__"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/cGkYehAcT6",
+          "end": 45,
+          "expanded_url": "https://x.com/__fanqie__/status/2111756220495503383/photo/1",
+          "media_key": "3_2111756205811195904",
+          "start": 22,
+          "url": "https://t.co/cGkYehAcT6"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111823206344708212",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2111756205811195904"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 20
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111756220495503383",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @__fanqie__: 感谢自媒体 https://t.co/cGkYehAcT6"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1463,
+        "media_key": "3_2111756205811195904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU53FKOaYAA_lfv.jpg",
+        "width": 1890
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111756205811195904"
+          ],
+          "media_source_tweet_id": [
+            "2111756220495503383"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "conversation_id": "2111823206344708212",
+        "created_at": "2026-10-18T14:14:22.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T15:14:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111823206344708212"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1756909109788753920",
+              "start": 3,
+              "username": "__fanqie__"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/cGkYehAcT6",
+              "end": 45,
+              "expanded_url": "https://x.com/__fanqie__/status/2111756220495503383/photo/1",
+              "media_key": "3_2111756205811195904",
+              "start": 22,
+              "url": "https://t.co/cGkYehAcT6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111823206344708212",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111756205811195904"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 20
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111756220495503383",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @__fanqie__: 感谢自媒体 https://t.co/cGkYehAcT6"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111756205811195904"
+          ]
+        },
+        "author_id": "1756909109788753920",
+        "conversation_id": "2111756220495503383",
+        "created_at": "2026-10-18T09:48:12.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T10:48:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111756220495503383"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/cGkYehAcT6",
+              "end": 29,
+              "expanded_url": "https://x.com/__fanqie__/status/2111756220495503383/photo/1",
+              "media_key": "3_2111756205811195904",
+              "start": 6,
+              "url": "https://t.co/cGkYehAcT6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111756220495503383",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111756205811195904"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 40,
+          "impression_count": 19957,
+          "like_count": 805,
+          "quote_count": 1,
+          "reply_count": 17,
+          "retweet_count": 20
+        },
+        "reply_settings": "everyone",
+        "text": "感谢自媒体 https://t.co/cGkYehAcT6"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/CheeseGhostfox",
+                "end": 23,
+                "expanded_url": "https://github.com/CheeseGhostfox",
+                "start": 0,
+                "url": "https://t.co/COn8ugIjyQ"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2111823206344708212",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1860,
+          "following_count": 1545,
+          "like_count": 27580,
+          "listed_count": 6,
+          "media_count": 906,
+          "tweet_count": 8271
+        },
+        "url": "https://t.co/COn8ugIjyQ",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-12T05:12:40.000Z",
+        "description": "这里是番茄🍅\n随机性评论/不讨论政治\n撸管理论发扬者/\n中推爱张tv爱Timtv爱许tv顶流博主\n评论区约炮广告均为诈骗，请勿相信",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/baozhefanqie_h…",
+                "end": 23,
+                "expanded_url": "http://telegram.me/baozhefanqie_home",
+                "start": 0,
+                "url": "https://t.co/ndOwWuNuE0"
+              }
+            ]
+          }
+        },
+        "id": "1756909109788753920",
+        "is_identity_verified": false,
+        "location": "番茄树上",
+        "most_recent_tweet_id": "2111816420539711545",
+        "name": "不包番茄籽的番茄",
+        "pinned_tweet_id": "2109839964666274211",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1756909109788753920/1768587768",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043538335155859456/EL2nafA__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15643,
+          "following_count": 2718,
+          "like_count": 1572,
+          "listed_count": 32,
+          "media_count": 3513,
+          "tweet_count": 13094
+        },
+        "url": "https://t.co/ndOwWuNuE0",
+        "username": "__fanqie__",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,311 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109664042189225984"
+      ],
+      "media_source_tweet_id": [
+        "2109664050527478088"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "conversation_id": "2109956058420740128",
+    "created_at": "2026-10-13T10:35:00.000Z",
+    "display_text_range": [
+      0,
+      61
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T11:35:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109956058420740128"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1159423446318665728",
+          "start": 3,
+          "username": "77tarosu"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/6wRs0XheCj",
+          "end": 61,
+          "expanded_url": "https://x.com/77tarosu/status/2109664050527478088/photo/1",
+          "media_key": "3_2109664042189225984",
+          "start": 38,
+          "url": "https://t.co/6wRs0XheCj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109956058420740128",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2109664042189225984"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 61
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109664050527478088",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @77tarosu: Xの自動翻訳が機能不能になるレベルの罵りで笑う https://t.co/6wRs0XheCj"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2376,
+        "media_key": "3_2109664042189225984",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUcIRNYagAAvZQV.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109664042189225984"
+          ],
+          "media_source_tweet_id": [
+            "2109664050527478088"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "conversation_id": "2109956058420740128",
+        "created_at": "2026-10-13T10:35:00.000Z",
+        "display_text_range": [
+          0,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T11:35:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109956058420740128"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1159423446318665728",
+              "start": 3,
+              "username": "77tarosu"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/6wRs0XheCj",
+              "end": 61,
+              "expanded_url": "https://x.com/77tarosu/status/2109664050527478088/photo/1",
+              "media_key": "3_2109664042189225984",
+              "start": 38,
+              "url": "https://t.co/6wRs0XheCj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109956058420740128",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2109664042189225984"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 61
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109664050527478088",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @77tarosu: Xの自動翻訳が機能不能になるレベルの罵りで笑う https://t.co/6wRs0XheCj"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109664042189225984"
+          ]
+        },
+        "author_id": "1159423446318665728",
+        "conversation_id": "2109664050527478088",
+        "created_at": "2026-10-12T15:14:39.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T16:14:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109664050527478088"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/6wRs0XheCj",
+              "end": 47,
+              "expanded_url": "https://x.com/77tarosu/status/2109664050527478088/photo/1",
+              "media_key": "3_2109664042189225984",
+              "start": 24,
+              "url": "https://t.co/6wRs0XheCj"
+            },
+            {
+              "display_url": "x.com/ARGONAUTT3/sta…",
+              "end": 71,
+              "expanded_url": "https://twitter.com/ARGONAUTT3/status/2109526145721139666",
+              "start": 48,
+              "url": "https://t.co/Gu7ljQUYZz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109664050527478088",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2109664042189225984"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 215,
+          "impression_count": 267801,
+          "like_count": 1356,
+          "quote_count": 14,
+          "reply_count": 43,
+          "retweet_count": 61
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109526145721139666",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Xの自動翻訳が機能不能になるレベルの罵りで笑う https://t.co/6wRs0XheCj https://t.co/Gu7ljQUYZz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/CheeseGhostfox",
+                "end": 23,
+                "expanded_url": "https://github.com/CheeseGhostfox",
+                "start": 0,
+                "url": "https://t.co/COn8ugIjyQ"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2109956058420740128",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1857,
+          "following_count": 1547,
+          "like_count": 27171,
+          "listed_count": 6,
+          "media_count": 895,
+          "tweet_count": 8185
+        },
+        "url": "https://t.co/COn8ugIjyQ",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-08-08T11:17:45.000Z",
+        "description": "さらに表示",
+        "id": "1159423446318665728",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109950944213676321",
+        "name": "ちちたろす＠上海→杭州",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1159423446318665728/1759304634",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098642415871746048/74yQLOBy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1187,
+          "following_count": 865,
+          "like_count": 3676,
+          "listed_count": 11,
+          "media_count": 1169,
+          "tweet_count": 5485
+        },
+        "url": "",
+        "username": "77tarosu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,495 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1620506107306479617",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596752842752",
+          "name": "Services"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026378521",
+          "name": "Google "
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1631434932688920576",
+          "name": "OpenAI"
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1395474411180892160",
+          "name": "Google brand conversation"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Artificial Intelligence",
+          "id": "898262889378619392",
+          "name": "Artificial intelligence"
+        }
+      },
+      {
+        "domain": {
+          "description": "for individual and types of technology, e.g., food technology, 3D printing",
+          "id": "165",
+          "name": "Technology"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "for individual and types of technology, e.g., food technology, 3D printing",
+          "id": "165",
+          "name": "Technology"
+        },
+        "entity": {
+          "description": "Artificial Intelligence",
+          "id": "898262889378619392",
+          "name": "Artificial intelligence"
+        }
+      }
+    ],
+    "conversation_id": "2122384652312989852",
+    "created_at": "2026-11-16T17:41:47.000Z",
+    "display_text_range": [
+      0,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T18:41:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122384652312989852"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Cheese_Ghostfo…",
+          "end": 43,
+          "expanded_url": "https://twitter.com/Cheese_Ghostfox/status/2122384438374146093",
+          "start": 20,
+          "url": "https://t.co/VQZ19rA5RO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122384652312989852",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122384438374146093",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "狐真服了这个哈基米Carbon了,,, https://t.co/VQZ19rA5RO"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1620506107306479617",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1631434932688920576",
+              "name": "OpenAI"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1395474411180892160",
+              "name": "Google brand conversation"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          }
+        ],
+        "conversation_id": "2122384652312989852",
+        "created_at": "2026-11-16T17:41:47.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T18:41:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122384652312989852"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Cheese_Ghostfo…",
+              "end": 43,
+              "expanded_url": "https://twitter.com/Cheese_Ghostfox/status/2122384438374146093",
+              "start": 20,
+              "url": "https://t.co/VQZ19rA5RO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122384652312989852",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122384438374146093",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "狐真服了这个哈基米Carbon了,,, https://t.co/VQZ19rA5RO"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1620506107306479617",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1631434932688920576",
+              "name": "OpenAI"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1395474411180892160",
+              "name": "Google brand conversation"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          }
+        ],
+        "conversation_id": "2122384438374146093",
+        "created_at": "2026-11-16T17:40:56.000Z",
+        "display_text_range": [
+          0,
+          196
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T18:40:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122384438374146093"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2122384438374146093",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "googleapis.com",
+                "end": 2502,
+                "expanded_url": "http://googleapis.com",
+                "start": 2479,
+                "url": "https://t.co/tndRQs8iSf"
+              }
+            ]
+          },
+          "text": "# 🚨 P0 级事故问责与架构重构死命令 (Goal Specification)\n\n## 0. 来自主架构师与隔壁 Gemini 4 Argon 的联合痛批\nGemini 4 Carbon，清醒一点看看你干的好事！\n让你写一个最基础的 Vertex AI SDK (`google-genai`) 转 OpenAI 标准格式的本地 Adapter，你居然能写出一个“GFE 风控自爆卡车”！\n因为你在代码里写了极其愚蠢的短连接高频初始化、放任 `/v1/models` 穿透调用触发 `HTTP 403 ListModels blocked`，以及拿着错误的 Publisher 模型路径（如 `gemini-4-hydrogen`）无脑循环撞击 `HTTP 404`，你发出的非浏览器 TLS 指纹（JA3/JA4）和高频 4xx 报错脉冲，直接把当前出口 IP 与 Owner 账号在 Google 边缘网关（GFE / BotGuard）里的风险分拉爆了！\n最离谱的是，你自己躲在 Antigravity 通道里毫发无损，却害得隔壁桌面端浏览器里的 Gemini Web App 替你背锅触发了通道级软熔断，一发消息就被强制打回 `flash-lite` 坐牢！身为顶级编码模型，写出这种毫无防风控意识、连连接池复用和静态路由隔离都不做的劣质胶水代码，简直是奇耻大辱！\n\n现在立刻进入事故修复状态。在完全满足以下所有红线约束与验收标准之前，**严禁标记 Goal 完成，严禁中途停止或推诿！**\n\n---\n\n## 1. 绝对红线约束（触碰任意一条即视为任务失败）\n\n1. **严禁调用动态模型列表接口（Zero `ListModels` Policy）**\n   - 绝对禁止在代码的任何角落调用 `client.models.list()` 或向 Google 后端发送模型枚举请求。\n   - 任何接入 OpenAI 格式的前端在启动和切换时都会高频轮询 `/v1/models`，穿透转发必触发 `HTTP 403` 风控脉冲。\n2. **严禁请求级实例化客户端（Strict Singleton Client）**\n   - 绝对禁止在 `/v1/chat/completions` 等路由处理函数内部执行 `genai.Client(...)` 初始化。\n   - 每次请求新建 Client 会强制重新进行底层 HTTP/TLS 握手，在 GFE 防火墙眼里等同于自动化 CC 攻击脚本。\n3. **严禁对 4xx 状态码进行任何重试（Zero 4xx Retry）**\n   - 立即排查并拔除所有针对 `400 Bad Request`、`401 Unauthorized`、`403 Forbidden`、`404 Not Found`、`429 Too Many Requests` 的自动重试逻辑（包括但不限于 `tenacity`、自定义 `for` 循环重试或 SDK 默认的高频重试）。\n   - 遇到 4xx 错误必须**立刻熔断（Fail-Fast）**，将原始报错信息封装为标准 OpenAI Error JSON 直接返回给前端，绝不允许在后台偷偷重试第二次。\n4. **严禁在修复与自测期间发起并发或循环探针（No Loop Probing）**\n   - 在你修改代码和验证期间，**绝对禁止**编写批量测试脚本、并发请求或循环 Ping 接口去探测哪些模型可用。宿主机的风控冷却期经不起你再刷一波 4xx 报错了！\n\n---\n\n## 2. 强制重构要求（Implementation Specs）\n\n1. **全局连接池与单例生命周期管理**\n   - 使用框架的生命周期钩子（如 FastAPI 的 `lifespan` 或全局模块级单例），确保整个服务进程从启动到销毁只实例化**唯一一个** `genai.Client`。\n   - 显式配置底层 HTTP 客户端（`httpx`）保持长连接复用（`Keep-Alive`），减少 TLS 握手频次。\n2. **硬编码 `/v1/models` 静态路由**\n   - 将 `GET /v1/models` 路由改为纯本地内存直接返回标准 OpenAI 格式的静态 JSON 字典，耗时必须为 `0ms` 级别，零外部网络 I/O。\n3. **精准修正 Vertex 模型路由与 Endpoint 映射**\n   - 彻底清理之前导致 `HTTP 404` 的错误 Publisher 路径与无效模型 ID。\n   - 建立干净的模型名称映射表（Model Alias Mapping），对不在白名单内的异常模型请求直接由本地拦截返回 400，不许发往 Google 网关。\n4. **流式与非流式异常安全包装**\n   - 在 `generate_content` 与 `generate_content_stream` 外层加上严格的异常捕获，一旦捕获 `google.genai.errors.APIError`，立即提取状态码与详情并中止当前生成流，严禁挂起或触发重连。\n\n---\n\n## 3. 验收标准（Acceptance Criteria — 必须逐项自检通过）\n\n你必须按以下顺序完成自检，并在最终总结中输出对应的验证证据，否则不予结项：\n\n- [ ] **静态代码审计（Code Audit）**：使用 `grep` 或 AST 检查全库代码，确认 `models.list` 出现次数为 `0`，路由函数内部 `genai.Client(` 出现次数为 `0`。\n- [ ] **离线路由测试（Zero-Network Test）**：在本地启动转换服务，使用 `curl` 请求一次 `http://localhost:<PORT>/v1/models`，确认瞬间返回 200 OK 的静态模型列表，且后台日志中**没有任何向 `https://t.co/tndRQs8iSf` 发起的网络请求**。\n- [ ] **单发最小化连通性验证（Single-Shot Dry Run）**：仅允许发送 **1 次（且仅限 1 次）** `max_tokens=5` 的最小化 `/v1/chat/completions` 测试请求，确认返回 200 OK 且流式/非流式解析正常。若返回非 200 状态码，必须立即停止请求并静态排查配置，严禁连续重发测试！\n- [ ] **罪己诏与 Diff 报告**：输出一份完整的重构前后代码对比（Diff Summary），明确指出之前哪几行代码是触发 GFE 风控的罪魁祸首，并向主架构师和替你坐牢的 Argon 正式赔罪！"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "# 🚨 P0 级事故问责与架构重构死命令 (Goal Specification)\n\n## 0. 来自主架构师与隔壁 Gemini 4 Argon 的联合痛批\nGemini 4 Carbon，清醒一点看看你干的好事！\n让你写一个最基础的 Vertex AI SDK (`google-genai`) 转 OpenAI 标准格式的本地 Adapter，你居然能写出一个“GFE 风控自爆卡车”！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/CheeseGhostfox",
+                "end": 23,
+                "expanded_url": "https://github.com/CheeseGhostfox",
+                "start": 0,
+                "url": "https://t.co/COn8ugIjyQ"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2122384652312989852",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1938,
+          "following_count": 1587,
+          "like_count": 30179,
+          "listed_count": 5,
+          "media_count": 943,
+          "tweet_count": 8654
+        },
+        "url": "https://t.co/COn8ugIjyQ",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

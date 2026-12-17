@@ -1,0 +1,311 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111774603286814720"
+      ],
+      "media_source_tweet_id": [
+        "2111774751991669080"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "conversation_id": "2112090067934273818",
+    "created_at": "2026-10-19T07:54:47.000Z",
+    "display_text_range": [
+      0,
+      53
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T08:54:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112090067934273818"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1515153921836478467",
+          "start": 3,
+          "username": "kamisato_ataki"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/tIYAseYmfQ",
+          "end": 53,
+          "expanded_url": "https://x.com/kamisato_ataki/status/2111774751991669080/photo/1",
+          "media_key": "3_2111774603286814720",
+          "start": 30,
+          "url": "https://t.co/tIYAseYmfQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112090067934273818",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2111774603286814720"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 17
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111774751991669080",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kamisato_ataki: 笑点解析:北美豆包 https://t.co/tIYAseYmfQ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2111774603286814720",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU6H0CKaIAAuMSO.jpg",
+        "width": 1202
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111774603286814720"
+          ],
+          "media_source_tweet_id": [
+            "2111774751991669080"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "conversation_id": "2112090067934273818",
+        "created_at": "2026-10-19T07:54:47.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T08:54:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112090067934273818"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1515153921836478467",
+              "start": 3,
+              "username": "kamisato_ataki"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/tIYAseYmfQ",
+              "end": 53,
+              "expanded_url": "https://x.com/kamisato_ataki/status/2111774751991669080/photo/1",
+              "media_key": "3_2111774603286814720",
+              "start": 30,
+              "url": "https://t.co/tIYAseYmfQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112090067934273818",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111774603286814720"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 17
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111774751991669080",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kamisato_ataki: 笑点解析:北美豆包 https://t.co/tIYAseYmfQ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111774603286814720"
+          ]
+        },
+        "author_id": "1515153921836478467",
+        "conversation_id": "2111774751991669080",
+        "created_at": "2026-10-18T11:01:50.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T12:01:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111774751991669080"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/tIYAseYmfQ",
+              "end": 33,
+              "expanded_url": "https://x.com/kamisato_ataki/status/2111774751991669080/photo/1",
+              "media_key": "3_2111774603286814720",
+              "start": 10,
+              "url": "https://t.co/tIYAseYmfQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111774751991669080",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111774603286814720"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 53,
+          "impression_count": 26300,
+          "like_count": 324,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 17
+        },
+        "reply_settings": "everyone",
+        "text": "笑点解析:北美豆包 https://t.co/tIYAseYmfQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/CheeseGhostfox",
+                "end": 23,
+                "expanded_url": "https://github.com/CheeseGhostfox",
+                "start": 0,
+                "url": "https://t.co/COn8ugIjyQ"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2112090067934273818",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1858,
+          "following_count": 1544,
+          "like_count": 27661,
+          "listed_count": 6,
+          "media_count": 910,
+          "tweet_count": 8300
+        },
+        "url": "https://t.co/COn8ugIjyQ",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-16T02:23:56.000Z",
+        "description": "学生/泛性恋MTX/常年发送废话条/不喜欢鉴政\ntg:@kamisato_GAN\n500px:taki",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 27,
+                "username": "kamisato_GAN"
+              }
+            ]
+          }
+        },
+        "id": "1515153921836478467",
+        "is_identity_verified": false,
+        "location": "大湾区",
+        "most_recent_tweet_id": "2112063051356930472",
+        "name": "taki",
+        "pinned_tweet_id": "2078671164755632581",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1515153921836478467/1784427904",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2016186272255967232/27sxIYaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 649,
+          "following_count": 1300,
+          "like_count": 9834,
+          "listed_count": 2,
+          "media_count": 598,
+          "tweet_count": 2918
+        },
+        "url": "",
+        "username": "kamisato_ataki",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

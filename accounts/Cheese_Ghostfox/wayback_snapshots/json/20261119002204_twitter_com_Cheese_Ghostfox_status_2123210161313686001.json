@@ -1,0 +1,461 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2123077900467679233",
+        "3_2123077900471803904",
+        "3_2123077900463439872",
+        "3_2123077900467605504"
+      ],
+      "media_source_tweet_id": [
+        "2123077912920465658",
+        "2123077912920465658",
+        "2123077912920465658",
+        "2123077912920465658"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "conversation_id": "2123210161313686001",
+    "created_at": "2026-11-19T00:22:04.000Z",
+    "display_text_range": [
+      0,
+      112
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T01:22:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123210161313686001"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2043701238647107584",
+          "start": 3,
+          "username": "rocky_hua_here"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Q6D4aXKm41",
+          "end": 112,
+          "expanded_url": "https://x.com/rocky_hua_here/status/2123077912920465658/photo/1",
+          "media_key": "3_2123077900467679233",
+          "start": 89,
+          "url": "https://t.co/Q6D4aXKm41"
+        },
+        {
+          "display_url": "pic.x.com/Q6D4aXKm41",
+          "end": 112,
+          "expanded_url": "https://x.com/rocky_hua_here/status/2123077912920465658/photo/2",
+          "media_key": "3_2123077900471803904",
+          "start": 89,
+          "url": "https://t.co/Q6D4aXKm41"
+        },
+        {
+          "display_url": "pic.x.com/Q6D4aXKm41",
+          "end": 112,
+          "expanded_url": "https://x.com/rocky_hua_here/status/2123077912920465658/photo/3",
+          "media_key": "3_2123077900463439872",
+          "start": 89,
+          "url": "https://t.co/Q6D4aXKm41"
+        },
+        {
+          "display_url": "pic.x.com/Q6D4aXKm41",
+          "end": 112,
+          "expanded_url": "https://x.com/rocky_hua_here/status/2123077912920465658/photo/4",
+          "media_key": "3_2123077900467605504",
+          "start": 89,
+          "url": "https://t.co/Q6D4aXKm41"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123210161313686001",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2123077900467679233"
+      },
+      {
+        "media_key": "3_2123077900471803904"
+      },
+      {
+        "media_key": "3_2123077900463439872"
+      },
+      {
+        "media_key": "3_2123077900467605504"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 28
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123077912920465658",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @rocky_hua_here: 今天大家应该都刷到了这个鲸鱼娘，但他实际上是 Kimi 的开发者关系负责人唐飞虎。网名小岛美奈子，圈内我们一般昵称小岛、岛娘，很传奇。… https://t.co/Q6D4aXKm41"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2123077900467679233",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXawGhfbsAEG_Cd.jpg",
+        "width": 685
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2123077900471803904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXawGhgaoAAJ0ee.jpg",
+        "width": 1440
+      },
+      {
+        "height": 1620,
+        "media_key": "3_2123077900463439872",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXawGhebAAAIPPa.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2123077900467605504",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXawGhfakAA1-mH.jpg",
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123077900467679233",
+            "3_2123077900471803904",
+            "3_2123077900463439872",
+            "3_2123077900467605504"
+          ],
+          "media_source_tweet_id": [
+            "2123077912920465658",
+            "2123077912920465658",
+            "2123077912920465658",
+            "2123077912920465658"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "conversation_id": "2123210161313686001",
+        "created_at": "2026-11-19T00:22:04.000Z",
+        "display_text_range": [
+          0,
+          112
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T01:22:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123210161313686001"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2043701238647107584",
+              "start": 3,
+              "username": "rocky_hua_here"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Q6D4aXKm41",
+              "end": 112,
+              "expanded_url": "https://x.com/rocky_hua_here/status/2123077912920465658/photo/1",
+              "media_key": "3_2123077900467679233",
+              "start": 89,
+              "url": "https://t.co/Q6D4aXKm41"
+            },
+            {
+              "display_url": "pic.x.com/Q6D4aXKm41",
+              "end": 112,
+              "expanded_url": "https://x.com/rocky_hua_here/status/2123077912920465658/photo/2",
+              "media_key": "3_2123077900471803904",
+              "start": 89,
+              "url": "https://t.co/Q6D4aXKm41"
+            },
+            {
+              "display_url": "pic.x.com/Q6D4aXKm41",
+              "end": 112,
+              "expanded_url": "https://x.com/rocky_hua_here/status/2123077912920465658/photo/3",
+              "media_key": "3_2123077900463439872",
+              "start": 89,
+              "url": "https://t.co/Q6D4aXKm41"
+            },
+            {
+              "display_url": "pic.x.com/Q6D4aXKm41",
+              "end": 112,
+              "expanded_url": "https://x.com/rocky_hua_here/status/2123077912920465658/photo/4",
+              "media_key": "3_2123077900467605504",
+              "start": 89,
+              "url": "https://t.co/Q6D4aXKm41"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123210161313686001",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123077900467679233"
+          },
+          {
+            "media_key": "3_2123077900471803904"
+          },
+          {
+            "media_key": "3_2123077900463439872"
+          },
+          {
+            "media_key": "3_2123077900467605504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 28
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123077912920465658",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @rocky_hua_here: 今天大家应该都刷到了这个鲸鱼娘，但他实际上是 Kimi 的开发者关系负责人唐飞虎。网名小岛美奈子，圈内我们一般昵称小岛、岛娘，很传奇。… https://t.co/Q6D4aXKm41"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123077900467679233",
+            "3_2123077900471803904",
+            "3_2123077900463439872",
+            "3_2123077900467605504"
+          ]
+        },
+        "author_id": "2043701238647107584",
+        "conversation_id": "2123077912920465658",
+        "created_at": "2026-11-18T15:36:33.000Z",
+        "display_text_range": [
+          0,
+          67
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T16:30:48.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123076463058706594",
+          "2123077912920465658"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Q6D4aXKm41",
+              "end": 91,
+              "expanded_url": "https://x.com/rocky_hua_here/status/2123077912920465658/photo/1",
+              "media_key": "3_2123077900467679233",
+              "start": 68,
+              "url": "https://t.co/Q6D4aXKm41"
+            },
+            {
+              "display_url": "pic.x.com/Q6D4aXKm41",
+              "end": 91,
+              "expanded_url": "https://x.com/rocky_hua_here/status/2123077912920465658/photo/2",
+              "media_key": "3_2123077900471803904",
+              "start": 68,
+              "url": "https://t.co/Q6D4aXKm41"
+            },
+            {
+              "display_url": "pic.x.com/Q6D4aXKm41",
+              "end": 91,
+              "expanded_url": "https://x.com/rocky_hua_here/status/2123077912920465658/photo/3",
+              "media_key": "3_2123077900463439872",
+              "start": 68,
+              "url": "https://t.co/Q6D4aXKm41"
+            },
+            {
+              "display_url": "pic.x.com/Q6D4aXKm41",
+              "end": 91,
+              "expanded_url": "https://x.com/rocky_hua_here/status/2123077912920465658/photo/4",
+              "media_key": "3_2123077900467605504",
+              "start": 68,
+              "url": "https://t.co/Q6D4aXKm41"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123077912920465658",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123077900467679233"
+          },
+          {
+            "media_key": "3_2123077900471803904"
+          },
+          {
+            "media_key": "3_2123077900463439872"
+          },
+          {
+            "media_key": "3_2123077900467605504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "今天大家应该都刷到了这个鲸鱼娘，但他实际上是 Kimi 的开发者关系负责人唐飞虎。网名小岛美奈子，圈内我们一般昵称小岛、岛娘，很传奇。\n他从小学就接触BASIC开始编程，高中就读合肥一中理科实验班，靠信息学竞赛保送哈尔滨工业大学软件工程专业。进入哈工大仅三个月，他就觉得课堂内容过于基础，选择休学去游学、创业、做独立游戏（参与过日系恐怖冒险游戏翻译等），后来短暂返校潜心算法，最终还是退学，走完了一条“非典型大学生”之路。\n竞赛成绩极其耀眼：ACM/ICPC亚洲赛区多枚金牌（北京、牡丹江等站），2015微软“编程之美”挑战赛总冠军，多次黑客马拉松冠军，并连续入围百度之星决赛。凭借扎实的算法功底，他先后在欢乐互娱、计蒜客工作，2016年通过比赛圈朋友内推进入谷歌上海（曾拿到总部offer，但因签证问题未能成行），负责广告系统与内部工具。在谷歌期间，他还利用业余时间做出了爆款区块链游戏《以太水浒》。\n2018年因签证持续受阻，加上受《黑客与画家》影响想要真正掌控自己的道路，他主动离开谷歌，创立仙女座科技（Andromeda），专注区块链DApp开发，并参与神炎科技等项目，成为币圈早期知名开发者。\n如今，他加入月之暗面（Moonshot AI），担任高级研发工程师兼开发者关系负责人，参与Kimi模型相关工作（包括post-training等），并在QCon、奇点智能技术大会等场合分享线性注意力、长上下文、AI Native开源治理等主题。与此同时，他以“岛娘”的身份长期活跃于程序员社区，是圈内早期知名的女装形象，今天还在云桥大会上cos DeepSeek鲸鱼娘出圈（虽然之前他就总是被和 dify 那位放在一起）\n从竞赛天才、辍学生、谷歌工程师，到区块链创业者，再到大模型公司的DevRel，他几乎每一步都按自己深度思考的结果走。所以他 cosplay 成鲸鱼娘也很合理吧！属于是精神象征了 hhh"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 198,
+          "impression_count": 74760,
+          "like_count": 599,
+          "quote_count": 8,
+          "reply_count": 31,
+          "retweet_count": 28
+        },
+        "reply_settings": "everyone",
+        "text": "今天大家应该都刷到了这个鲸鱼娘，但他实际上是 Kimi 的开发者关系负责人唐飞虎。网名小岛美奈子，圈内我们一般昵称小岛、岛娘，很传奇。 https://t.co/Q6D4aXKm41"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/CheeseGhostfox",
+                "end": 23,
+                "expanded_url": "https://github.com/CheeseGhostfox",
+                "start": 0,
+                "url": "https://t.co/COn8ugIjyQ"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2123210161313686001",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1938,
+          "following_count": 1587,
+          "like_count": 30378,
+          "listed_count": 5,
+          "media_count": 952,
+          "tweet_count": 8692
+        },
+        "url": "https://t.co/COn8ugIjyQ",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T14:42:16.000Z",
+        "description": "🇯🇵-🇨🇳-🇺🇸\nContak 创始人 @contak_official\n记录 AI 产品实测、创业过程，以及线下遇到的人和事。\nBuilding AI memory for real-world conversations.",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 36,
+                "start": 20,
+                "username": "contak_official"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "contak.ai",
+                "end": 23,
+                "expanded_url": "https://contak.ai",
+                "start": 0,
+                "url": "https://t.co/5fgCMm2g2L"
+              }
+            ]
+          }
+        },
+        "id": "2043701238647107584",
+        "is_identity_verified": false,
+        "location": "San Francisco, CA",
+        "most_recent_tweet_id": "2123197091917054319",
+        "name": "Rockyhua(e/ctx)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043701238647107584/1791940453",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056420993376342016/VGnL5xt__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 223,
+          "following_count": 352,
+          "like_count": 468,
+          "listed_count": 1,
+          "media_count": 30,
+          "tweet_count": 128
+        },
+        "url": "https://t.co/5fgCMm2g2L",
+        "username": "rocky_hua_here",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

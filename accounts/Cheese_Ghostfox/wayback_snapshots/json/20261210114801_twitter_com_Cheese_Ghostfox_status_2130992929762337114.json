@@ -1,0 +1,323 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2130907798796136448"
+      ],
+      "media_source_tweet_id": [
+        "2130907851489149257"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "conversation_id": "2130992929762337114",
+    "created_at": "2026-12-10T11:48:01.000Z",
+    "display_text_range": [
+      0,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T12:48:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130992929762337114"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1896146867270074368",
+          "start": 3,
+          "username": "SRB0096"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Sm14oEomoZ",
+          "end": 45,
+          "expanded_url": "https://x.com/SRB0096/status/2130907851489149257/photo/1",
+          "media_key": "3_2130907798796136448",
+          "start": 22,
+          "url": "https://t.co/Sm14oEomoZ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130992929762337114",
+    "lang": "in",
+    "media_metadata": [
+      {
+        "media_key": "3_2130907798796136448"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 12
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130907851489149257",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @SRB0096: Gemini…… https://t.co/Sm14oEomoZ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1920,
+        "media_key": "3_2130907798796136448",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZKBWlxacAAWyt9.jpg",
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130907798796136448"
+          ],
+          "media_source_tweet_id": [
+            "2130907851489149257"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "conversation_id": "2130992929762337114",
+        "created_at": "2026-12-10T11:48:01.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T12:48:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130992929762337114"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1896146867270074368",
+              "start": 3,
+              "username": "SRB0096"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Sm14oEomoZ",
+              "end": 45,
+              "expanded_url": "https://x.com/SRB0096/status/2130907851489149257/photo/1",
+              "media_key": "3_2130907798796136448",
+              "start": 22,
+              "url": "https://t.co/Sm14oEomoZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130992929762337114",
+        "lang": "in",
+        "media_metadata": [
+          {
+            "media_key": "3_2130907798796136448"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 12
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130907851489149257",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @SRB0096: Gemini…… https://t.co/Sm14oEomoZ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130907798796136448"
+          ]
+        },
+        "author_id": "1896146867270074368",
+        "conversation_id": "2130907851489149257",
+        "created_at": "2026-12-10T06:09:56.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T07:09:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130907851489149257"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Sm14oEomoZ",
+              "end": 32,
+              "expanded_url": "https://x.com/SRB0096/status/2130907851489149257/photo/1",
+              "media_key": "3_2130907798796136448",
+              "start": 9,
+              "url": "https://t.co/Sm14oEomoZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130907851489149257",
+        "lang": "in",
+        "media_metadata": [
+          {
+            "media_key": "3_2130907798796136448"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 86,
+          "impression_count": 11321,
+          "like_count": 588,
+          "quote_count": 0,
+          "reply_count": 8,
+          "retweet_count": 12
+        },
+        "reply_settings": "everyone",
+        "text": "Gemini…… https://t.co/Sm14oEomoZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "afdian.com/a/KiriakigawaN…",
+                "end": 23,
+                "expanded_url": "https://afdian.com/a/KiriakigawaNozomi",
+                "start": 0,
+                "url": "https://t.co/B6FMQpNXft"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2130992929762337114",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1968,
+          "following_count": 1592,
+          "like_count": 33113,
+          "listed_count": 5,
+          "media_count": 1007,
+          "tweet_count": 9113
+        },
+        "url": "https://t.co/B6FMQpNXft",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-02T10:33:48.000Z",
+        "description": "Just an AI image Creator/CG Ph.D./TA\n中文/日本語/English\nPIXIV https://t.co/PtjIgJROOC",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/11243004",
+                "end": 81,
+                "expanded_url": "https://www.pixiv.net/users/11243004",
+                "start": 58,
+                "url": "https://t.co/PtjIgJROOC"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "hayde0096.github.io",
+                "end": 23,
+                "expanded_url": "https://hayde0096.github.io/",
+                "start": 0,
+                "url": "https://t.co/MV0oAbuZec"
+              }
+            ]
+          }
+        },
+        "id": "1896146867270074368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130962666382627268",
+        "name": "SRB",
+        "pinned_tweet_id": "1905717431378821611",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1896146867270074368/1743099154",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130234331784441856/KCksa2GB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1221,
+          "following_count": 6,
+          "like_count": 71,
+          "listed_count": 7,
+          "media_count": 44,
+          "tweet_count": 75
+        },
+        "url": "https://t.co/MV0oAbuZec",
+        "username": "SRB0096",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

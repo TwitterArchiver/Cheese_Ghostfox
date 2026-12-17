@@ -1,0 +1,340 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2131253128297381888"
+      ],
+      "media_source_tweet_id": [
+        "2131253157925957826"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "conversation_id": "2131440538444574950",
+    "created_at": "2026-12-11T17:26:39.000Z",
+    "display_text_range": [
+      0,
+      67
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T18:26:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131440538444574950"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2070127541973884928",
+          "start": 3,
+          "username": "16dinosaur"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/FecBME1bs3",
+          "end": 67,
+          "expanded_url": "https://x.com/16dinosaur/status/2131253157925957826/photo/1",
+          "media_key": "3_2131253128297381888",
+          "start": 44,
+          "url": "https://t.co/FecBME1bs3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131440538444574950",
+    "lang": "ko",
+    "media_metadata": [
+      {
+        "media_key": "3_2131253128297381888"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 57
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131253157925957826",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @16dinosaur: 요즘중학생은 시험끝나면 레즈스티커 뽑으러 다이소감 https://t.co/FecBME1bs3"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4000,
+        "media_key": "3_2131253128297381888",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZO7baabAAAmRjB.jpg",
+        "width": 3000
+      },
+      {
+        "height": 3000,
+        "media_key": "3_2131253138728648704",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZO7cBRbgAAnTrb.jpg",
+        "width": 4000
+      },
+      {
+        "height": 3000,
+        "media_key": "3_2131253148845228032",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZO7cm9aQAAFKMh.jpg",
+        "width": 4000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131253128297381888"
+          ],
+          "media_source_tweet_id": [
+            "2131253157925957826"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "conversation_id": "2131440538444574950",
+        "created_at": "2026-12-11T17:26:39.000Z",
+        "display_text_range": [
+          0,
+          67
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T18:26:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131440538444574950"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2070127541973884928",
+              "start": 3,
+              "username": "16dinosaur"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/FecBME1bs3",
+              "end": 67,
+              "expanded_url": "https://x.com/16dinosaur/status/2131253157925957826/photo/1",
+              "media_key": "3_2131253128297381888",
+              "start": 44,
+              "url": "https://t.co/FecBME1bs3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131440538444574950",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "3_2131253128297381888"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 57
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131253157925957826",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @16dinosaur: 요즘중학생은 시험끝나면 레즈스티커 뽑으러 다이소감 https://t.co/FecBME1bs3"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131253128297381888",
+            "3_2131253138728648704",
+            "3_2131253148845228032"
+          ]
+        },
+        "author_id": "2070127541973884928",
+        "conversation_id": "2131253157925957826",
+        "created_at": "2026-12-11T05:02:04.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T06:02:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131253157925957826"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/FecBME1bs3",
+              "end": 51,
+              "expanded_url": "https://x.com/16dinosaur/status/2131253157925957826/photo/1",
+              "media_key": "3_2131253128297381888",
+              "start": 28,
+              "url": "https://t.co/FecBME1bs3"
+            },
+            {
+              "display_url": "pic.x.com/FecBME1bs3",
+              "end": 51,
+              "expanded_url": "https://x.com/16dinosaur/status/2131253157925957826/photo/2",
+              "media_key": "3_2131253138728648704",
+              "start": 28,
+              "url": "https://t.co/FecBME1bs3"
+            },
+            {
+              "display_url": "pic.x.com/FecBME1bs3",
+              "end": 51,
+              "expanded_url": "https://x.com/16dinosaur/status/2131253157925957826/photo/3",
+              "media_key": "3_2131253148845228032",
+              "start": 28,
+              "url": "https://t.co/FecBME1bs3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131253157925957826",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "3_2131253128297381888"
+          },
+          {
+            "media_key": "3_2131253138728648704"
+          },
+          {
+            "media_key": "3_2131253148845228032"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 62,
+          "impression_count": 8045,
+          "like_count": 772,
+          "quote_count": 5,
+          "reply_count": 11,
+          "retweet_count": 57
+        },
+        "reply_settings": "everyone",
+        "text": "요즘중학생은 시험끝나면 레즈스티커 뽑으러 다이소감 https://t.co/FecBME1bs3"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "afdian.com/a/KiriakigawaN…",
+                "end": 23,
+                "expanded_url": "https://afdian.com/a/KiriakigawaNozomi",
+                "start": 0,
+                "url": "https://t.co/B6FMQpNXft"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2131440538444574950",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1964,
+          "following_count": 1591,
+          "like_count": 33214,
+          "listed_count": 5,
+          "media_count": 1007,
+          "tweet_count": 9142
+        },
+        "url": "https://t.co/B6FMQpNXft",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-25T12:53:50.000Z",
+        "description": "가끔그림그리고 보카로들어요 | Ai🚫 | 폐급주의",
+        "id": "2070127541973884928",
+        "is_identity_verified": false,
+        "location": "아야차차야리비다비딘라바릿단딘단덴단도",
+        "most_recent_tweet_id": "2131411818568724848",
+        "name": "𓃟",
+        "pinned_tweet_id": "2129483354697556454",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2070127541973884928/1785845737",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128125023882022912/HENf-Lqh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 411,
+          "following_count": 299,
+          "like_count": 41124,
+          "listed_count": 7,
+          "media_count": 348,
+          "tweet_count": 8063
+        },
+        "url": "",
+        "username": "16dinosaur",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

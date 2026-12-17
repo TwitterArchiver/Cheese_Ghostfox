@@ -1,0 +1,672 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2115453800614109184",
+        "3_2115453827822546944",
+        "3_2115453839918985216",
+        "3_2115453849096044544"
+      ],
+      "media_source_tweet_id": [
+        "2115454160435105999",
+        "2115454160435105999",
+        "2115454160435105999",
+        "2115454160435105999"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "id": "1104125539877412864",
+          "name": "Miku Hatsune"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A person or other being in a narrative work of art, like Tom Sawyer or Jon Snow",
+          "id": "122",
+          "name": "Fictional Character"
+        },
+        "entity": {
+          "id": "1104125539877412864",
+          "name": "Miku Hatsune"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1104125539877412864",
+          "name": "Miku Hatsune"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1247236287485997056",
+          "name": "Vocaloid"
+        }
+      }
+    ],
+    "conversation_id": "2115795681252356299",
+    "created_at": "2026-10-29T13:19:34.000Z",
+    "display_text_range": [
+      0,
+      63
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T14:19:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115795681252356299"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 33,
+          "start": 28,
+          "tag": "初音ミク"
+        },
+        {
+          "end": 39,
+          "start": 34,
+          "tag": "重音テト"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1967145992899489795",
+          "start": 3,
+          "username": "onlymikufans"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/k1jDIvfLsg",
+          "end": 63,
+          "expanded_url": "https://x.com/onlymikufans/status/2115454160435105999/photo/1",
+          "media_key": "3_2115453800614109184",
+          "start": 40,
+          "url": "https://t.co/k1jDIvfLsg"
+        },
+        {
+          "display_url": "pic.x.com/k1jDIvfLsg",
+          "end": 63,
+          "expanded_url": "https://x.com/onlymikufans/status/2115454160435105999/photo/1",
+          "media_key": "3_2115453827822546944",
+          "start": 40,
+          "url": "https://t.co/k1jDIvfLsg"
+        },
+        {
+          "display_url": "pic.x.com/k1jDIvfLsg",
+          "end": 63,
+          "expanded_url": "https://x.com/onlymikufans/status/2115454160435105999/photo/1",
+          "media_key": "3_2115453839918985216",
+          "start": 40,
+          "url": "https://t.co/k1jDIvfLsg"
+        },
+        {
+          "display_url": "pic.x.com/k1jDIvfLsg",
+          "end": 63,
+          "expanded_url": "https://x.com/onlymikufans/status/2115454160435105999/photo/1",
+          "media_key": "3_2115453849096044544",
+          "start": 40,
+          "url": "https://t.co/k1jDIvfLsg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115795681252356299",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2115453800614109184"
+      },
+      {
+        "media_key": "3_2115453827822546944"
+      },
+      {
+        "media_key": "3_2115453839918985216"
+      },
+      {
+        "media_key": "3_2115453849096044544"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 734
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115454160435105999",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @onlymikufans: ここでお昼にしよ\n\n#初音ミク #重音テト https://t.co/k1jDIvfLsg"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1080,
+        "media_key": "3_2115453800614109184",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVuaBgRaoAAox2K.jpg",
+        "width": 294
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2115453827822546944",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVuaDFoacAARqtX.jpg",
+        "width": 331
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2115453839918985216",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVuaDysbcAAaNa6.jpg",
+        "width": 690
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2115453849096044544",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVuaEU4aQAAJr2k.jpg",
+        "width": 605
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115453800614109184",
+            "3_2115453827822546944",
+            "3_2115453839918985216",
+            "3_2115453849096044544"
+          ],
+          "media_source_tweet_id": [
+            "2115454160435105999",
+            "2115454160435105999",
+            "2115454160435105999",
+            "2115454160435105999"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1104125539877412864",
+              "name": "Miku Hatsune"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A person or other being in a narrative work of art, like Tom Sawyer or Jon Snow",
+              "id": "122",
+              "name": "Fictional Character"
+            },
+            "entity": {
+              "id": "1104125539877412864",
+              "name": "Miku Hatsune"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1104125539877412864",
+              "name": "Miku Hatsune"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1247236287485997056",
+              "name": "Vocaloid"
+            }
+          }
+        ],
+        "conversation_id": "2115795681252356299",
+        "created_at": "2026-10-29T13:19:34.000Z",
+        "display_text_range": [
+          0,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T14:19:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115795681252356299"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 33,
+              "start": 28,
+              "tag": "初音ミク"
+            },
+            {
+              "end": 39,
+              "start": 34,
+              "tag": "重音テト"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1967145992899489795",
+              "start": 3,
+              "username": "onlymikufans"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/k1jDIvfLsg",
+              "end": 63,
+              "expanded_url": "https://x.com/onlymikufans/status/2115454160435105999/photo/1",
+              "media_key": "3_2115453800614109184",
+              "start": 40,
+              "url": "https://t.co/k1jDIvfLsg"
+            },
+            {
+              "display_url": "pic.x.com/k1jDIvfLsg",
+              "end": 63,
+              "expanded_url": "https://x.com/onlymikufans/status/2115454160435105999/photo/1",
+              "media_key": "3_2115453827822546944",
+              "start": 40,
+              "url": "https://t.co/k1jDIvfLsg"
+            },
+            {
+              "display_url": "pic.x.com/k1jDIvfLsg",
+              "end": 63,
+              "expanded_url": "https://x.com/onlymikufans/status/2115454160435105999/photo/1",
+              "media_key": "3_2115453839918985216",
+              "start": 40,
+              "url": "https://t.co/k1jDIvfLsg"
+            },
+            {
+              "display_url": "pic.x.com/k1jDIvfLsg",
+              "end": 63,
+              "expanded_url": "https://x.com/onlymikufans/status/2115454160435105999/photo/1",
+              "media_key": "3_2115453849096044544",
+              "start": 40,
+              "url": "https://t.co/k1jDIvfLsg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115795681252356299",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2115453800614109184"
+          },
+          {
+            "media_key": "3_2115453827822546944"
+          },
+          {
+            "media_key": "3_2115453839918985216"
+          },
+          {
+            "media_key": "3_2115453849096044544"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 734
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115454160435105999",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @onlymikufans: ここでお昼にしよ\n\n#初音ミク #重音テト https://t.co/k1jDIvfLsg"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115453800614109184",
+            "3_2115453827822546944",
+            "3_2115453839918985216",
+            "3_2115453849096044544"
+          ]
+        },
+        "author_id": "1967145992899489795",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1104125539877412864",
+              "name": "Miku Hatsune"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A person or other being in a narrative work of art, like Tom Sawyer or Jon Snow",
+              "id": "122",
+              "name": "Fictional Character"
+            },
+            "entity": {
+              "id": "1104125539877412864",
+              "name": "Miku Hatsune"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1104125539877412864",
+              "name": "Miku Hatsune"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1247236287485997056",
+              "name": "Vocaloid"
+            }
+          }
+        ],
+        "conversation_id": "2115454160435105999",
+        "created_at": "2026-10-28T14:42:29.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T15:38:23.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115453127902277762",
+          "2115454160435105999"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 15,
+              "start": 10,
+              "tag": "初音ミク"
+            },
+            {
+              "end": 21,
+              "start": 16,
+              "tag": "重音テト"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/k1jDIvfLsg",
+              "end": 45,
+              "expanded_url": "https://x.com/onlymikufans/status/2115454160435105999/photo/1",
+              "media_key": "3_2115453800614109184",
+              "start": 22,
+              "url": "https://t.co/k1jDIvfLsg"
+            },
+            {
+              "display_url": "pic.x.com/k1jDIvfLsg",
+              "end": 45,
+              "expanded_url": "https://x.com/onlymikufans/status/2115454160435105999/photo/1",
+              "media_key": "3_2115453827822546944",
+              "start": 22,
+              "url": "https://t.co/k1jDIvfLsg"
+            },
+            {
+              "display_url": "pic.x.com/k1jDIvfLsg",
+              "end": 45,
+              "expanded_url": "https://x.com/onlymikufans/status/2115454160435105999/photo/1",
+              "media_key": "3_2115453839918985216",
+              "start": 22,
+              "url": "https://t.co/k1jDIvfLsg"
+            },
+            {
+              "display_url": "pic.x.com/k1jDIvfLsg",
+              "end": 45,
+              "expanded_url": "https://x.com/onlymikufans/status/2115454160435105999/photo/1",
+              "media_key": "3_2115453849096044544",
+              "start": 22,
+              "url": "https://t.co/k1jDIvfLsg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115454160435105999",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2115453800614109184"
+          },
+          {
+            "media_key": "3_2115453827822546944"
+          },
+          {
+            "media_key": "3_2115453839918985216"
+          },
+          {
+            "media_key": "3_2115453849096044544"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 880,
+          "impression_count": 57439,
+          "like_count": 9297,
+          "quote_count": 4,
+          "reply_count": 8,
+          "retweet_count": 734
+        },
+        "reply_settings": "everyone",
+        "text": "ここでお昼にしよ\n\n#初音ミク #重音テト https://t.co/k1jDIvfLsg"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/CheeseGhostfox",
+                "end": 23,
+                "expanded_url": "https://github.com/CheeseGhostfox",
+                "start": 0,
+                "url": "https://t.co/COn8ugIjyQ"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2115795681252356299",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1906,
+          "following_count": 1563,
+          "like_count": 28537,
+          "listed_count": 6,
+          "media_count": 919,
+          "tweet_count": 8462
+        },
+        "url": "https://t.co/COn8ugIjyQ",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T08:39:04.000Z",
+        "description": "VOCALOID ⌁ voice synth fandom \nmemes, fanart & silly things (⁎ᓀ⩊ᓂ )໒꒱\n原寸はこちら ↗ https://t.co/TJsaBUcsxy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/129853938",
+                "end": 102,
+                "expanded_url": "https://www.pixiv.net/users/129853938",
+                "start": 79,
+                "url": "https://t.co/TJsaBUcsxy"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "onlymikufans.com",
+                "end": 23,
+                "expanded_url": "http://onlymikufans.com",
+                "start": 0,
+                "url": "https://t.co/98YR0CymYI"
+              }
+            ]
+          }
+        },
+        "id": "1967145992899489795",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115786419641974809",
+        "name": "onlymikufans",
+        "pinned_tweet_id": "2107123850094010634",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967145992899489795/1790868198",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105682181431668736/ECHQR6_Q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4149,
+          "following_count": 417,
+          "like_count": 542,
+          "listed_count": 19,
+          "media_count": 68,
+          "tweet_count": 193
+        },
+        "url": "https://t.co/98YR0CymYI",
+        "username": "onlymikufans",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

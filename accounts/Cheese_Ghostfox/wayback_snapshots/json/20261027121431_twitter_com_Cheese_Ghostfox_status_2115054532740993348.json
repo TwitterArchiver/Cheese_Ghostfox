@@ -1,0 +1,436 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114968937289101312",
+        "3_2114968963574796288",
+        "3_2114968972806561793",
+        "3_2114968981786501121"
+      ],
+      "media_source_tweet_id": [
+        "2114969006268641351",
+        "2114969006268641351",
+        "2114969006268641351",
+        "2114969006268641351"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "conversation_id": "2115054532740993348",
+    "created_at": "2026-10-27T12:14:31.000Z",
+    "display_text_range": [
+      0,
+      67
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T13:14:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115054532740993348"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2093421878383947776",
+          "start": 3,
+          "username": "miomm0766"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/33CsT235ZY",
+          "end": 67,
+          "expanded_url": "https://x.com/miomm0766/status/2114969006268641351/photo/1",
+          "media_key": "3_2114968937289101312",
+          "start": 44,
+          "url": "https://t.co/33CsT235ZY"
+        },
+        {
+          "display_url": "pic.x.com/33CsT235ZY",
+          "end": 67,
+          "expanded_url": "https://x.com/miomm0766/status/2114969006268641351/photo/1",
+          "media_key": "3_2114968963574796288",
+          "start": 44,
+          "url": "https://t.co/33CsT235ZY"
+        },
+        {
+          "display_url": "pic.x.com/33CsT235ZY",
+          "end": 67,
+          "expanded_url": "https://x.com/miomm0766/status/2114969006268641351/photo/1",
+          "media_key": "3_2114968972806561793",
+          "start": 44,
+          "url": "https://t.co/33CsT235ZY"
+        },
+        {
+          "display_url": "pic.x.com/33CsT235ZY",
+          "end": 67,
+          "expanded_url": "https://x.com/miomm0766/status/2114969006268641351/photo/1",
+          "media_key": "3_2114968981786501121",
+          "start": 44,
+          "url": "https://t.co/33CsT235ZY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115054532740993348",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2114968937289101312"
+      },
+      {
+        "media_key": "3_2114968963574796288"
+      },
+      {
+        "media_key": "3_2114968972806561793"
+      },
+      {
+        "media_key": "3_2114968981786501121"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 11
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114969006268641351",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @miomm0766: Genimi qwen GLM Kimi\n提示词放下面了 https://t.co/33CsT235ZY"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1254,
+        "media_key": "3_2114968937289101312",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVnhCvoaMAAynKp.jpg",
+        "width": 1254
+      },
+      {
+        "height": 1254,
+        "media_key": "3_2114968963574796288",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVnhERjaEAAJGG4.jpg",
+        "width": 1254
+      },
+      {
+        "height": 1254,
+        "media_key": "3_2114968972806561793",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVnhEz8boAEzxCt.jpg",
+        "width": 1254
+      },
+      {
+        "height": 1254,
+        "media_key": "3_2114968981786501121",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVnhFVZaoAE5rVG.jpg",
+        "width": 1254
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114968937289101312",
+            "3_2114968963574796288",
+            "3_2114968972806561793",
+            "3_2114968981786501121"
+          ],
+          "media_source_tweet_id": [
+            "2114969006268641351",
+            "2114969006268641351",
+            "2114969006268641351",
+            "2114969006268641351"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "conversation_id": "2115054532740993348",
+        "created_at": "2026-10-27T12:14:31.000Z",
+        "display_text_range": [
+          0,
+          67
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T13:14:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115054532740993348"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2093421878383947776",
+              "start": 3,
+              "username": "miomm0766"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/33CsT235ZY",
+              "end": 67,
+              "expanded_url": "https://x.com/miomm0766/status/2114969006268641351/photo/1",
+              "media_key": "3_2114968937289101312",
+              "start": 44,
+              "url": "https://t.co/33CsT235ZY"
+            },
+            {
+              "display_url": "pic.x.com/33CsT235ZY",
+              "end": 67,
+              "expanded_url": "https://x.com/miomm0766/status/2114969006268641351/photo/1",
+              "media_key": "3_2114968963574796288",
+              "start": 44,
+              "url": "https://t.co/33CsT235ZY"
+            },
+            {
+              "display_url": "pic.x.com/33CsT235ZY",
+              "end": 67,
+              "expanded_url": "https://x.com/miomm0766/status/2114969006268641351/photo/1",
+              "media_key": "3_2114968972806561793",
+              "start": 44,
+              "url": "https://t.co/33CsT235ZY"
+            },
+            {
+              "display_url": "pic.x.com/33CsT235ZY",
+              "end": 67,
+              "expanded_url": "https://x.com/miomm0766/status/2114969006268641351/photo/1",
+              "media_key": "3_2114968981786501121",
+              "start": 44,
+              "url": "https://t.co/33CsT235ZY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115054532740993348",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114968937289101312"
+          },
+          {
+            "media_key": "3_2114968963574796288"
+          },
+          {
+            "media_key": "3_2114968972806561793"
+          },
+          {
+            "media_key": "3_2114968981786501121"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 11
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114969006268641351",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @miomm0766: Genimi qwen GLM Kimi\n提示词放下面了 https://t.co/33CsT235ZY"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114968937289101312",
+            "3_2114968963574796288",
+            "3_2114968972806561793",
+            "3_2114968981786501121"
+          ]
+        },
+        "author_id": "2093421878383947776",
+        "conversation_id": "2114969006268641351",
+        "created_at": "2026-10-27T06:34:39.000Z",
+        "display_text_range": [
+          0,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T07:34:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114969006268641351"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/33CsT235ZY",
+              "end": 52,
+              "expanded_url": "https://x.com/miomm0766/status/2114969006268641351/photo/1",
+              "media_key": "3_2114968937289101312",
+              "start": 29,
+              "url": "https://t.co/33CsT235ZY"
+            },
+            {
+              "display_url": "pic.x.com/33CsT235ZY",
+              "end": 52,
+              "expanded_url": "https://x.com/miomm0766/status/2114969006268641351/photo/1",
+              "media_key": "3_2114968963574796288",
+              "start": 29,
+              "url": "https://t.co/33CsT235ZY"
+            },
+            {
+              "display_url": "pic.x.com/33CsT235ZY",
+              "end": 52,
+              "expanded_url": "https://x.com/miomm0766/status/2114969006268641351/photo/1",
+              "media_key": "3_2114968972806561793",
+              "start": 29,
+              "url": "https://t.co/33CsT235ZY"
+            },
+            {
+              "display_url": "pic.x.com/33CsT235ZY",
+              "end": 52,
+              "expanded_url": "https://x.com/miomm0766/status/2114969006268641351/photo/1",
+              "media_key": "3_2114968981786501121",
+              "start": 29,
+              "url": "https://t.co/33CsT235ZY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114969006268641351",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114968937289101312"
+          },
+          {
+            "media_key": "3_2114968963574796288"
+          },
+          {
+            "media_key": "3_2114968972806561793"
+          },
+          {
+            "media_key": "3_2114968981786501121"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 85,
+          "impression_count": 7156,
+          "like_count": 224,
+          "quote_count": 1,
+          "reply_count": 15,
+          "retweet_count": 11
+        },
+        "reply_settings": "everyone",
+        "text": "Genimi qwen GLM Kimi\n提示词放下面了 https://t.co/33CsT235ZY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/CheeseGhostfox",
+                "end": 23,
+                "expanded_url": "https://github.com/CheeseGhostfox",
+                "start": 0,
+                "url": "https://t.co/COn8ugIjyQ"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2115054532740993348",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1904,
+          "following_count": 1560,
+          "like_count": 28390,
+          "listed_count": 6,
+          "media_count": 917,
+          "tweet_count": 8429
+        },
+        "url": "https://t.co/COn8ugIjyQ",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-28T19:36:24.000Z",
+        "description": "一个纯正的乐子人，ai 金融科技爱好者🤣\n\n严肃地不正经，持续更新",
+        "id": "2093421878383947776",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115053264546984390",
+        "name": "mio",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2093421878383947776/1791717054",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093422616371757056/0DRLT-gA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6233,
+          "following_count": 6291,
+          "like_count": 18629,
+          "listed_count": 3,
+          "media_count": 385,
+          "tweet_count": 14517
+        },
+        "url": "",
+        "username": "miomm0766",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

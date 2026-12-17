@@ -1,0 +1,338 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2130572434541850624"
+      ],
+      "media_source_tweet_id": [
+        "2130573206436384901"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "conversation_id": "2130926196049506646",
+    "created_at": "2026-12-10T07:22:50.000Z",
+    "display_text_range": [
+      0,
+      138
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T08:22:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130926196049506646"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2087817810970034176",
+          "start": 3,
+          "username": "aiiii498"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/LVGLvyqSWa",
+          "end": 138,
+          "expanded_url": "https://x.com/aiiii498/status/2130573206436384901/photo/1",
+          "media_key": "16_2130572434541850624",
+          "start": 115,
+          "url": "https://t.co/LVGLvyqSWa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130926196049506646",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "16_2130572434541850624"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 38
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130573206436384901",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @aiiii498: 确实算是被我预测对了🥰\n\n使用Nano Banana 3明确告诉它要真像素图，做出来的图使用现成开源项目洗成真像素即可！\n\n另外还可以分层绘制，Gif图里有展示！\n\n叠甲：感谢Nikke的灰姑娘模型！ https://t.co/LVGLvyqSWa"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 768,
+        "media_key": "16_2130572434541850624",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HZFQV0kbMAAKfA7.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HZFQV0kbMAAKfA7.mp4"
+          }
+        ],
+        "width": 512
+      },
+      {
+        "height": 867,
+        "media_key": "3_2130573161616027648",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZFRAJIasAAWIEV.png",
+        "width": 2201
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2130572434541850624"
+          ],
+          "media_source_tweet_id": [
+            "2130573206436384901"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "conversation_id": "2130926196049506646",
+        "created_at": "2026-12-10T07:22:50.000Z",
+        "display_text_range": [
+          0,
+          138
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T08:22:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130926196049506646"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2087817810970034176",
+              "start": 3,
+              "username": "aiiii498"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/LVGLvyqSWa",
+              "end": 138,
+              "expanded_url": "https://x.com/aiiii498/status/2130573206436384901/photo/1",
+              "media_key": "16_2130572434541850624",
+              "start": 115,
+              "url": "https://t.co/LVGLvyqSWa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130926196049506646",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "16_2130572434541850624"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 38
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130573206436384901",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @aiiii498: 确实算是被我预测对了🥰\n\n使用Nano Banana 3明确告诉它要真像素图，做出来的图使用现成开源项目洗成真像素即可！\n\n另外还可以分层绘制，Gif图里有展示！\n\n叠甲：感谢Nikke的灰姑娘模型！ https://t.co/LVGLvyqSWa"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2130572434541850624",
+            "3_2130573161616027648"
+          ]
+        },
+        "author_id": "2087817810970034176",
+        "conversation_id": "2130573206436384901",
+        "created_at": "2026-12-09T08:00:11.000Z",
+        "display_text_range": [
+          0,
+          100
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T09:00:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130573206436384901"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/LVGLvyqSWa",
+              "end": 124,
+              "expanded_url": "https://x.com/aiiii498/status/2130573206436384901/photo/1",
+              "media_key": "16_2130572434541850624",
+              "start": 101,
+              "url": "https://t.co/LVGLvyqSWa"
+            },
+            {
+              "display_url": "pic.x.com/LVGLvyqSWa",
+              "end": 124,
+              "expanded_url": "https://x.com/aiiii498/status/2130573206436384901/photo/2",
+              "media_key": "3_2130573161616027648",
+              "start": 101,
+              "url": "https://t.co/LVGLvyqSWa"
+            },
+            {
+              "display_url": "x.com/aiiii498/statu…",
+              "end": 148,
+              "expanded_url": "https://twitter.com/aiiii498/status/2130165138758246908",
+              "start": 125,
+              "url": "https://t.co/HE0mjP1PWr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130573206436384901",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "16_2130572434541850624"
+          },
+          {
+            "media_key": "3_2130573161616027648"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 626,
+          "impression_count": 43297,
+          "like_count": 581,
+          "quote_count": 2,
+          "reply_count": 34,
+          "retweet_count": 38
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130165138758246908",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "确实算是被我预测对了🥰\n\n使用Nano Banana 3明确告诉它要真像素图，做出来的图使用现成开源项目洗成真像素即可！\n\n另外还可以分层绘制，Gif图里有展示！\n\n叠甲：感谢Nikke的灰姑娘模型！ https://t.co/LVGLvyqSWa https://t.co/HE0mjP1PWr"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "afdian.com/a/KiriakigawaN…",
+                "end": 23,
+                "expanded_url": "https://afdian.com/a/KiriakigawaNozomi",
+                "start": 0,
+                "url": "https://t.co/B6FMQpNXft"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2130926196049506646",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1968,
+          "following_count": 1593,
+          "like_count": 33101,
+          "listed_count": 5,
+          "media_count": 1007,
+          "tweet_count": 9109
+        },
+        "url": "https://t.co/B6FMQpNXft",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-13T08:27:01.000Z",
+        "description": "做点小游戏，欢迎友好交流噢~",
+        "id": "2087817810970034176",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130915955442397284",
+        "name": "Yarry",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2087817810970034176/1791045847",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106425065915273216/-ZTsAsAI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6714,
+          "following_count": 5149,
+          "like_count": 25003,
+          "listed_count": 25,
+          "media_count": 869,
+          "tweet_count": 15185
+        },
+        "url": "",
+        "username": "aiiii498",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

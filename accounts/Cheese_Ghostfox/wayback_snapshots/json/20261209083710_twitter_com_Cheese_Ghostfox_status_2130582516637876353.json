@@ -1,0 +1,520 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2130275936037752832"
+      ],
+      "media_source_tweet_id": [
+        "2130276165017387113"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "conversation_id": "2130582516637876353",
+    "created_at": "2026-12-09T08:37:10.000Z",
+    "display_text_range": [
+      0,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T09:37:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130582516637876353"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "100399047",
+          "start": 3,
+          "username": "Tz_2022"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/DwcH7mm8It",
+          "end": 52,
+          "expanded_url": "https://x.com/Tz_2022/status/2130276165017387113/photo/1",
+          "media_key": "3_2130275936037752832",
+          "start": 29,
+          "url": "https://t.co/DwcH7mm8It"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130582516637876353",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2130275936037752832"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 97
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130276165017387113",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Tz_2022: AI 大模型精神状态大赏。。。 https://t.co/DwcH7mm8It"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2270,
+        "media_key": "3_2130275936037752832",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZBCrVkX0AAiR5g.jpg",
+        "width": 1792
+      },
+      {
+        "height": 2272,
+        "media_key": "3_2130275935995707392",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZBCrVaWQAA0VoO.jpg",
+        "width": 1810
+      },
+      {
+        "height": 2261,
+        "media_key": "3_2130275936016711680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZBCrVfWwAAn2zh.jpg",
+        "width": 1792
+      },
+      {
+        "height": 2304,
+        "media_key": "3_2130275936046043136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZBCrVmWUAAd6XB.jpg",
+        "width": 1779
+      },
+      {
+        "height": 2272,
+        "media_key": "3_2130275936041947136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZBCrVlX0AAmXWw.jpg",
+        "width": 1802
+      },
+      {
+        "height": 2272,
+        "media_key": "3_2130275936012500992",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZBCrVeWgAAEAzg.jpg",
+        "width": 1802
+      },
+      {
+        "height": 2272,
+        "media_key": "3_2130275936025092097",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZBCrVhWoAEN12T.jpg",
+        "width": 1807
+      },
+      {
+        "height": 2263,
+        "media_key": "3_2130275936037695488",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZBCrVkW8AAflq8.jpg",
+        "width": 1792
+      },
+      {
+        "height": 2272,
+        "media_key": "3_2130275936016691200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZBCrVfWcAAmtXY.jpg",
+        "width": 1817
+      },
+      {
+        "height": 2272,
+        "media_key": "3_2130275936113221632",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZBCrV2XYAAxl2v.jpg",
+        "width": 1815
+      },
+      {
+        "height": 2272,
+        "media_key": "3_2130275936079642624",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZBCrVuXAAAYl8R.jpg",
+        "width": 1804
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130275936037752832"
+          ],
+          "media_source_tweet_id": [
+            "2130276165017387113"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "conversation_id": "2130582516637876353",
+        "created_at": "2026-12-09T08:37:10.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T09:37:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130582516637876353"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "100399047",
+              "start": 3,
+              "username": "Tz_2022"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/DwcH7mm8It",
+              "end": 52,
+              "expanded_url": "https://x.com/Tz_2022/status/2130276165017387113/photo/1",
+              "media_key": "3_2130275936037752832",
+              "start": 29,
+              "url": "https://t.co/DwcH7mm8It"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130582516637876353",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130275936037752832"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 97
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130276165017387113",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Tz_2022: AI 大模型精神状态大赏。。。 https://t.co/DwcH7mm8It"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130275936037752832",
+            "3_2130275935995707392",
+            "3_2130275936016711680",
+            "3_2130275936046043136",
+            "3_2130275936041947136",
+            "3_2130275936012500992",
+            "3_2130275936025092097",
+            "3_2130275936037695488",
+            "3_2130275936016691200",
+            "3_2130275936113221632",
+            "3_2130275936079642624"
+          ]
+        },
+        "author_id": "100399047",
+        "conversation_id": "2130276165017387113",
+        "created_at": "2026-12-08T12:19:51.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T13:19:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130276165017387113"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/DwcH7mm8It",
+              "end": 39,
+              "expanded_url": "https://x.com/Tz_2022/status/2130276165017387113/photo/1",
+              "media_key": "3_2130275936037752832",
+              "start": 16,
+              "url": "https://t.co/DwcH7mm8It"
+            },
+            {
+              "display_url": "pic.x.com/DwcH7mm8It",
+              "end": 39,
+              "expanded_url": "https://x.com/Tz_2022/status/2130276165017387113/photo/2",
+              "media_key": "3_2130275935995707392",
+              "start": 16,
+              "url": "https://t.co/DwcH7mm8It"
+            },
+            {
+              "display_url": "pic.x.com/DwcH7mm8It",
+              "end": 39,
+              "expanded_url": "https://x.com/Tz_2022/status/2130276165017387113/photo/3",
+              "media_key": "3_2130275936016711680",
+              "start": 16,
+              "url": "https://t.co/DwcH7mm8It"
+            },
+            {
+              "display_url": "pic.x.com/DwcH7mm8It",
+              "end": 39,
+              "expanded_url": "https://x.com/Tz_2022/status/2130276165017387113/photo/4",
+              "media_key": "3_2130275936046043136",
+              "start": 16,
+              "url": "https://t.co/DwcH7mm8It"
+            },
+            {
+              "display_url": "pic.x.com/DwcH7mm8It",
+              "end": 39,
+              "expanded_url": "https://x.com/Tz_2022/status/2130276165017387113/photo/5",
+              "media_key": "3_2130275936041947136",
+              "start": 16,
+              "url": "https://t.co/DwcH7mm8It"
+            },
+            {
+              "display_url": "pic.x.com/DwcH7mm8It",
+              "end": 39,
+              "expanded_url": "https://x.com/Tz_2022/status/2130276165017387113/photo/6",
+              "media_key": "3_2130275936012500992",
+              "start": 16,
+              "url": "https://t.co/DwcH7mm8It"
+            },
+            {
+              "display_url": "pic.x.com/DwcH7mm8It",
+              "end": 39,
+              "expanded_url": "https://x.com/Tz_2022/status/2130276165017387113/photo/7",
+              "media_key": "3_2130275936025092097",
+              "start": 16,
+              "url": "https://t.co/DwcH7mm8It"
+            },
+            {
+              "display_url": "pic.x.com/DwcH7mm8It",
+              "end": 39,
+              "expanded_url": "https://x.com/Tz_2022/status/2130276165017387113/photo/8",
+              "media_key": "3_2130275936037695488",
+              "start": 16,
+              "url": "https://t.co/DwcH7mm8It"
+            },
+            {
+              "display_url": "pic.x.com/DwcH7mm8It",
+              "end": 39,
+              "expanded_url": "https://x.com/Tz_2022/status/2130276165017387113/photo/9",
+              "media_key": "3_2130275936016691200",
+              "start": 16,
+              "url": "https://t.co/DwcH7mm8It"
+            },
+            {
+              "display_url": "pic.x.com/DwcH7mm8It",
+              "end": 39,
+              "expanded_url": "https://x.com/Tz_2022/status/2130276165017387113/photo/10",
+              "media_key": "3_2130275936113221632",
+              "start": 16,
+              "url": "https://t.co/DwcH7mm8It"
+            },
+            {
+              "display_url": "pic.x.com/DwcH7mm8It",
+              "end": 39,
+              "expanded_url": "https://x.com/Tz_2022/status/2130276165017387113/photo/11",
+              "media_key": "3_2130275936079642624",
+              "start": 16,
+              "url": "https://t.co/DwcH7mm8It"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130276165017387113",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130275936037752832"
+          },
+          {
+            "media_key": "3_2130275935995707392"
+          },
+          {
+            "media_key": "3_2130275936016711680"
+          },
+          {
+            "media_key": "3_2130275936046043136"
+          },
+          {
+            "media_key": "3_2130275936041947136"
+          },
+          {
+            "media_key": "3_2130275936012500992"
+          },
+          {
+            "media_key": "3_2130275936025092097"
+          },
+          {
+            "media_key": "3_2130275936037695488"
+          },
+          {
+            "media_key": "3_2130275936016691200"
+          },
+          {
+            "media_key": "3_2130275936113221632"
+          },
+          {
+            "media_key": "3_2130275936079642624"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 431,
+          "impression_count": 141380,
+          "like_count": 1236,
+          "quote_count": 7,
+          "reply_count": 23,
+          "retweet_count": 97
+        },
+        "reply_settings": "everyone",
+        "text": "AI 大模型精神状态大赏。。。 https://t.co/DwcH7mm8It"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "afdian.com/a/KiriakigawaN…",
+                "end": 23,
+                "expanded_url": "https://afdian.com/a/KiriakigawaNozomi",
+                "start": 0,
+                "url": "https://t.co/B6FMQpNXft"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2130582516637876353",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1960,
+          "following_count": 1594,
+          "like_count": 32959,
+          "listed_count": 5,
+          "media_count": 1003,
+          "tweet_count": 9072
+        },
+        "url": "https://t.co/B6FMQpNXft",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2030792985101926401/ia9mNmWL_bigger.png",
+          "description": "EverMind",
+          "url": "https://twitter.com/evermind",
+          "user_id": [
+            "1988455688323166215"
+          ]
+        },
+        "created_at": "2009-12-30T04:06:23.000Z",
+        "description": "品味是一种异常值。→ tastes.md\nAI is the steam engine of the mind. \nAI 是心灵的蒸汽机。科幻是现实的有效坍塌。加速正在被加速。看，那千尺海啸正扑面而来，而我们还在海滩上捡垃圾。\n念念不忘，必有回响。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "tastes.md",
+                "end": 23,
+                "expanded_url": "https://tastes.md",
+                "start": 0,
+                "url": "https://t.co/vbxodrJPJN"
+              }
+            ]
+          }
+        },
+        "id": "100399047",
+        "is_identity_verified": false,
+        "location": "Scotland, United Kingdom",
+        "most_recent_tweet_id": "2130457468975079579",
+        "name": "Tz",
+        "pinned_tweet_id": "2039485765193801819",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/100399047/1724471757",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1579478276287905794/7-2NGiY3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 35559,
+          "following_count": 1664,
+          "like_count": 13014,
+          "listed_count": 303,
+          "media_count": 2657,
+          "tweet_count": 12593
+        },
+        "url": "https://t.co/vbxodrJPJN",
+        "username": "Tz_2022",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

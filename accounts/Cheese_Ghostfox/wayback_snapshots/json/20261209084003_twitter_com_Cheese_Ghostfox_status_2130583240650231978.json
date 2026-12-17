@@ -1,0 +1,685 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2130399290388348928"
+      ],
+      "media_source_tweet_id": [
+        "2130495442798694691"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1233113060732092416",
+          "name": "Arknights"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1233113060732092416",
+          "name": "Arknights"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1491897789013393420",
+          "name": "Strategy games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1491900085583577097",
+          "name": "Idol games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1491900373098921986",
+          "name": "Gacha games"
+        }
+      }
+    ],
+    "conversation_id": "2130583240650231978",
+    "created_at": "2026-12-09T08:40:03.000Z",
+    "display_text_range": [
+      0,
+      132
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T09:40:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130583240650231978"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 69,
+          "start": 66,
+          "tag": "乌啾"
+        },
+        {
+          "end": 80,
+          "start": 70,
+          "tag": "Arknights"
+        },
+        {
+          "end": 86,
+          "start": 81,
+          "tag": "明日方舟"
+        },
+        {
+          "end": 94,
+          "start": 87,
+          "tag": "アークナイツ"
+        },
+        {
+          "end": 100,
+          "start": 95,
+          "tag": "ウクシク"
+        },
+        {
+          "end": 108,
+          "start": 101,
+          "tag": "Ukusik"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2074222234621931520",
+          "start": 3,
+          "username": "Lycorislyc"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/0bsYcazmiP",
+          "end": 132,
+          "expanded_url": "https://x.com/Lycorislyc/status/2130495442798694691/photo/1",
+          "media_key": "3_2130399290388348928",
+          "start": 109,
+          "url": "https://t.co/0bsYcazmiP"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130583240650231978",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2130399290388348928"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 82
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130495442798694691",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Lycorislyc: look while reading is really cute.\n乌啾/ウクシク/Ukusik\n#乌啾 #Arknights #明日方舟 #アークナイツ #ウクシク #Ukusik https://t.co/0bsYcazmiP"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2130399290388348928",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZCy3gVXgAAavJn.jpg",
+        "width": 1024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130399290388348928"
+          ],
+          "media_source_tweet_id": [
+            "2130495442798694691"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1233113060732092416",
+              "name": "Arknights"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1233113060732092416",
+              "name": "Arknights"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491897789013393420",
+              "name": "Strategy games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491900085583577097",
+              "name": "Idol games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491900373098921986",
+              "name": "Gacha games"
+            }
+          }
+        ],
+        "conversation_id": "2130583240650231978",
+        "created_at": "2026-12-09T08:40:03.000Z",
+        "display_text_range": [
+          0,
+          132
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T09:40:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130583240650231978"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 69,
+              "start": 66,
+              "tag": "乌啾"
+            },
+            {
+              "end": 80,
+              "start": 70,
+              "tag": "Arknights"
+            },
+            {
+              "end": 86,
+              "start": 81,
+              "tag": "明日方舟"
+            },
+            {
+              "end": 94,
+              "start": 87,
+              "tag": "アークナイツ"
+            },
+            {
+              "end": 100,
+              "start": 95,
+              "tag": "ウクシク"
+            },
+            {
+              "end": 108,
+              "start": 101,
+              "tag": "Ukusik"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2074222234621931520",
+              "start": 3,
+              "username": "Lycorislyc"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/0bsYcazmiP",
+              "end": 132,
+              "expanded_url": "https://x.com/Lycorislyc/status/2130495442798694691/photo/1",
+              "media_key": "3_2130399290388348928",
+              "start": 109,
+              "url": "https://t.co/0bsYcazmiP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130583240650231978",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2130399290388348928"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 82
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130495442798694691",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Lycorislyc: look while reading is really cute.\n乌啾/ウクシク/Ukusik\n#乌啾 #Arknights #明日方舟 #アークナイツ #ウクシク #Ukusik https://t.co/0bsYcazmiP"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130399290388348928"
+          ]
+        },
+        "author_id": "2074222234621931520",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1233113060732092416",
+              "name": "Arknights"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1233113060732092416",
+              "name": "Arknights"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491897789013393420",
+              "name": "Strategy games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491900085583577097",
+              "name": "Idol games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491900373098921986",
+              "name": "Gacha games"
+            }
+          }
+        ],
+        "conversation_id": "2130495442798694691",
+        "created_at": "2026-12-09T02:51:10.000Z",
+        "display_text_range": [
+          0,
+          92
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T03:51:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130495442798694691"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 53,
+              "start": 50,
+              "tag": "乌啾"
+            },
+            {
+              "end": 64,
+              "start": 54,
+              "tag": "Arknights"
+            },
+            {
+              "end": 70,
+              "start": 65,
+              "tag": "明日方舟"
+            },
+            {
+              "end": 78,
+              "start": 71,
+              "tag": "アークナイツ"
+            },
+            {
+              "end": 84,
+              "start": 79,
+              "tag": "ウクシク"
+            },
+            {
+              "end": 92,
+              "start": 85,
+              "tag": "Ukusik"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/0bsYcazmiP",
+              "end": 116,
+              "expanded_url": "https://x.com/Lycorislyc/status/2130495442798694691/photo/1",
+              "media_key": "3_2130399290388348928",
+              "start": 93,
+              "url": "https://t.co/0bsYcazmiP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130495442798694691",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2130399290388348928"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 120,
+          "impression_count": 7549,
+          "like_count": 1066,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 82
+        },
+        "reply_settings": "everyone",
+        "text": "look while reading is really cute.\n乌啾/ウクシク/Ukusik\n#乌啾 #Arknights #明日方舟 #アークナイツ #ウクシク #Ukusik https://t.co/0bsYcazmiP"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "afdian.com/a/KiriakigawaN…",
+                "end": 23,
+                "expanded_url": "https://afdian.com/a/KiriakigawaNozomi",
+                "start": 0,
+                "url": "https://t.co/B6FMQpNXft"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2130583240650231978",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1960,
+          "following_count": 1594,
+          "like_count": 32965,
+          "listed_count": 5,
+          "media_count": 1003,
+          "tweet_count": 9073
+        },
+        "url": "https://t.co/B6FMQpNXft",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-06T20:02:19.000Z",
+        "description": "Love me and each other.\n生成AIで描かれた画像です～",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/118658423",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/118658423",
+                "start": 0,
+                "url": "https://t.co/g6U4gNwgd1"
+              }
+            ]
+          }
+        },
+        "id": "2074222234621931520",
+        "is_identity_verified": false,
+        "location": "OUTline",
+        "most_recent_tweet_id": "2130502708067234234",
+        "name": "Lycoris radiata",
+        "pinned_tweet_id": "2128177008241004584",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2074222234621931520/1796144572",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127810675317850112/ciJf9tSc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 339,
+          "following_count": 41,
+          "like_count": 37,
+          "listed_count": 3,
+          "media_count": 22,
+          "tweet_count": 59
+        },
+        "url": "https://t.co/g6U4gNwgd1",
+        "username": "Lycorislyc",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

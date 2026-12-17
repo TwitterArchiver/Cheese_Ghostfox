@@ -1,0 +1,448 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2130657026997145600"
+      ],
+      "media_source_tweet_id": [
+        "2130657031371805112"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "id": "1104125539877412864",
+          "name": "Miku Hatsune"
+        }
+      },
+      {
+        "domain": {
+          "description": "A person or other being in a narrative work of art, like Tom Sawyer or Jon Snow",
+          "id": "122",
+          "name": "Fictional Character"
+        },
+        "entity": {
+          "id": "1104125539877412864",
+          "name": "Miku Hatsune"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1104125539877412864",
+          "name": "Miku Hatsune"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1247236287485997056",
+          "name": "Vocaloid"
+        }
+      }
+    ],
+    "conversation_id": "2130933070459265515",
+    "created_at": "2026-12-10T07:50:09.000Z",
+    "display_text_range": [
+      0,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T08:50:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130933070459265515"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1984298385281859586",
+          "start": 3,
+          "username": "x_curse_d01"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/7Bwg5JsnPa",
+          "end": 50,
+          "expanded_url": "https://x.com/x_curse_d01/status/2130657031371805112/photo/1",
+          "media_key": "3_2130657026997145600",
+          "start": 27,
+          "url": "https://t.co/7Bwg5JsnPa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130933070459265515",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2130657026997145600"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 336
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130657031371805112",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @x_curse_d01: 初音ミク 重音テト https://t.co/7Bwg5JsnPa"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1375,
+        "media_key": "3_2130657026997145600",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZGdRwBa0AAvLVN.jpg",
+        "width": 1034
+      },
+      {
+        "height": 1375,
+        "media_key": "3_2130657026992963584",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZGdRwAbAAAHmoB.jpg",
+        "width": 1034
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130657026997145600"
+          ],
+          "media_source_tweet_id": [
+            "2130657031371805112"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1104125539877412864",
+              "name": "Miku Hatsune"
+            }
+          },
+          {
+            "domain": {
+              "description": "A person or other being in a narrative work of art, like Tom Sawyer or Jon Snow",
+              "id": "122",
+              "name": "Fictional Character"
+            },
+            "entity": {
+              "id": "1104125539877412864",
+              "name": "Miku Hatsune"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1104125539877412864",
+              "name": "Miku Hatsune"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1247236287485997056",
+              "name": "Vocaloid"
+            }
+          }
+        ],
+        "conversation_id": "2130933070459265515",
+        "created_at": "2026-12-10T07:50:09.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T08:50:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130933070459265515"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1984298385281859586",
+              "start": 3,
+              "username": "x_curse_d01"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/7Bwg5JsnPa",
+              "end": 50,
+              "expanded_url": "https://x.com/x_curse_d01/status/2130657031371805112/photo/1",
+              "media_key": "3_2130657026997145600",
+              "start": 27,
+              "url": "https://t.co/7Bwg5JsnPa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130933070459265515",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2130657026997145600"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 336
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130657031371805112",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @x_curse_d01: 初音ミク 重音テト https://t.co/7Bwg5JsnPa"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130657026997145600",
+            "3_2130657026992963584"
+          ]
+        },
+        "author_id": "1984298385281859586",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1104125539877412864",
+              "name": "Miku Hatsune"
+            }
+          },
+          {
+            "domain": {
+              "description": "A person or other being in a narrative work of art, like Tom Sawyer or Jon Snow",
+              "id": "122",
+              "name": "Fictional Character"
+            },
+            "entity": {
+              "id": "1104125539877412864",
+              "name": "Miku Hatsune"
+            }
+          }
+        ],
+        "conversation_id": "2130657031371805112",
+        "created_at": "2026-12-09T13:33:16.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T14:33:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130657031371805112"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/7Bwg5JsnPa",
+              "end": 33,
+              "expanded_url": "https://x.com/x_curse_d01/status/2130657031371805112/photo/1",
+              "media_key": "3_2130657026997145600",
+              "start": 10,
+              "url": "https://t.co/7Bwg5JsnPa"
+            },
+            {
+              "display_url": "pic.x.com/7Bwg5JsnPa",
+              "end": 33,
+              "expanded_url": "https://x.com/x_curse_d01/status/2130657031371805112/photo/2",
+              "media_key": "3_2130657026992963584",
+              "start": 10,
+              "url": "https://t.co/7Bwg5JsnPa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130657031371805112",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2130657026997145600"
+          },
+          {
+            "media_key": "3_2130657026992963584"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 428,
+          "impression_count": 33758,
+          "like_count": 6043,
+          "quote_count": 2,
+          "reply_count": 2,
+          "retweet_count": 336
+        },
+        "reply_settings": "everyone",
+        "text": "初音ミク 重音テト https://t.co/7Bwg5JsnPa"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "afdian.com/a/KiriakigawaN…",
+                "end": 23,
+                "expanded_url": "https://afdian.com/a/KiriakigawaNozomi",
+                "start": 0,
+                "url": "https://t.co/B6FMQpNXft"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2130933070459265515",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1968,
+          "following_count": 1593,
+          "like_count": 33107,
+          "listed_count": 5,
+          "media_count": 1007,
+          "tweet_count": 9111
+        },
+        "url": "https://t.co/B6FMQpNXft",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-31T16:38:00.000Z",
+        "description": "Kei Fumei",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/kei_fumei__",
+                "end": 23,
+                "expanded_url": "https://lit.link/kei_fumei__",
+                "start": 0,
+                "url": "https://t.co/nX3P9dpeFM"
+              }
+            ]
+          }
+        },
+        "id": "1984298385281859586",
+        "is_identity_verified": false,
+        "location": "Do not use／AI×",
+        "most_recent_tweet_id": "2130875322648465758",
+        "name": "けい ふめい",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1984298385281859586/1780433537",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093650506157858816/K6NGCQAe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 28196,
+          "following_count": 2,
+          "like_count": 2759,
+          "listed_count": 129,
+          "media_count": 87,
+          "tweet_count": 114
+        },
+        "url": "https://t.co/nX3P9dpeFM",
+        "username": "x_curse_d01",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

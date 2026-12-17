@@ -1,0 +1,592 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125164174296928256"
+      ],
+      "media_source_tweet_id": [
+        "2125164189106999491"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "conversation_id": "2125210201699795209",
+    "created_at": "2026-11-24T12:49:31.000Z",
+    "display_text_range": [
+      0,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T13:49:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125210201699795209"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1942403600602521600",
+          "start": 3,
+          "username": "jgy1472631"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/TF54YpoY9I",
+          "end": 52,
+          "expanded_url": "https://x.com/jgy1472631/status/2125164189106999491/photo/1",
+          "media_key": "3_2125164174296928256",
+          "start": 29,
+          "url": "https://t.co/TF54YpoY9I"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125210201699795209",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2125164174296928256"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125164189106999491",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @jgy1472631: ai娘们只是在舔东西哟~ https://t.co/TF54YpoY9I"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 751,
+        "media_key": "3_2125164174296928256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX4ZjpJa0AAHIeV.jpg",
+        "width": 1200
+      },
+      {
+        "height": 751,
+        "media_key": "3_2125164174288506880",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX4ZjpHaUAARaM-.jpg",
+        "width": 1200
+      },
+      {
+        "height": 751,
+        "media_key": "3_2125164174284308480",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX4ZjpGaQAAjfGw.jpg",
+        "width": 1200
+      },
+      {
+        "height": 751,
+        "media_key": "3_2125164174296993792",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX4ZjpJb0AAIJ3E.jpg",
+        "width": 1200
+      },
+      {
+        "height": 751,
+        "media_key": "3_2125164174267531264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX4ZjpCaQAAq-1t.jpg",
+        "width": 1200
+      },
+      {
+        "height": 751,
+        "media_key": "3_2125164174343086080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX4ZjpUbIAA7m3o.jpg",
+        "width": 1200
+      },
+      {
+        "height": 751,
+        "media_key": "3_2125164174280118272",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX4ZjpFaUAATPGj.jpg",
+        "width": 1200
+      },
+      {
+        "height": 751,
+        "media_key": "3_2125164174263324672",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX4ZjpBaEAA-N_M.jpg",
+        "width": 1200
+      },
+      {
+        "height": 751,
+        "media_key": "3_2125164174255022080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX4Zjo_bYAANJ72.jpg",
+        "width": 1200
+      },
+      {
+        "height": 751,
+        "media_key": "3_2125163066392518656",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX4YjJ4bIAA04Wo.jpg",
+        "width": 1200
+      },
+      {
+        "height": 751,
+        "media_key": "3_2125163066413469696",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX4YjJ9a0AAENHD.jpg",
+        "width": 1200
+      },
+      {
+        "height": 751,
+        "media_key": "3_2125163066405068800",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX4YjJ7aoAAjJiD.jpg",
+        "width": 1200
+      },
+      {
+        "height": 751,
+        "media_key": "3_2125163066400915457",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX4YjJ6bQAEwrxD.jpg",
+        "width": 1200
+      },
+      {
+        "height": 751,
+        "media_key": "3_2125163066413424641",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX4YjJ9aIAE7YpO.jpg",
+        "width": 1200
+      },
+      {
+        "height": 751,
+        "media_key": "3_2125163066413469697",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX4YjJ9a0AElSy4.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125164174296928256"
+          ],
+          "media_source_tweet_id": [
+            "2125164189106999491"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "conversation_id": "2125210201699795209",
+        "created_at": "2026-11-24T12:49:31.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T13:49:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125210201699795209"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1942403600602521600",
+              "start": 3,
+              "username": "jgy1472631"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/TF54YpoY9I",
+              "end": 52,
+              "expanded_url": "https://x.com/jgy1472631/status/2125164189106999491/photo/1",
+              "media_key": "3_2125164174296928256",
+              "start": 29,
+              "url": "https://t.co/TF54YpoY9I"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125210201699795209",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125164174296928256"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125164189106999491",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @jgy1472631: ai娘们只是在舔东西哟~ https://t.co/TF54YpoY9I"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125164174296928256",
+            "3_2125164174288506880",
+            "3_2125164174284308480",
+            "3_2125164174296993792",
+            "3_2125164174267531264",
+            "3_2125164174343086080",
+            "3_2125164174280118272",
+            "3_2125164174263324672",
+            "3_2125164174255022080",
+            "3_2125163066392518656",
+            "3_2125163066413469696",
+            "3_2125163066405068800",
+            "3_2125163066400915457",
+            "3_2125163066413424641",
+            "3_2125163066413469697"
+          ]
+        },
+        "author_id": "1942403600602521600",
+        "conversation_id": "2125164189106999491",
+        "created_at": "2026-11-24T09:46:40.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T10:46:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125164189106999491"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/TF54YpoY9I",
+              "end": 36,
+              "expanded_url": "https://x.com/jgy1472631/status/2125164189106999491/photo/1",
+              "media_key": "3_2125164174296928256",
+              "start": 13,
+              "url": "https://t.co/TF54YpoY9I"
+            },
+            {
+              "display_url": "pic.x.com/TF54YpoY9I",
+              "end": 36,
+              "expanded_url": "https://x.com/jgy1472631/status/2125164189106999491/photo/2",
+              "media_key": "3_2125164174288506880",
+              "start": 13,
+              "url": "https://t.co/TF54YpoY9I"
+            },
+            {
+              "display_url": "pic.x.com/TF54YpoY9I",
+              "end": 36,
+              "expanded_url": "https://x.com/jgy1472631/status/2125164189106999491/photo/3",
+              "media_key": "3_2125164174284308480",
+              "start": 13,
+              "url": "https://t.co/TF54YpoY9I"
+            },
+            {
+              "display_url": "pic.x.com/TF54YpoY9I",
+              "end": 36,
+              "expanded_url": "https://x.com/jgy1472631/status/2125164189106999491/photo/4",
+              "media_key": "3_2125164174296993792",
+              "start": 13,
+              "url": "https://t.co/TF54YpoY9I"
+            },
+            {
+              "display_url": "pic.x.com/TF54YpoY9I",
+              "end": 36,
+              "expanded_url": "https://x.com/jgy1472631/status/2125164189106999491/photo/5",
+              "media_key": "3_2125164174267531264",
+              "start": 13,
+              "url": "https://t.co/TF54YpoY9I"
+            },
+            {
+              "display_url": "pic.x.com/TF54YpoY9I",
+              "end": 36,
+              "expanded_url": "https://x.com/jgy1472631/status/2125164189106999491/photo/6",
+              "media_key": "3_2125164174343086080",
+              "start": 13,
+              "url": "https://t.co/TF54YpoY9I"
+            },
+            {
+              "display_url": "pic.x.com/TF54YpoY9I",
+              "end": 36,
+              "expanded_url": "https://x.com/jgy1472631/status/2125164189106999491/photo/7",
+              "media_key": "3_2125164174280118272",
+              "start": 13,
+              "url": "https://t.co/TF54YpoY9I"
+            },
+            {
+              "display_url": "pic.x.com/TF54YpoY9I",
+              "end": 36,
+              "expanded_url": "https://x.com/jgy1472631/status/2125164189106999491/photo/8",
+              "media_key": "3_2125164174263324672",
+              "start": 13,
+              "url": "https://t.co/TF54YpoY9I"
+            },
+            {
+              "display_url": "pic.x.com/TF54YpoY9I",
+              "end": 36,
+              "expanded_url": "https://x.com/jgy1472631/status/2125164189106999491/photo/9",
+              "media_key": "3_2125164174255022080",
+              "start": 13,
+              "url": "https://t.co/TF54YpoY9I"
+            },
+            {
+              "display_url": "pic.x.com/TF54YpoY9I",
+              "end": 36,
+              "expanded_url": "https://x.com/jgy1472631/status/2125164189106999491/photo/10",
+              "media_key": "3_2125163066392518656",
+              "start": 13,
+              "url": "https://t.co/TF54YpoY9I"
+            },
+            {
+              "display_url": "pic.x.com/TF54YpoY9I",
+              "end": 36,
+              "expanded_url": "https://x.com/jgy1472631/status/2125164189106999491/photo/11",
+              "media_key": "3_2125163066413469696",
+              "start": 13,
+              "url": "https://t.co/TF54YpoY9I"
+            },
+            {
+              "display_url": "pic.x.com/TF54YpoY9I",
+              "end": 36,
+              "expanded_url": "https://x.com/jgy1472631/status/2125164189106999491/photo/12",
+              "media_key": "3_2125163066405068800",
+              "start": 13,
+              "url": "https://t.co/TF54YpoY9I"
+            },
+            {
+              "display_url": "pic.x.com/TF54YpoY9I",
+              "end": 36,
+              "expanded_url": "https://x.com/jgy1472631/status/2125164189106999491/photo/13",
+              "media_key": "3_2125163066400915457",
+              "start": 13,
+              "url": "https://t.co/TF54YpoY9I"
+            },
+            {
+              "display_url": "pic.x.com/TF54YpoY9I",
+              "end": 36,
+              "expanded_url": "https://x.com/jgy1472631/status/2125164189106999491/photo/14",
+              "media_key": "3_2125163066413424641",
+              "start": 13,
+              "url": "https://t.co/TF54YpoY9I"
+            },
+            {
+              "display_url": "pic.x.com/TF54YpoY9I",
+              "end": 36,
+              "expanded_url": "https://x.com/jgy1472631/status/2125164189106999491/photo/15",
+              "media_key": "3_2125163066413469697",
+              "start": 13,
+              "url": "https://t.co/TF54YpoY9I"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125164189106999491",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125164174296928256"
+          },
+          {
+            "media_key": "3_2125164174288506880"
+          },
+          {
+            "media_key": "3_2125164174284308480"
+          },
+          {
+            "media_key": "3_2125164174296993792"
+          },
+          {
+            "media_key": "3_2125164174267531264"
+          },
+          {
+            "media_key": "3_2125164174343086080"
+          },
+          {
+            "media_key": "3_2125164174280118272"
+          },
+          {
+            "media_key": "3_2125164174263324672"
+          },
+          {
+            "media_key": "3_2125164174255022080"
+          },
+          {
+            "media_key": "3_2125163066392518656"
+          },
+          {
+            "media_key": "3_2125163066413469696"
+          },
+          {
+            "media_key": "3_2125163066405068800"
+          },
+          {
+            "media_key": "3_2125163066400915457"
+          },
+          {
+            "media_key": "3_2125163066413424641"
+          },
+          {
+            "media_key": "3_2125163066413469697"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 12,
+          "impression_count": 1224,
+          "like_count": 34,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "ai娘们只是在舔东西哟~ https://t.co/TF54YpoY9I"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "afdian.com/a/KiriakigawaN…",
+                "end": 23,
+                "expanded_url": "https://afdian.com/a/KiriakigawaNozomi",
+                "start": 0,
+                "url": "https://t.co/B6FMQpNXft"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2125210201699795209",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1941,
+          "following_count": 1589,
+          "like_count": 31301,
+          "listed_count": 5,
+          "media_count": 966,
+          "tweet_count": 8788
+        },
+        "url": "https://t.co/B6FMQpNXft",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-08T02:01:33.000Z",
+        "description": "大二｜医学生｜二次元｜偶尔普及一些AI和医学知识｜混的圈子和语言区比较杂\nAI 爱好者｜有时间就更新 AI 画🎨，作品集在P站\n偶尔分享或者吐槽日常\n关注我的兄弟姐妹们要是看到我没回关的话，那就是被限制了，CD好了就回关\n侵权私信马上删",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/117802522",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/117802522",
+                "start": 0,
+                "url": "https://t.co/A5usub2VAa"
+              }
+            ]
+          }
+        },
+        "id": "1942403600602521600",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2125209143963537430",
+        "name": "jgy",
+        "pinned_tweet_id": "2118365450346418400",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1942403600602521600/1783139882",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2073084873363918848/78yMLdVL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4585,
+          "following_count": 6093,
+          "like_count": 30227,
+          "listed_count": 3,
+          "media_count": 407,
+          "tweet_count": 11452
+        },
+        "url": "https://t.co/A5usub2VAa",
+        "username": "jgy1472631",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

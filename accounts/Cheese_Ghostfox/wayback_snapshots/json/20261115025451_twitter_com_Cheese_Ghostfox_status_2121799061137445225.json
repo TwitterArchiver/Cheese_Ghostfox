@@ -1,0 +1,381 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2121479152519778304"
+      ],
+      "media_source_tweet_id": [
+        "2121488372430504061"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2121799061137445225",
+    "created_at": "2026-11-15T02:54:51.000Z",
+    "display_text_range": [
+      0,
+      86
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T03:54:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121799061137445225"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1788860050087530496",
+          "start": 3,
+          "username": "iwishuagain"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/HKdsFEYblj",
+          "end": 86,
+          "expanded_url": "https://x.com/iwishuagain/status/2121488372430504061/video/1",
+          "media_key": "13_2121479152519778304",
+          "start": 63,
+          "url": "https://t.co/HKdsFEYblj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121799061137445225",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2121479152519778304"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 16
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121488372430504061",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @iwishuagain: 这才是AI存在的意义，都做这种视频我愿意贡献出我muse的300个亿token...... https://t.co/HKdsFEYblj"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 2014004,
+        "height": 1080,
+        "media_key": "13_2121479152519778304",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2121479152519778304/img/a-oGoluII0qOirMF.jpg",
+        "public_metrics": {
+          "view_count": 6848
+        },
+        "type": "video",
+        "variants": [
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2121479152519778304/pl/dwjiWZPvYIXT8pDM.m3u8"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121479152519778304/vid/avc1/958x720/LhEQ-YkCVf0DYGnl.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121479152519778304/vid/avc1/1438x1080/6SCZKyWafZPkT59w.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121479152519778304/vid/avc1/478x360/Rh3GgCtuFS6qFA87.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121479152519778304/vid/avc1/358x270/OsB6gYEu04lvWrpY.mp4"
+          }
+        ],
+        "width": 1438
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121479152519778304"
+          ],
+          "media_source_tweet_id": [
+            "2121488372430504061"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2121799061137445225",
+        "created_at": "2026-11-15T02:54:51.000Z",
+        "display_text_range": [
+          0,
+          86
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T03:54:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121799061137445225"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1788860050087530496",
+              "start": 3,
+              "username": "iwishuagain"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/HKdsFEYblj",
+              "end": 86,
+              "expanded_url": "https://x.com/iwishuagain/status/2121488372430504061/video/1",
+              "media_key": "13_2121479152519778304",
+              "start": 63,
+              "url": "https://t.co/HKdsFEYblj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121799061137445225",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2121479152519778304"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 16
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121488372430504061",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @iwishuagain: 这才是AI存在的意义，都做这种视频我愿意贡献出我muse的300个亿token...... https://t.co/HKdsFEYblj"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121479152519778304"
+          ]
+        },
+        "author_id": "1788860050087530496",
+        "conversation_id": "2121488372430504061",
+        "created_at": "2026-11-14T06:20:17.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T07:20:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121488372430504061"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/HKdsFEYblj",
+              "end": 69,
+              "expanded_url": "https://x.com/iwishuagain/status/2121488372430504061/video/1",
+              "media_key": "13_2121479152519778304",
+              "start": 46,
+              "url": "https://t.co/HKdsFEYblj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121488372430504061",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2121479152519778304"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 90,
+          "impression_count": 10479,
+          "like_count": 110,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 16
+        },
+        "reply_settings": "everyone",
+        "text": "这才是AI存在的意义，都做这种视频我愿意贡献出我muse的300个亿token...... https://t.co/HKdsFEYblj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/CheeseGhostfox",
+                "end": 23,
+                "expanded_url": "https://github.com/CheeseGhostfox",
+                "start": 0,
+                "url": "https://t.co/COn8ugIjyQ"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2121799061137445225",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1934,
+          "following_count": 1583,
+          "like_count": 30025,
+          "listed_count": 5,
+          "media_count": 943,
+          "tweet_count": 8642
+        },
+        "url": "https://t.co/COn8ugIjyQ",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-10T09:14:14.000Z",
+        "description": "Muse addict | Digital nomad 🌍\nBIG FUN of fiat/crypto cards \nstocks · Funds · VPS · AI·Tech",
+        "id": "1788860050087530496",
+        "is_identity_verified": false,
+        "location": "West Region, Singapore",
+        "most_recent_tweet_id": "2121795247403593760",
+        "name": "Falitata",
+        "pinned_tweet_id": "2121488372430504061",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788860050087530496/1791647707",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104938622856339456/EGTM2lYO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8139,
+          "following_count": 5151,
+          "like_count": 11011,
+          "listed_count": 12,
+          "media_count": 433,
+          "tweet_count": 8166
+        },
+        "url": "",
+        "username": "iwishuagain",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

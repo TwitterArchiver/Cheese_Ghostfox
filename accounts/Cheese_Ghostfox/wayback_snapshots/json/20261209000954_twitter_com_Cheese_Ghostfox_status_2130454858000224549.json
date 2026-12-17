@@ -1,0 +1,525 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2130133825938178048"
+      ],
+      "media_source_tweet_id": [
+        "2130133845857181815"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      }
+    ],
+    "conversation_id": "2130454858000224549",
+    "created_at": "2026-12-09T00:09:54.000Z",
+    "display_text_range": [
+      0,
+      81
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T01:09:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130454858000224549"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 31,
+          "start": 22,
+          "tag": "prsk_cos"
+        },
+        {
+          "end": 37,
+          "start": 32,
+          "tag": "晓山瑞希"
+        },
+        {
+          "end": 41,
+          "start": 38,
+          "tag": "反差"
+        },
+        {
+          "end": 46,
+          "start": 42,
+          "tag": "男の娘"
+        },
+        {
+          "end": 57,
+          "start": 49,
+          "tag": "cosplay"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1015263311342985216",
+          "start": 3,
+          "username": "ASGKane"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/S1HSRS4iHR",
+          "end": 81,
+          "expanded_url": "https://x.com/ASGKane/status/2130133845857181815/photo/1",
+          "media_key": "3_2130133825938178048",
+          "start": 58,
+          "url": "https://t.co/S1HSRS4iHR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130454858000224549",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2130133825938178048"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 127
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130133845857181815",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ASGKane: 我将诠释何为反差\n#prsk_cos #晓山瑞希 #反差 #男の娘  \n#cosplay https://t.co/S1HSRS4iHR"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1776,
+        "media_key": "3_2130133825938178048",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY_BbcMWwAAl2aI.jpg",
+        "width": 1332
+      },
+      {
+        "height": 1616,
+        "media_key": "3_2130133836411387904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY_BcDNXQAA7Bki.jpg",
+        "width": 1182
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130133825938178048"
+          ],
+          "media_source_tweet_id": [
+            "2130133845857181815"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2130454858000224549",
+        "created_at": "2026-12-09T00:09:54.000Z",
+        "display_text_range": [
+          0,
+          81
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T01:09:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130454858000224549"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 31,
+              "start": 22,
+              "tag": "prsk_cos"
+            },
+            {
+              "end": 37,
+              "start": 32,
+              "tag": "晓山瑞希"
+            },
+            {
+              "end": 41,
+              "start": 38,
+              "tag": "反差"
+            },
+            {
+              "end": 46,
+              "start": 42,
+              "tag": "男の娘"
+            },
+            {
+              "end": 57,
+              "start": 49,
+              "tag": "cosplay"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1015263311342985216",
+              "start": 3,
+              "username": "ASGKane"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/S1HSRS4iHR",
+              "end": 81,
+              "expanded_url": "https://x.com/ASGKane/status/2130133845857181815/photo/1",
+              "media_key": "3_2130133825938178048",
+              "start": 58,
+              "url": "https://t.co/S1HSRS4iHR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130454858000224549",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130133825938178048"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 127
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130133845857181815",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ASGKane: 我将诠释何为反差\n#prsk_cos #晓山瑞希 #反差 #男の娘  \n#cosplay https://t.co/S1HSRS4iHR"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130133825938178048",
+            "3_2130133836411387904"
+          ]
+        },
+        "author_id": "1015263311342985216",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2130133845857181815",
+        "created_at": "2026-12-08T02:54:19.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T03:54:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130133845857181815"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 18,
+              "start": 9,
+              "tag": "prsk_cos"
+            },
+            {
+              "end": 24,
+              "start": 19,
+              "tag": "晓山瑞希"
+            },
+            {
+              "end": 28,
+              "start": 25,
+              "tag": "反差"
+            },
+            {
+              "end": 33,
+              "start": 29,
+              "tag": "男の娘"
+            },
+            {
+              "end": 44,
+              "start": 36,
+              "tag": "cosplay"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/S1HSRS4iHR",
+              "end": 68,
+              "expanded_url": "https://x.com/ASGKane/status/2130133845857181815/photo/1",
+              "media_key": "3_2130133825938178048",
+              "start": 45,
+              "url": "https://t.co/S1HSRS4iHR"
+            },
+            {
+              "display_url": "pic.x.com/S1HSRS4iHR",
+              "end": 68,
+              "expanded_url": "https://x.com/ASGKane/status/2130133845857181815/photo/2",
+              "media_key": "3_2130133836411387904",
+              "start": 45,
+              "url": "https://t.co/S1HSRS4iHR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130133845857181815",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130133825938178048"
+          },
+          {
+            "media_key": "3_2130133836411387904"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 265,
+          "impression_count": 38886,
+          "like_count": 1658,
+          "quote_count": 13,
+          "reply_count": 44,
+          "retweet_count": 127
+        },
+        "reply_settings": "everyone",
+        "text": "我将诠释何为反差\n#prsk_cos #晓山瑞希 #反差 #男の娘  \n#cosplay https://t.co/S1HSRS4iHR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "afdian.com/a/KiriakigawaN…",
+                "end": 23,
+                "expanded_url": "https://afdian.com/a/KiriakigawaNozomi",
+                "start": 0,
+                "url": "https://t.co/B6FMQpNXft"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2130454858000224549",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1959,
+          "following_count": 1594,
+          "like_count": 32883,
+          "listed_count": 5,
+          "media_count": 1002,
+          "tweet_count": 9052
+        },
+        "url": "https://t.co/B6FMQpNXft",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-07-06T15:56:50.000Z",
+        "description": "173/120 体脂率12% 三围90/69/90\n坐标北京 求互fo求互推欢迎同类扩列\n总有一天我会留在几百万人的心中",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "FADEAWAY.COM",
+                "end": 23,
+                "expanded_url": "http://FADEAWAY.COM",
+                "start": 0,
+                "url": "https://t.co/r0mCbVs2XH"
+              }
+            ]
+          }
+        },
+        "id": "1015263311342985216",
+        "is_identity_verified": false,
+        "location": "Beijing City",
+        "most_recent_tweet_id": "2130437369694200099",
+        "name": "4nicet4Jr",
+        "pinned_tweet_id": "2126708493436469558",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1015263311342985216/1794176742",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120167258198618112/TuE-hpKZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1106,
+          "following_count": 145,
+          "like_count": 599,
+          "listed_count": 3,
+          "media_count": 30,
+          "tweet_count": 343
+        },
+        "url": "https://t.co/r0mCbVs2XH",
+        "username": "ASGKane",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,500 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2130046854775603201"
+      ],
+      "media_source_tweet_id": [
+        "2130046859825803717"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "conversation_id": "2130285684489592983",
+    "created_at": "2026-12-08T12:57:40.000Z",
+    "display_text_range": [
+      0,
+      65
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T13:57:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130285684489592983"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1828475904818921472",
+          "start": 3,
+          "username": "Layton_Gott"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/pbxW0S6cIk",
+          "end": 65,
+          "expanded_url": "https://x.com/Layton_Gott/status/2130046859825803717/photo/1",
+          "media_key": "3_2130046854775603201",
+          "start": 42,
+          "url": "https://t.co/pbxW0S6cIk"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130285684489592983",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2130046854775603201"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 245
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130046859825803717",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Layton_Gott: How I see every AI model https://t.co/pbxW0S6cIk"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1200,
+        "media_key": "3_2130046854775603201",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY9yVDXWgAEw7iE.jpg",
+        "width": 947
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2130046854750449664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY9yVDRWsAAFZHs.jpg",
+        "width": 956
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2130046854750470144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY9yVDRXAAA8SLT.jpg",
+        "width": 951
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2130046854826004481",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY9yVDjXkAEVT0h.jpg",
+        "width": 927
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2130046854742024192",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY9yVDPWIAAb0HZ.jpg",
+        "width": 952
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2130046854788182016",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY9yVDaWcAAweJo.jpg",
+        "width": 952
+      },
+      {
+        "height": 1199,
+        "media_key": "3_2130046854809239552",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY9yVDfXwAAeF46.jpg",
+        "width": 954
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2130046854754648064",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY9yVDSWwAAeAKp.jpg",
+        "width": 950
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2130046854800822273",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY9yVDdXUAEo6PU.jpg",
+        "width": 960
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2130046854758850560",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY9yVDTW4AAZ9u1.jpg",
+        "width": 959
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2130046854754639872",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY9yVDSWoAA4Kqq.jpg",
+        "width": 953
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130046854775603201"
+          ],
+          "media_source_tweet_id": [
+            "2130046859825803717"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "conversation_id": "2130285684489592983",
+        "created_at": "2026-12-08T12:57:40.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T13:57:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130285684489592983"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1828475904818921472",
+              "start": 3,
+              "username": "Layton_Gott"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/pbxW0S6cIk",
+              "end": 65,
+              "expanded_url": "https://x.com/Layton_Gott/status/2130046859825803717/photo/1",
+              "media_key": "3_2130046854775603201",
+              "start": 42,
+              "url": "https://t.co/pbxW0S6cIk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130285684489592983",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2130046854775603201"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 245
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130046859825803717",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Layton_Gott: How I see every AI model https://t.co/pbxW0S6cIk"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130046854775603201",
+            "3_2130046854750449664",
+            "3_2130046854750470144",
+            "3_2130046854826004481",
+            "3_2130046854742024192",
+            "3_2130046854788182016",
+            "3_2130046854809239552",
+            "3_2130046854754648064",
+            "3_2130046854800822273",
+            "3_2130046854758850560",
+            "3_2130046854754639872"
+          ]
+        },
+        "author_id": "1828475904818921472",
+        "conversation_id": "2130046859825803717",
+        "created_at": "2026-12-07T21:08:40.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T22:08:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130046859825803717"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/pbxW0S6cIk",
+              "end": 48,
+              "expanded_url": "https://x.com/Layton_Gott/status/2130046859825803717/photo/1",
+              "media_key": "3_2130046854775603201",
+              "start": 25,
+              "url": "https://t.co/pbxW0S6cIk"
+            },
+            {
+              "display_url": "pic.x.com/pbxW0S6cIk",
+              "end": 48,
+              "expanded_url": "https://x.com/Layton_Gott/status/2130046859825803717/photo/2",
+              "media_key": "3_2130046854750449664",
+              "start": 25,
+              "url": "https://t.co/pbxW0S6cIk"
+            },
+            {
+              "display_url": "pic.x.com/pbxW0S6cIk",
+              "end": 48,
+              "expanded_url": "https://x.com/Layton_Gott/status/2130046859825803717/photo/3",
+              "media_key": "3_2130046854750470144",
+              "start": 25,
+              "url": "https://t.co/pbxW0S6cIk"
+            },
+            {
+              "display_url": "pic.x.com/pbxW0S6cIk",
+              "end": 48,
+              "expanded_url": "https://x.com/Layton_Gott/status/2130046859825803717/photo/4",
+              "media_key": "3_2130046854826004481",
+              "start": 25,
+              "url": "https://t.co/pbxW0S6cIk"
+            },
+            {
+              "display_url": "pic.x.com/pbxW0S6cIk",
+              "end": 48,
+              "expanded_url": "https://x.com/Layton_Gott/status/2130046859825803717/photo/5",
+              "media_key": "3_2130046854742024192",
+              "start": 25,
+              "url": "https://t.co/pbxW0S6cIk"
+            },
+            {
+              "display_url": "pic.x.com/pbxW0S6cIk",
+              "end": 48,
+              "expanded_url": "https://x.com/Layton_Gott/status/2130046859825803717/photo/6",
+              "media_key": "3_2130046854788182016",
+              "start": 25,
+              "url": "https://t.co/pbxW0S6cIk"
+            },
+            {
+              "display_url": "pic.x.com/pbxW0S6cIk",
+              "end": 48,
+              "expanded_url": "https://x.com/Layton_Gott/status/2130046859825803717/photo/7",
+              "media_key": "3_2130046854809239552",
+              "start": 25,
+              "url": "https://t.co/pbxW0S6cIk"
+            },
+            {
+              "display_url": "pic.x.com/pbxW0S6cIk",
+              "end": 48,
+              "expanded_url": "https://x.com/Layton_Gott/status/2130046859825803717/photo/8",
+              "media_key": "3_2130046854754648064",
+              "start": 25,
+              "url": "https://t.co/pbxW0S6cIk"
+            },
+            {
+              "display_url": "pic.x.com/pbxW0S6cIk",
+              "end": 48,
+              "expanded_url": "https://x.com/Layton_Gott/status/2130046859825803717/photo/9",
+              "media_key": "3_2130046854800822273",
+              "start": 25,
+              "url": "https://t.co/pbxW0S6cIk"
+            },
+            {
+              "display_url": "pic.x.com/pbxW0S6cIk",
+              "end": 48,
+              "expanded_url": "https://x.com/Layton_Gott/status/2130046859825803717/photo/10",
+              "media_key": "3_2130046854758850560",
+              "start": 25,
+              "url": "https://t.co/pbxW0S6cIk"
+            },
+            {
+              "display_url": "pic.x.com/pbxW0S6cIk",
+              "end": 48,
+              "expanded_url": "https://x.com/Layton_Gott/status/2130046859825803717/photo/11",
+              "media_key": "3_2130046854754639872",
+              "start": 25,
+              "url": "https://t.co/pbxW0S6cIk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130046859825803717",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2130046854775603201"
+          },
+          {
+            "media_key": "3_2130046854750449664"
+          },
+          {
+            "media_key": "3_2130046854750470144"
+          },
+          {
+            "media_key": "3_2130046854826004481"
+          },
+          {
+            "media_key": "3_2130046854742024192"
+          },
+          {
+            "media_key": "3_2130046854788182016"
+          },
+          {
+            "media_key": "3_2130046854809239552"
+          },
+          {
+            "media_key": "3_2130046854754648064"
+          },
+          {
+            "media_key": "3_2130046854800822273"
+          },
+          {
+            "media_key": "3_2130046854758850560"
+          },
+          {
+            "media_key": "3_2130046854754639872"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1349,
+          "impression_count": 247588,
+          "like_count": 4006,
+          "quote_count": 29,
+          "reply_count": 75,
+          "retweet_count": 245
+        },
+        "reply_settings": "everyone",
+        "text": "How I see every AI model https://t.co/pbxW0S6cIk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "afdian.com/a/KiriakigawaN…",
+                "end": 23,
+                "expanded_url": "https://afdian.com/a/KiriakigawaNozomi",
+                "start": 0,
+                "url": "https://t.co/B6FMQpNXft"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2130285684489592983",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1958,
+          "following_count": 1594,
+          "like_count": 32833,
+          "listed_count": 5,
+          "media_count": 1002,
+          "tweet_count": 9045
+        },
+        "url": "https://t.co/B6FMQpNXft",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-27T16:53:49.000Z",
+        "description": "open sourcing AI coding tools | fine tuning specialized models on my 3090",
+        "id": "1828475904818921472",
+        "is_identity_verified": false,
+        "location": "Proverbs 3:5-7",
+        "most_recent_tweet_id": "2130184773142298944",
+        "name": "Layton Gott",
+        "pinned_tweet_id": "2101031818413650111",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1828475904818921472/1795918055",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090809103434104832/IY94hP1s_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5797,
+          "following_count": 845,
+          "like_count": 34539,
+          "listed_count": 56,
+          "media_count": 675,
+          "tweet_count": 26580
+        },
+        "url": "",
+        "username": "Layton_Gott",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

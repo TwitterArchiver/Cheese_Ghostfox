@@ -1,0 +1,521 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2116757999947591680",
+        "3_2116785894661242880"
+      ],
+      "media_source_tweet_id": [
+        "2116764421049512152",
+        "2116791348347191628"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2116986935302558050",
+    "created_at": "2026-11-01T20:13:11.000Z",
+    "display_text_range": [
+      0,
+      67
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T21:13:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116986935302558050"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1918274202580467713",
+          "start": 3,
+          "username": "CyberKanjousen"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/cyberkanjousen…",
+          "end": 43,
+          "expanded_url": "https://x.com/cyberkanjousen/status/2116764421049512152/photo/1",
+          "start": 20,
+          "url": "https://t.co/9j9XWXJ34Q"
+        },
+        {
+          "display_url": "pic.x.com/9j9XWXJ34Q",
+          "end": 43,
+          "expanded_url": "https://x.com/cyberkanjousen/status/2116764421049512152/photo/1",
+          "media_key": "3_2116757999947591680",
+          "start": 20,
+          "url": "https://t.co/9j9XWXJ34Q"
+        },
+        {
+          "display_url": "pic.x.com/3uqAKo4lfx",
+          "end": 67,
+          "expanded_url": "https://x.com/CyberKanjousen/status/2116791348347191628/photo/1",
+          "media_key": "3_2116785894661242880",
+          "start": 44,
+          "url": "https://t.co/3uqAKo4lfx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116986935302558050",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2116757999947591680"
+      },
+      {
+        "media_key": "3_2116785894661242880"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116791348347191628",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @CyberKanjousen: https://t.co/9j9XWXJ34Q https://t.co/3uqAKo4lfx"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1344,
+        "media_key": "3_2116757999947591680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWA8L5ZXsAA-Vtv.jpg",
+        "width": 750
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2116785894661242880",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWBVjlTXQAAp_Cd.jpg",
+        "width": 1144
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116757999947591680",
+            "3_2116785894661242880"
+          ],
+          "media_source_tweet_id": [
+            "2116764421049512152",
+            "2116791348347191628"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2116986935302558050",
+        "created_at": "2026-11-01T20:13:11.000Z",
+        "display_text_range": [
+          0,
+          67
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T21:13:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116986935302558050"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1918274202580467713",
+              "start": 3,
+              "username": "CyberKanjousen"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/cyberkanjousen…",
+              "end": 43,
+              "expanded_url": "https://x.com/cyberkanjousen/status/2116764421049512152/photo/1",
+              "start": 20,
+              "url": "https://t.co/9j9XWXJ34Q"
+            },
+            {
+              "display_url": "pic.x.com/9j9XWXJ34Q",
+              "end": 43,
+              "expanded_url": "https://x.com/cyberkanjousen/status/2116764421049512152/photo/1",
+              "media_key": "3_2116757999947591680",
+              "start": 20,
+              "url": "https://t.co/9j9XWXJ34Q"
+            },
+            {
+              "display_url": "pic.x.com/3uqAKo4lfx",
+              "end": 67,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2116791348347191628/photo/1",
+              "media_key": "3_2116785894661242880",
+              "start": 44,
+              "url": "https://t.co/3uqAKo4lfx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116986935302558050",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2116757999947591680"
+          },
+          {
+            "media_key": "3_2116785894661242880"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116791348347191628",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @CyberKanjousen: https://t.co/9j9XWXJ34Q https://t.co/3uqAKo4lfx"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116785894661242880",
+            "3_2116757999947591680"
+          ],
+          "media_source_tweet_id": [
+            "2116764421049512152"
+          ]
+        },
+        "author_id": "1918274202580467713",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2116791348347191628",
+        "created_at": "2026-11-01T07:16:00.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T08:16:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116791348347191628"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/cyberkanjousen…",
+              "end": 23,
+              "expanded_url": "https://x.com/cyberkanjousen/status/2116764421049512152/photo/1",
+              "start": 0,
+              "url": "https://t.co/9j9XWXJ34Q"
+            },
+            {
+              "display_url": "pic.x.com/9j9XWXJ34Q",
+              "end": 23,
+              "expanded_url": "https://x.com/cyberkanjousen/status/2116764421049512152/photo/1",
+              "media_key": "3_2116757999947591680",
+              "start": 0,
+              "url": "https://t.co/9j9XWXJ34Q"
+            },
+            {
+              "display_url": "pic.x.com/3uqAKo4lfx",
+              "end": 47,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2116791348347191628/photo/1",
+              "media_key": "3_2116785894661242880",
+              "start": 24,
+              "url": "https://t.co/3uqAKo4lfx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116791348347191628",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2116757999947591680"
+          },
+          {
+            "media_key": "3_2116785894661242880"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 12848,
+          "like_count": 84,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/9j9XWXJ34Q https://t.co/3uqAKo4lfx"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116757999947591680"
+          ]
+        },
+        "author_id": "1918274202580467713",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2116764421049512152",
+        "created_at": "2026-11-01T05:29:00.000Z",
+        "display_text_range": [
+          0,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T06:29:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116764421049512152"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/PkBdiA7rYy",
+              "end": 85,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2116764421049512152/photo/1",
+              "media_key": "3_2116757999947591680",
+              "start": 62,
+              "url": "https://t.co/PkBdiA7rYy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116764421049512152",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116757999947591680"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 137,
+          "impression_count": 98680,
+          "like_count": 1481,
+          "quote_count": 5,
+          "reply_count": 242,
+          "retweet_count": 22
+        },
+        "reply_settings": "everyone",
+        "text": "刷到墙内有人说 DeepSeek 的女仆装娘化形象是软色情，感觉令人生理性恶心……\n\n不是，现在的人已经保守这逼样了吗？😓 https://t.co/PkBdiA7rYy"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/CheeseGhostfox",
+                "end": 23,
+                "expanded_url": "https://github.com/CheeseGhostfox",
+                "start": 0,
+                "url": "https://t.co/COn8ugIjyQ"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2116986935302558050",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1909,
+          "following_count": 1566,
+          "like_count": 28762,
+          "listed_count": 6,
+          "media_count": 920,
+          "tweet_count": 8491
+        },
+        "url": "https://t.co/COn8ugIjyQ",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-02T12:00:51.000Z",
+        "description": "中国人 | 男 | CN/EN/JP | 女装大好き | 猫猫\n日语号：@NihonKanjousen\n環友的 AI 中转站：https://t.co/OPEJHE1514\n给我钱：https://t.co/OB4bJVjpNC\n发邮箱：cyber@kanjousen.com",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 51,
+                "start": 36,
+                "username": "NihonKanjousen"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "keda8.ai/kanjousen",
+                "end": 86,
+                "expanded_url": "https://keda8.ai/kanjousen",
+                "start": 63,
+                "url": "https://t.co/OPEJHE1514"
+              },
+              {
+                "display_url": "kanjousen.com/s",
+                "end": 114,
+                "expanded_url": "https://kanjousen.com/s",
+                "start": 91,
+                "url": "https://t.co/OB4bJVjpNC"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kanjousen.com",
+                "end": 23,
+                "expanded_url": "https://kanjousen.com",
+                "start": 0,
+                "url": "https://t.co/s9lflnL0nr"
+              }
+            ]
+          }
+        },
+        "id": "1918274202580467713",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2116952805889998978",
+        "name": "サイバー環状線",
+        "pinned_tweet_id": "2061036992599925240",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1918274202580467713/1792761860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104975397016219648/zuGLMOkY_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24603,
+          "following_count": 909,
+          "like_count": 38793,
+          "listed_count": 37,
+          "media_count": 3889,
+          "tweet_count": 15561
+        },
+        "url": "https://t.co/s9lflnL0nr",
+        "username": "CyberKanjousen",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

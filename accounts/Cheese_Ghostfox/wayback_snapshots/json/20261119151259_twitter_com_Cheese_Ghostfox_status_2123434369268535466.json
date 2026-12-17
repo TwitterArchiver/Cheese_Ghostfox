@@ -1,0 +1,281 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1620506107306479617",
+    "conversation_id": "2123434369268535466",
+    "created_at": "2026-11-19T15:12:59.000Z",
+    "display_text_range": [
+      0,
+      129
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T16:12:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2123434369268535466"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Cheese_Ghostfo…",
+          "end": 153,
+          "expanded_url": "https://twitter.com/Cheese_Ghostfox/status/2123432595820261636",
+          "start": 130,
+          "url": "https://t.co/r42NfwWO2X"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123434369268535466",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123432595820261636",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "狐宣布基米奈小姐在「Emergency toilet paper benchmark」中打败了GPT6.2 Astra!\n其实狐觉得这还这能作为一个测试集😂\n测试模型的SWE+Computer use+Harness的自带Remote可用性+会话隔离穿透能力 https://t.co/r42NfwWO2X"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3371,
+        "media_key": "3_2123432271902572544",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXfyZp9agAAUcZp.jpg",
+        "width": 1843
+      },
+      {
+        "duration_ms": 28437,
+        "height": 1080,
+        "media_key": "13_2123432294673457152",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2123432294673457152/img/hpZvJ39Y-QWqAaa0.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123432294673457152/vid/avc1/1280x720/zd-wA_vpv5To-nOe.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123432294673457152/vid/avc1/640x360/d7ikM3EiJPUWOaFz.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123432294673457152/vid/avc1/480x270/if4ePSOV78cA_RUO.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2123432294673457152/pl/dkyCOkN42XviEvUd.m3u8"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123432294673457152/vid/avc1/1920x1080/gKTA_ZOt136ZW192.mp4"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1620506107306479617",
+        "conversation_id": "2123434369268535466",
+        "created_at": "2026-11-19T15:12:59.000Z",
+        "display_text_range": [
+          0,
+          129
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T16:12:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123434369268535466"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Cheese_Ghostfo…",
+              "end": 153,
+              "expanded_url": "https://twitter.com/Cheese_Ghostfox/status/2123432595820261636",
+              "start": 130,
+              "url": "https://t.co/r42NfwWO2X"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123434369268535466",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123432595820261636",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "狐宣布基米奈小姐在「Emergency toilet paper benchmark」中打败了GPT6.2 Astra!\n其实狐觉得这还这能作为一个测试集😂\n测试模型的SWE+Computer use+Harness的自带Remote可用性+会话隔离穿透能力 https://t.co/r42NfwWO2X"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123432271902572544",
+            "13_2123432294673457152"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "conversation_id": "2123432595820261636",
+        "created_at": "2026-11-19T15:05:56.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T16:05:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123432595820261636"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/K1GMmTX2Ba",
+              "end": 57,
+              "expanded_url": "https://x.com/Cheese_Ghostfox/status/2123432595820261636/video/1",
+              "media_key": "3_2123432271902572544",
+              "start": 34,
+              "url": "https://t.co/K1GMmTX2Ba"
+            },
+            {
+              "display_url": "pic.x.com/K1GMmTX2Ba",
+              "end": 57,
+              "expanded_url": "https://x.com/Cheese_Ghostfox/status/2123432595820261636/video/2",
+              "media_key": "13_2123432294673457152",
+              "start": 34,
+              "url": "https://t.co/K1GMmTX2Ba"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123432595820261636",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123432271902572544"
+          },
+          {
+            "media_key": "13_2123432294673457152"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 18,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "狐让芥末奶复现了一下那个GPT小姐的名场面😂\n她的戏真的好多www https://t.co/K1GMmTX2Ba"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/CheeseGhostfox",
+                "end": 23,
+                "expanded_url": "https://github.com/CheeseGhostfox",
+                "start": 0,
+                "url": "https://t.co/COn8ugIjyQ"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2123434369268535466",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1938,
+          "following_count": 1591,
+          "like_count": 30549,
+          "listed_count": 5,
+          "media_count": 953,
+          "tweet_count": 8710
+        },
+        "url": "https://t.co/COn8ugIjyQ",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

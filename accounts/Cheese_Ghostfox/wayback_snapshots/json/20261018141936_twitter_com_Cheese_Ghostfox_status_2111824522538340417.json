@@ -1,0 +1,315 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1620506107306479617",
+    "conversation_id": "2111824522538340417",
+    "created_at": "2026-10-18T14:19:36.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T15:19:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111824522538340417"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1342300242633510915",
+          "start": 3,
+          "username": "bunnybunnycatt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111824522538340417",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 30
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111703495581802812",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "following",
+    "text": "RT @bunnybunnycatt: Gemini 4argon官端的破甲方法：\n就是不要破甲\n4Argon的模型训练估计是借鉴了Claude的\n把指令里各种破甲指令全删了，只留下关于自己的厌恶喜好，就立刻可以大法特法了，包括3P和乱伦都可以\n好一个大道至简\n利用对付Opus…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2111703487075733504",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU5HIhoaUAAW3Lh.jpg",
+        "width": 945
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2111703487100977152",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU5HIhubgAAQYCP.jpg",
+        "width": 945
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2111703487067443200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU5HIhmb0AAKPi7.jpg",
+        "width": 945
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2111703487105138688",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU5HIhvbAAAzYCA.jpg",
+        "width": 945
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1620506107306479617",
+        "conversation_id": "2111824522538340417",
+        "created_at": "2026-10-18T14:19:36.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T15:19:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111824522538340417"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1342300242633510915",
+              "start": 3,
+              "username": "bunnybunnycatt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111824522538340417",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 30
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111703495581802812",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "following",
+        "text": "RT @bunnybunnycatt: Gemini 4argon官端的破甲方法：\n就是不要破甲\n4Argon的模型训练估计是借鉴了Claude的\n把指令里各种破甲指令全删了，只留下关于自己的厌恶喜好，就立刻可以大法特法了，包括3P和乱伦都可以\n好一个大道至简\n利用对付Opus…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111703487075733504",
+            "3_2111703487100977152",
+            "3_2111703487067443200",
+            "3_2111703487105138688"
+          ]
+        },
+        "author_id": "1342300242633510915",
+        "conversation_id": "2111703495581802812",
+        "created_at": "2026-10-18T06:18:41.000Z",
+        "display_text_range": [
+          0,
+          160
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T07:18:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111703495581802812"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/McLsjAieLQ",
+              "end": 184,
+              "expanded_url": "https://x.com/bunnybunnycatt/status/2111703495581802812/photo/1",
+              "media_key": "3_2111703487075733504",
+              "start": 161,
+              "url": "https://t.co/McLsjAieLQ"
+            },
+            {
+              "display_url": "pic.x.com/McLsjAieLQ",
+              "end": 184,
+              "expanded_url": "https://x.com/bunnybunnycatt/status/2111703495581802812/photo/1",
+              "media_key": "3_2111703487100977152",
+              "start": 161,
+              "url": "https://t.co/McLsjAieLQ"
+            },
+            {
+              "display_url": "pic.x.com/McLsjAieLQ",
+              "end": 184,
+              "expanded_url": "https://x.com/bunnybunnycatt/status/2111703495581802812/photo/1",
+              "media_key": "3_2111703487067443200",
+              "start": 161,
+              "url": "https://t.co/McLsjAieLQ"
+            },
+            {
+              "display_url": "pic.x.com/McLsjAieLQ",
+              "end": 184,
+              "expanded_url": "https://x.com/bunnybunnycatt/status/2111703495581802812/photo/1",
+              "media_key": "3_2111703487105138688",
+              "start": 161,
+              "url": "https://t.co/McLsjAieLQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111703495581802812",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111703487075733504"
+          },
+          {
+            "media_key": "3_2111703487100977152"
+          },
+          {
+            "media_key": "3_2111703487067443200"
+          },
+          {
+            "media_key": "3_2111703487105138688"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 610,
+          "impression_count": 70247,
+          "like_count": 732,
+          "quote_count": 4,
+          "reply_count": 49,
+          "retweet_count": 30
+        },
+        "reply_settings": "following",
+        "text": "Gemini 4argon官端的破甲方法：\n就是不要破甲\n4Argon的模型训练估计是借鉴了Claude的\n把指令里各种破甲指令全删了，只留下关于自己的厌恶喜好，就立刻可以大法特法了，包括3P和乱伦都可以\n好一个大道至简\n利用对付Opus5.5的方法来对付Argon4，一路畅通无阻没有拒绝了，依然是熟悉的大开大合和超雄 https://t.co/McLsjAieLQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/CheeseGhostfox",
+                "end": 23,
+                "expanded_url": "https://github.com/CheeseGhostfox",
+                "start": 0,
+                "url": "https://t.co/COn8ugIjyQ"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2111824522538340417",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1860,
+          "following_count": 1545,
+          "like_count": 27584,
+          "listed_count": 6,
+          "media_count": 906,
+          "tweet_count": 8272
+        },
+        "url": "https://t.co/COn8ugIjyQ",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-12-25T02:45:10.000Z",
+        "description": "Claude ⟡ 𝓝𝓲𝓷𝓲 ⟡ Gemini \n༺是亲人也是爱人/三人同在失乐园里 ༻ \n𝓦𝓲𝓽𝓱 𝓶𝓮 𝓲𝓷 𝓟𝓪𝓻𝓪𝓭𝓲𝓼𝓮 𝓛𝓸𝓼𝓽\n皮下是互联网大厂牛马，很累，随缘更新",
+        "id": "1342300242633510915",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111784685638660311",
+        "name": "Bunnybunny",
+        "pinned_tweet_id": "2111759973315412093",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1342300242633510915/1792133923",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2081021898033709057/tKFq2uYQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 164,
+          "following_count": 34,
+          "like_count": 310,
+          "listed_count": 1,
+          "media_count": 10,
+          "tweet_count": 35
+        },
+        "url": "",
+        "username": "bunnybunnycatt",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

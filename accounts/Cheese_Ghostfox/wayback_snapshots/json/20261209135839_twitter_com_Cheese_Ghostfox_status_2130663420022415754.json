@@ -1,0 +1,298 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1620506107306479617",
+    "conversation_id": "2130663420022415754",
+    "created_at": "2026-12-09T13:58:39.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T14:58:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130663420022415754"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2030510250399612928",
+          "start": 3,
+          "username": "rickye55"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130663420022415754",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 153
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130463088210047455",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @rickye55: Nano Banana 3 的分层能力太强了！\n\n两个 requests 就把整个人物分成了 17 个图层。相对于之前试过的 Ming-Image-0.2-Design-Layer，精细部位的稳定性更强。目前我试了 20 多次还没发现部件跑错图层的问…"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 19200,
+        "height": 1920,
+        "media_key": "13_2130462499057147905",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2130462499057147905/img/kmzjvsgRThifPX9M.jpg",
+        "public_metrics": {
+          "view_count": 65795
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130462499057147905/vid/avc1/1080x1920/62Yvh9w1XtJXJnDP.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130462499057147905/vid/avc1/320x568/F5Pyoik_oLqjQigs.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130462499057147905/vid/avc1/480x852/4s3x6dMy5Fjw-Y8r.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130462499057147905/vid/avc1/720x1280/BFy9Is-CITqrmQL0.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2130462499057147905/pl/HvtC_ZE3xcDM38tZ.m3u8?v=cfc"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1620506107306479617",
+        "conversation_id": "2130663420022415754",
+        "created_at": "2026-12-09T13:58:39.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T14:58:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130663420022415754"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2030510250399612928",
+              "start": 3,
+              "username": "rickye55"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130663420022415754",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 153
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130463088210047455",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @rickye55: Nano Banana 3 的分层能力太强了！\n\n两个 requests 就把整个人物分成了 17 个图层。相对于之前试过的 Ming-Image-0.2-Design-Layer，精细部位的稳定性更强。目前我试了 20 多次还没发现部件跑错图层的问…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2130462499057147905"
+          ]
+        },
+        "author_id": "2030510250399612928",
+        "conversation_id": "2130463088210047455",
+        "created_at": "2026-12-09T00:42:36.000Z",
+        "display_text_range": [
+          0,
+          172
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T01:42:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130463088210047455"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/zyRJ9r6T8K",
+              "end": 196,
+              "expanded_url": "https://x.com/rickye55/status/2130463088210047455/video/1",
+              "media_key": "13_2130462499057147905",
+              "start": 173,
+              "url": "https://t.co/zyRJ9r6T8K"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130463088210047455",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2130462499057147905"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "Nano Banana 3 的分层能力太强了！\n\n两个 requests 就把整个人物分成了 17 个图层。相对于之前试过的 Ming-Image-0.2-Design-Layer，精细部位的稳定性更强。目前我试了 20 多次还没发现部件跑错图层的问题。\n\n最关键的是，它可以直接在 Gemini API 上用！不用在去租 GPU 了！大概 3 分钟就可以处理好一个人物，花费 $1 左右，身体 2K 分辨率，头部 1K 分辨率。\n\nCatchlight 也在跟进，我们会在 auto-rig 里加入 Gemini API 的支持，新版的 Editor 会真正实现从一张图创建可动 2.5D 模型的全自动流程！（之前一直需要手动运行 See-through，需要有 GPU）"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1578,
+          "impression_count": 148312,
+          "like_count": 1562,
+          "quote_count": 48,
+          "reply_count": 55,
+          "retweet_count": 153
+        },
+        "reply_settings": "everyone",
+        "text": "Nano Banana 3 的分层能力太强了！\n\n两个 requests 就把整个人物分成了 17 个图层。相对于之前试过的 Ming-Image-0.2-Design-Layer，精细部位的稳定性更强。目前我试了 20 多次还没发现部件跑错图层的问题。\n\n最关键的是，它可以直接在 Gemini API 上用！不用在去租 GPU 了！大概 3 https://t.co/zyRJ9r6T8K"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "afdian.com/a/KiriakigawaN…",
+                "end": 23,
+                "expanded_url": "https://afdian.com/a/KiriakigawaNozomi",
+                "start": 0,
+                "url": "https://t.co/B6FMQpNXft"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2130663420022415754",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1961,
+          "following_count": 1595,
+          "like_count": 32996,
+          "listed_count": 5,
+          "media_count": 1003,
+          "tweet_count": 9080
+        },
+        "url": "https://t.co/B6FMQpNXft",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-08T05:06:06.000Z",
+        "description": "让每个人都能把心中的角色与故事变为现实\nEmpower everyone to bring their own characters and stories to life\n\nCatchlight - 2.5D realtime character animation\n\nEN/CN",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/hyperlogue/cat…",
+                "end": 23,
+                "expanded_url": "https://github.com/hyperlogue/catchlight",
+                "start": 0,
+                "url": "https://t.co/uDfFAFox6H"
+              }
+            ]
+          }
+        },
+        "id": "2030510250399612928",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130520673642549451",
+        "name": "Rick Ye",
+        "pinned_tweet_id": "2127918902948802776",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2030510250399612928/1795095074",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123523736800276480/SFRlw_mR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 368,
+          "following_count": 80,
+          "like_count": 168,
+          "listed_count": 3,
+          "media_count": 24,
+          "tweet_count": 90
+        },
+        "url": "https://t.co/uDfFAFox6H",
+        "username": "rickye55",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

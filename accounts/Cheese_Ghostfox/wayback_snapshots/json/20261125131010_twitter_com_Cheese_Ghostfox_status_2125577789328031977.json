@@ -1,0 +1,364 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125577769086324736"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2125577789328031977",
+    "created_at": "2026-11-25T13:10:10.000Z",
+    "display_text_range": [
+      0,
+      0
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T14:10:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125577789328031977"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/RxyZxq64Zb",
+          "end": 23,
+          "expanded_url": "https://x.com/Cheese_Ghostfox/status/2125577789328031977/photo/1",
+          "media_key": "3_2125577769086324736",
+          "start": 0,
+          "url": "https://t.co/RxyZxq64Zb"
+        },
+        {
+          "display_url": "x.com/HaowenXu6/stat…",
+          "end": 47,
+          "expanded_url": "https://twitter.com/HaowenXu6/status/2125122519770570974",
+          "start": 24,
+          "url": "https://t.co/SMumzl5nx3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125577789328031977",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2125577769086324736"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125122519770570974",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "https://t.co/RxyZxq64Zb https://t.co/SMumzl5nx3"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 860,
+        "media_key": "3_2125577769086324736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX-RuBzbkAAqVi6.png",
+        "width": 589
+      },
+      {
+        "height": 2340,
+        "media_key": "3_2125122515773333504",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX3zqzDaoAA2iIW.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125577769086324736"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2125577789328031977",
+        "created_at": "2026-11-25T13:10:10.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T14:10:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125577789328031977"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/RxyZxq64Zb",
+              "end": 23,
+              "expanded_url": "https://x.com/Cheese_Ghostfox/status/2125577789328031977/photo/1",
+              "media_key": "3_2125577769086324736",
+              "start": 0,
+              "url": "https://t.co/RxyZxq64Zb"
+            },
+            {
+              "display_url": "x.com/HaowenXu6/stat…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/HaowenXu6/status/2125122519770570974",
+              "start": 24,
+              "url": "https://t.co/SMumzl5nx3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125577789328031977",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2125577769086324736"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125122519770570974",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "https://t.co/RxyZxq64Zb https://t.co/SMumzl5nx3"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125122515773333504"
+          ]
+        },
+        "author_id": "1393620425150668806",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2125122519770570974",
+        "created_at": "2026-11-24T07:01:06.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T08:01:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125122519770570974"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "流行りの記憶で、年齢を当てる。最後に1回だけ「あなたは〇〇歳です。」と言い切る。",
+              "display_url": "kepigame.com/games/nenrei.h…",
+              "end": 23,
+              "expanded_url": "https://kepigame.com/games/nenrei.html",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2124818934922960896/is6dbxgM?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2124818934922960896/is6dbxgM?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 0,
+              "status": 200,
+              "title": "あなたの年齢を当てます｜流行りの記憶で年齢当て｜KEPIGAME",
+              "unwound_url": "https://kepigame.com/games/nenrei.html",
+              "url": "https://t.co/QIw7r0clN4"
+            },
+            {
+              "display_url": "pic.x.com/Mko3yki7Ml",
+              "end": 56,
+              "expanded_url": "https://x.com/HaowenXu6/status/2125122519770570974/photo/1",
+              "media_key": "3_2125122515773333504",
+              "start": 33,
+              "url": "https://t.co/Mko3yki7Ml"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125122519770570974",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125122515773333504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 397,
+          "impression_count": 289360,
+          "like_count": 704,
+          "quote_count": 23,
+          "reply_count": 99,
+          "retweet_count": 25
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/QIw7r0clN4\n好准，太牛逼了吧 https://t.co/Mko3yki7Ml"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "afdian.com/a/KiriakigawaN…",
+                "end": 23,
+                "expanded_url": "https://afdian.com/a/KiriakigawaNozomi",
+                "start": 0,
+                "url": "https://t.co/B6FMQpNXft"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2125577789328031977",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1944,
+          "following_count": 1589,
+          "like_count": 31398,
+          "listed_count": 5,
+          "media_count": 968,
+          "tweet_count": 8802
+        },
+        "url": "https://t.co/B6FMQpNXft",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-05-15T17:33:07.000Z",
+        "description": "05 SDSU accounting student",
+        "id": "1393620425150668806",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2125565878964203804",
+        "name": "Yuyanjia",
+        "pinned_tweet_id": "2125122519770570974",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1393620425150668806/1793152379",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116202250398040064/87H_Oq3M_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3330,
+          "following_count": 3239,
+          "like_count": 4492,
+          "listed_count": 2,
+          "media_count": 150,
+          "tweet_count": 4147
+        },
+        "url": "",
+        "username": "HaowenXu6",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

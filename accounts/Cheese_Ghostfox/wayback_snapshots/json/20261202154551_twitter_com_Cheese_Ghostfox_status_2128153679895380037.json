@@ -1,0 +1,266 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1620506107306479617",
+    "conversation_id": "2127820983465807990",
+    "created_at": "2026-12-02T15:45:51.000Z",
+    "display_text_range": [
+      13,
+      80
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T16:45:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128153679895380037"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1357864454029942784",
+          "start": 0,
+          "username": "returnsizer"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128153679895380037",
+    "in_reply_to_user_id": "1620506107306479617",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128151009881149652",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@returnsizer 换句话说agent压根没有在\"制作音乐\"\n她只是做了数字信号处理\n这和DAW里的那种混音/母带工作是两回事喵(虽然最终得到的结果类似)"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1620506107306479617",
+        "conversation_id": "2127820983465807990",
+        "created_at": "2026-12-02T15:45:51.000Z",
+        "display_text_range": [
+          13,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T16:45:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128153679895380037"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1357864454029942784",
+              "start": 0,
+              "username": "returnsizer"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128153679895380037",
+        "in_reply_to_user_id": "1620506107306479617",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128151009881149652",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@returnsizer 换句话说agent压根没有在\"制作音乐\"\n她只是做了数字信号处理\n这和DAW里的那种混音/母带工作是两回事喵(虽然最终得到的结果类似)"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1620506107306479617",
+        "conversation_id": "2127820983465807990",
+        "created_at": "2026-12-02T15:35:14.000Z",
+        "display_text_range": [
+          13,
+          113
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T16:35:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128151009881149652"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1357864454029942784",
+              "start": 0,
+              "username": "returnsizer"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128151009881149652",
+        "in_reply_to_user_id": "1357864454029942784",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128150011695579520",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@returnsizer 这就不得不提到这件事的工作流了\nAgent全程都不会碰各个轨道的源文件,更不会把爪子伸进任何一款DAW\n她用的是FFmpeg CLI搭建的管线\n输入各个轨道,输出一个mixdown\n源文件是只读安全的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "afdian.com/a/KiriakigawaN…",
+                "end": 23,
+                "expanded_url": "https://afdian.com/a/KiriakigawaNozomi",
+                "start": 0,
+                "url": "https://t.co/B6FMQpNXft"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2128153679895380037",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1943,
+          "following_count": 1588,
+          "like_count": 32200,
+          "listed_count": 5,
+          "media_count": 986,
+          "tweet_count": 8914
+        },
+        "url": "https://t.co/B6FMQpNXft",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-02-06T01:31:36.000Z",
+        "description": "DM OK \nThem/They\nVocaloidP/Mixing Engineer/Mastering Engineer\n@nekokostore",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 74,
+                "start": 62,
+                "username": "nekokostore"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yorihim3.bandcamp.com",
+                "end": 23,
+                "expanded_url": "https://yorihim3.bandcamp.com",
+                "start": 0,
+                "url": "https://t.co/E5a9QIwK96"
+              }
+            ]
+          }
+        },
+        "id": "1357864454029942784",
+        "is_identity_verified": false,
+        "location": "勃立神社",
+        "most_recent_tweet_id": "2128150656003547227",
+        "name": "Rockflos123 GUMigazer ii 2027/6/26💩💩💩",
+        "pinned_tweet_id": "2127008914982257089",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1357864454029942784/1792326701",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102716282932183040/Zw-BNa0w_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 382,
+          "following_count": 2417,
+          "like_count": 26250,
+          "listed_count": 5,
+          "media_count": 314,
+          "tweet_count": 3035
+        },
+        "url": "https://t.co/E5a9QIwK96",
+        "username": "returnsizer",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

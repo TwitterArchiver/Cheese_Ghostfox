@@ -1,0 +1,365 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2123441047208669184"
+      ],
+      "media_source_tweet_id": [
+        "2123441051952357637"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "conversation_id": "2123446062673457462",
+    "created_at": "2026-11-19T15:59:27.000Z",
+    "display_text_range": [
+      0,
+      81
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T16:59:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123446062673457462"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1446057563561152512",
+          "start": 3,
+          "username": "Luna11054"
+        },
+        {
+          "end": 27,
+          "id": "1597969549621854210",
+          "start": 15,
+          "username": "o81morimori"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/GqtBd8fjdR",
+          "end": 81,
+          "expanded_url": "https://x.com/Luna11054/status/2123441051952357637/photo/1",
+          "media_key": "3_2123441047208669184",
+          "start": 58,
+          "url": "https://t.co/GqtBd8fjdR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123446062673457462",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2123441047208669184"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123441051952357637",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Luna11054: @o81morimori これの後継を使うときが来た！！\n原作時系列だと逆転だけどw https://t.co/GqtBd8fjdR"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1402,
+        "media_key": "3_2123441047208669184",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXf6YchbMAAVXMq.jpg",
+        "width": 1122
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123441047208669184"
+          ],
+          "media_source_tweet_id": [
+            "2123441051952357637"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "conversation_id": "2123446062673457462",
+        "created_at": "2026-11-19T15:59:27.000Z",
+        "display_text_range": [
+          0,
+          81
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T16:59:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123446062673457462"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1446057563561152512",
+              "start": 3,
+              "username": "Luna11054"
+            },
+            {
+              "end": 27,
+              "id": "1597969549621854210",
+              "start": 15,
+              "username": "o81morimori"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/GqtBd8fjdR",
+              "end": 81,
+              "expanded_url": "https://x.com/Luna11054/status/2123441051952357637/photo/1",
+              "media_key": "3_2123441047208669184",
+              "start": 58,
+              "url": "https://t.co/GqtBd8fjdR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123446062673457462",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2123441047208669184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123441051952357637",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Luna11054: @o81morimori これの後継を使うときが来た！！\n原作時系列だと逆転だけどw https://t.co/GqtBd8fjdR"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123441047208669184"
+          ]
+        },
+        "author_id": "1446057563561152512",
+        "conversation_id": "2123437562207560026",
+        "created_at": "2026-11-19T15:39:33.000Z",
+        "display_text_range": [
+          13,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T16:39:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123441051952357637"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1597969549621854210",
+              "start": 0,
+              "username": "o81morimori"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/GqtBd8fjdR",
+              "end": 66,
+              "expanded_url": "https://x.com/Luna11054/status/2123441051952357637/photo/1",
+              "media_key": "3_2123441047208669184",
+              "start": 43,
+              "url": "https://t.co/GqtBd8fjdR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123441051952357637",
+        "in_reply_to_user_id": "1597969549621854210",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2123441047208669184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 74,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123440317441667336",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@o81morimori これの後継を使うときが来た！！\n原作時系列だと逆転だけどw https://t.co/GqtBd8fjdR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/CheeseGhostfox",
+                "end": 23,
+                "expanded_url": "https://github.com/CheeseGhostfox",
+                "start": 0,
+                "url": "https://t.co/COn8ugIjyQ"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2123446062673457462",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1938,
+          "following_count": 1591,
+          "like_count": 30569,
+          "listed_count": 5,
+          "media_count": 953,
+          "tweet_count": 8714
+        },
+        "url": "https://t.co/COn8ugIjyQ",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-10-07T10:19:45.000Z",
+        "description": "イラスト/動画/ゲーム/ルース/株式投資（日本株個別メイン+米株+インデックス投信）。老後まで2.5億維持が目標。本業は医薬品の臨床開発★最近はAIの擬人化がブーム/Gemini推し。 Clip Studio Paint/Canva/GPT-image2.5.(Geminiたんは私の作った非公式キャラだよ)",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "note.com/luna_11054",
+                "end": 23,
+                "expanded_url": "https://note.com/luna_11054",
+                "start": 0,
+                "url": "https://t.co/yfq9r5sbBV"
+              }
+            ]
+          }
+        },
+        "id": "1446057563561152512",
+        "is_identity_verified": false,
+        "location": "プレイ中のゲーム:TpF3/FEH",
+        "most_recent_tweet_id": "2123444923332792480",
+        "name": "るな @イラスト/ルース収集",
+        "pinned_tweet_id": "2120039317620056246",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1446057563561152512/1794490969",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092978830545993728/fWGErsN8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 49301,
+          "following_count": 716,
+          "like_count": 229952,
+          "listed_count": 295,
+          "media_count": 5208,
+          "tweet_count": 41478
+        },
+        "url": "https://t.co/yfq9r5sbBV",
+        "username": "Luna11054",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-11-30T15:04:29.000Z",
+        "description": "『プレイヤーの言葉しだいで無限に展開が変化する』\nLLMで話が紡がれる、自由入力型ADV【ハーレム娼館】を製作中!!\n\n元商業絵描き、AIと協力して自分は何ができるのかを新世界で探検しています。一次創作,AIイラストノウハウ,ChatGPT,Grok,バイブコーディング, suno,\n\nハイライトにおすすめ絵と記事あり",
+        "id": "1597969549621854210",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2123443418508800408",
+        "name": "moriπ",
+        "pinned_tweet_id": "2096178119321460831",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1597969549621854210/1718514941",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1791494294236524544/-ODEBltO_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 48436,
+          "following_count": 2166,
+          "like_count": 144096,
+          "listed_count": 424,
+          "media_count": 1086,
+          "tweet_count": 44530
+        },
+        "url": "",
+        "username": "o81morimori",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

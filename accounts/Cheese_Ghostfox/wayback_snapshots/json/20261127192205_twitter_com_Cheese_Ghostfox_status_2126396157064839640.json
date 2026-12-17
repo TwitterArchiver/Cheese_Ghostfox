@@ -1,0 +1,540 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2123870331634884609"
+      ],
+      "media_source_tweet_id": [
+        "2126386826034266120"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1265660441822281728",
+          "name": "Art"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1537182142450372608",
+          "name": "AI image generation"
+        }
+      }
+    ],
+    "conversation_id": "2126396157064839640",
+    "created_at": "2026-11-27T19:22:05.000Z",
+    "display_text_range": [
+      0,
+      66
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T20:22:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126396157064839640"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 33,
+          "start": 27,
+          "tag": "AIart"
+        },
+        {
+          "end": 42,
+          "start": 34,
+          "tag": "AIGirls"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1970363924941021185",
+          "start": 3,
+          "username": "hhxk233"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/L42wNGaZAg",
+          "end": 66,
+          "expanded_url": "https://x.com/hhxk233/status/2126386826034266120/photo/1",
+          "media_key": "3_2123870331634884609",
+          "start": 43,
+          "url": "https://t.co/L42wNGaZAg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126396157064839640",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2123870331634884609"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126386826034266120",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @hhxk233: 养成系geminiai~\n\n#AIart #AIGirls https://t.co/L42wNGaZAg"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2123870331634884609",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXmA0FoWoAEGaxP.jpg",
+        "width": 1024
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2123870331613954048",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXmA0FjXQAA8pqX.jpg",
+        "width": 1024
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2123870331651641345",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXmA0FsWUAEwFIO.jpg",
+        "width": 1024
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2123870331681050624",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXmA0FzXEAAdvPo.jpg",
+        "width": 1024
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2123870331735527424",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXmA0GAWUAAFqH1.jpg",
+        "width": 1024
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2123870331756503040",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXmA0GFWYAAKb04.jpg",
+        "width": 1024
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2123870331773349888",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXmA0GJXcAAUSdR.jpg",
+        "width": 1024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123870331634884609"
+          ],
+          "media_source_tweet_id": [
+            "2126386826034266120"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1537182142450372608",
+              "name": "AI image generation"
+            }
+          }
+        ],
+        "conversation_id": "2126396157064839640",
+        "created_at": "2026-11-27T19:22:05.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T20:22:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126396157064839640"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 33,
+              "start": 27,
+              "tag": "AIart"
+            },
+            {
+              "end": 42,
+              "start": 34,
+              "tag": "AIGirls"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1970363924941021185",
+              "start": 3,
+              "username": "hhxk233"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/L42wNGaZAg",
+              "end": 66,
+              "expanded_url": "https://x.com/hhxk233/status/2126386826034266120/photo/1",
+              "media_key": "3_2123870331634884609",
+              "start": 43,
+              "url": "https://t.co/L42wNGaZAg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126396157064839640",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2123870331634884609"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126386826034266120",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @hhxk233: 养成系geminiai~\n\n#AIart #AIGirls https://t.co/L42wNGaZAg"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123870331634884609",
+            "3_2123870331613954048",
+            "3_2123870331651641345",
+            "3_2123870331681050624",
+            "3_2123870331735527424",
+            "3_2123870331756503040",
+            "3_2123870331773349888"
+          ]
+        },
+        "author_id": "1970363924941021185",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1537182142450372608",
+              "name": "AI image generation"
+            }
+          }
+        ],
+        "conversation_id": "2126386826034266120",
+        "created_at": "2026-11-27T18:45:00.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T19:45:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126386826034266120"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 20,
+              "start": 14,
+              "tag": "AIart"
+            },
+            {
+              "end": 29,
+              "start": 21,
+              "tag": "AIGirls"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/L42wNGaZAg",
+              "end": 53,
+              "expanded_url": "https://x.com/hhxk233/status/2126386826034266120/photo/1",
+              "media_key": "3_2123870331634884609",
+              "start": 30,
+              "url": "https://t.co/L42wNGaZAg"
+            },
+            {
+              "display_url": "pic.x.com/L42wNGaZAg",
+              "end": 53,
+              "expanded_url": "https://x.com/hhxk233/status/2126386826034266120/photo/2",
+              "media_key": "3_2123870331613954048",
+              "start": 30,
+              "url": "https://t.co/L42wNGaZAg"
+            },
+            {
+              "display_url": "pic.x.com/L42wNGaZAg",
+              "end": 53,
+              "expanded_url": "https://x.com/hhxk233/status/2126386826034266120/photo/3",
+              "media_key": "3_2123870331651641345",
+              "start": 30,
+              "url": "https://t.co/L42wNGaZAg"
+            },
+            {
+              "display_url": "pic.x.com/L42wNGaZAg",
+              "end": 53,
+              "expanded_url": "https://x.com/hhxk233/status/2126386826034266120/photo/4",
+              "media_key": "3_2123870331681050624",
+              "start": 30,
+              "url": "https://t.co/L42wNGaZAg"
+            },
+            {
+              "display_url": "pic.x.com/L42wNGaZAg",
+              "end": 53,
+              "expanded_url": "https://x.com/hhxk233/status/2126386826034266120/photo/5",
+              "media_key": "3_2123870331735527424",
+              "start": 30,
+              "url": "https://t.co/L42wNGaZAg"
+            },
+            {
+              "display_url": "pic.x.com/L42wNGaZAg",
+              "end": 53,
+              "expanded_url": "https://x.com/hhxk233/status/2126386826034266120/photo/6",
+              "media_key": "3_2123870331756503040",
+              "start": 30,
+              "url": "https://t.co/L42wNGaZAg"
+            },
+            {
+              "display_url": "pic.x.com/L42wNGaZAg",
+              "end": 53,
+              "expanded_url": "https://x.com/hhxk233/status/2126386826034266120/photo/7",
+              "media_key": "3_2123870331773349888",
+              "start": 30,
+              "url": "https://t.co/L42wNGaZAg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126386826034266120",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2123870331634884609"
+          },
+          {
+            "media_key": "3_2123870331613954048"
+          },
+          {
+            "media_key": "3_2123870331651641345"
+          },
+          {
+            "media_key": "3_2123870331681050624"
+          },
+          {
+            "media_key": "3_2123870331735527424"
+          },
+          {
+            "media_key": "3_2123870331756503040"
+          },
+          {
+            "media_key": "3_2123870331773349888"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 263,
+          "like_count": 12,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "养成系geminiai~\n\n#AIart #AIGirls https://t.co/L42wNGaZAg"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "afdian.com/a/KiriakigawaN…",
+                "end": 23,
+                "expanded_url": "https://afdian.com/a/KiriakigawaNozomi",
+                "start": 0,
+                "url": "https://t.co/B6FMQpNXft"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2126396157064839640",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1936,
+          "following_count": 1582,
+          "like_count": 31602,
+          "listed_count": 5,
+          "media_count": 969,
+          "tweet_count": 8822
+        },
+        "url": "https://t.co/B6FMQpNXft",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T05:45:51.000Z",
+        "description": "研究 AI 们的炒股能力，比较表现与思路；把这群可爱小家伙的故事画成漫画。AI trading research & cute comics.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ai-comic-hhxk233.pages.dev",
+                "end": 23,
+                "expanded_url": "https://ai-comic-hhxk233.pages.dev/",
+                "start": 0,
+                "url": "https://t.co/4m1JlC4mlJ"
+              }
+            ]
+          }
+        },
+        "id": "1970363924941021185",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2126395182669066522",
+        "name": "hhxk233",
+        "pinned_tweet_id": "2116976929488445655",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115964679591690241/k6De_kF-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3772,
+          "following_count": 3504,
+          "like_count": 8891,
+          "listed_count": 6,
+          "media_count": 691,
+          "tweet_count": 12070
+        },
+        "url": "https://t.co/4m1JlC4mlJ",
+        "username": "hhxk233",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,542 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1620506107306479617",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "1129090662622588930",
+          "name": "Psychology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Sociology",
+          "id": "1088163371365482496",
+          "name": "Sociology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1129090662622588930",
+          "name": "Psychology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1278093262406815744",
+          "name": "Fields of study"
+        }
+      },
+      {
+        "domain": {
+          "description": "for all fields of study, e.g., futurology, microbiology ",
+          "id": "164",
+          "name": "Fields of study"
+        },
+        "entity": {
+          "id": "1129090662622588930",
+          "name": "Psychology"
+        }
+      }
+    ],
+    "conversation_id": "2118501411701096748",
+    "created_at": "2026-11-06T00:31:11.000Z",
+    "display_text_range": [
+      0,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T01:31:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118501411701096748"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/whyyoutouzhele…",
+          "end": 33,
+          "expanded_url": "https://twitter.com/whyyoutouzhele/status/2118292238509781247",
+          "start": 10,
+          "url": "https://t.co/fCPqi9sRrw"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118501411701096748",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118292238509781247",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "习比拉系统(难视) https://t.co/fCPqi9sRrw"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1099,
+        "media_key": "3_2118207908727099392",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWVi3sgaEAAyTKz.jpg",
+        "width": 1843
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2118207961466335232",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWVi6w-a8AAwz2a.jpg",
+        "width": 1809
+      },
+      {
+        "height": 661,
+        "media_key": "3_2118207998753751040",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWVi874bwAAvKIE.jpg",
+        "width": 1273
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2118208053011226624",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWVjAGAbIAAqkNW.jpg",
+        "width": 1902
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1620506107306479617",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "1129090662622588930",
+              "name": "Psychology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Sociology",
+              "id": "1088163371365482496",
+              "name": "Sociology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1129090662622588930",
+              "name": "Psychology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1278093262406815744",
+              "name": "Fields of study"
+            }
+          },
+          {
+            "domain": {
+              "description": "for all fields of study, e.g., futurology, microbiology ",
+              "id": "164",
+              "name": "Fields of study"
+            },
+            "entity": {
+              "id": "1129090662622588930",
+              "name": "Psychology"
+            }
+          }
+        ],
+        "conversation_id": "2118501411701096748",
+        "created_at": "2026-11-06T00:31:11.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T01:31:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118501411701096748"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/whyyoutouzhele…",
+              "end": 33,
+              "expanded_url": "https://twitter.com/whyyoutouzhele/status/2118292238509781247",
+              "start": 10,
+              "url": "https://t.co/fCPqi9sRrw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118501411701096748",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118292238509781247",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "习比拉系统(难视) https://t.co/fCPqi9sRrw"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118207908727099392",
+            "3_2118207961466335232",
+            "3_2118207998753751040",
+            "3_2118208053011226624"
+          ]
+        },
+        "author_id": "1260553941714186241",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "1129090662622588930",
+              "name": "Psychology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Sociology",
+              "id": "1088163371365482496",
+              "name": "Sociology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1129090662622588930",
+              "name": "Psychology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1278093262406815744",
+              "name": "Fields of study"
+            }
+          },
+          {
+            "domain": {
+              "description": "for all fields of study, e.g., futurology, microbiology ",
+              "id": "164",
+              "name": "Fields of study"
+            },
+            "entity": {
+              "id": "1129090662622588930",
+              "name": "Psychology"
+            }
+          }
+        ],
+        "conversation_id": "2118292238509781247",
+        "created_at": "2026-11-05T10:40:00.000Z",
+        "display_text_range": [
+          0,
+          102
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T11:40:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118292238509781247"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2ABoQjmz0K",
+              "end": 126,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2118292238509781247/photo/1",
+              "media_key": "3_2118207908727099392",
+              "start": 103,
+              "url": "https://t.co/2ABoQjmz0K"
+            },
+            {
+              "display_url": "pic.x.com/2ABoQjmz0K",
+              "end": 126,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2118292238509781247/photo/1",
+              "media_key": "3_2118207961466335232",
+              "start": 103,
+              "url": "https://t.co/2ABoQjmz0K"
+            },
+            {
+              "display_url": "pic.x.com/2ABoQjmz0K",
+              "end": 126,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2118292238509781247/photo/1",
+              "media_key": "3_2118207998753751040",
+              "start": 103,
+              "url": "https://t.co/2ABoQjmz0K"
+            },
+            {
+              "display_url": "pic.x.com/2ABoQjmz0K",
+              "end": 126,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2118292238509781247/photo/1",
+              "media_key": "3_2118208053011226624",
+              "start": 103,
+              "url": "https://t.co/2ABoQjmz0K"
+            },
+            {
+              "display_url": "x.com/whyyoutouzhele…",
+              "end": 150,
+              "expanded_url": "https://twitter.com/whyyoutouzhele/status/2117338455428809177",
+              "start": 127,
+              "url": "https://t.co/d1COOP69sh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118292238509781247",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118207908727099392"
+          },
+          {
+            "media_key": "3_2118207961466335232"
+          },
+          {
+            "media_key": "3_2118207998753751040"
+          },
+          {
+            "media_key": "3_2118208053011226624"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "“你的情绪我都懂”\n  网友投稿：兆邦科技研发的群体情绪检测系统，又一个监控民众的利器即将出世。  \n根据该公司官网信息显示，情绪分析技术是一门结合神经科学、认知科学、心理学、数学、社会学等基础学科知识。\n研究推出的情感感知方法，可用于检测攻击性、压力、焦虑、可疑度、身心平衡、自信、活力、自控能力、敏感/抑郁和情绪稳定性等多个维度情绪。\n\n目前中国同类情绪分析和监测公司及其产品已经运用到部分军队、学校和监狱。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 117,
+          "impression_count": 51806,
+          "like_count": 339,
+          "quote_count": 7,
+          "reply_count": 80,
+          "retweet_count": 23
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117338455428809177",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "“你的情绪我都懂”\n  网友投稿：兆邦科技研发的群体情绪检测系统，又一个监控民众的利器即将出世。  \n根据该公司官网信息显示，情绪分析技术是一门结合神经科学、认知科学、心理学、数学、社会学等基础学科知识。 https://t.co/2ABoQjmz0K https://t.co/d1COOP69sh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/CheeseGhostfox",
+                "end": 23,
+                "expanded_url": "https://github.com/CheeseGhostfox",
+                "start": 0,
+                "url": "https://t.co/COn8ugIjyQ"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2118501411701096748",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1920,
+          "following_count": 1576,
+          "like_count": 29026,
+          "listed_count": 6,
+          "media_count": 923,
+          "tweet_count": 8536
+        },
+        "url": "https://t.co/COn8ugIjyQ",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-05-13T12:54:20.000Z",
+        "description": "投稿私信\n或：https://t.co/318DKi0R0h\n邮箱投稿： lilaoshitougao@gmail.com \n你看那通天的巨塔，每时每刻都有人往下跳。我小时候不懂，以为那是雪花",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "telegram.me/chinese_dissid…",
+                "end": 30,
+                "expanded_url": "http://telegram.me/chinese_dissidents_manager_bot",
+                "start": 7,
+                "url": "https://t.co/318DKi0R0h"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/lilaoshibushin…",
+                "end": 23,
+                "expanded_url": "https://telegram.me/lilaoshibushinilaoshi",
+                "start": 0,
+                "url": "https://t.co/ipj3YpuAQW"
+              }
+            ]
+          }
+        },
+        "id": "1260553941714186241",
+        "is_identity_verified": false,
+        "location": "偷乐星球",
+        "most_recent_tweet_id": "2118498598442643587",
+        "name": "李老师不是你老师",
+        "pinned_tweet_id": "2115735390699053344",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1260553941714186241/1650306568",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004720683905904640/8ZEZs67v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2281517,
+          "following_count": 1083,
+          "like_count": 10702,
+          "listed_count": 8960,
+          "media_count": 56406,
+          "tweet_count": 63819
+        },
+        "url": "https://t.co/ipj3YpuAQW",
+        "username": "whyyoutouzhele",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

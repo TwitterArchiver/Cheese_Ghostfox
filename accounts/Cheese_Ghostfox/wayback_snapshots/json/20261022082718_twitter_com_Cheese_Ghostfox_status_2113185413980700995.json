@@ -1,0 +1,337 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2112706797941452800"
+      ],
+      "media_source_tweet_id": [
+        "2112816158860607855"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "conversation_id": "2113185413980700995",
+    "created_at": "2026-10-22T08:27:18.000Z",
+    "display_text_range": [
+      0,
+      68
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T09:27:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113185413980700995"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1741255533326409728",
+          "start": 3,
+          "username": "kantea_32837"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/jTsTxl4Oax",
+          "end": 68,
+          "expanded_url": "https://x.com/kantea_32837/status/2112816158860607855/video/1",
+          "media_key": "13_2112706797941452800",
+          "start": 45,
+          "url": "https://t.co/jTsTxl4Oax"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113185413980700995",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2112706797941452800"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 117
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112816158860607855",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kantea_32837: 今日のもちミクわき！\n（ウィッグの絡まりゆるちて🥹） https://t.co/jTsTxl4Oax"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 7071,
+        "height": 1030,
+        "media_key": "13_2112706797941452800",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2112706797941452800/img/chpI4N2rgeRRpNKT.jpg",
+        "public_metrics": {
+          "view_count": 12543
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112706797941452800/vid/avc1/320x456/MfuW184oCHjb-I1r.mp4?tag=14"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112706797941452800/vid/avc1/480x686/IAJWTIxD4kjqnu-e.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112706797941452800/vid/avc1/720x1030/rat9GxCjxzoG9cb1.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2112706797941452800/pl/Vq_LNvII1n-z_zHr.m3u8?tag=14"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2112706797941452800"
+          ],
+          "media_source_tweet_id": [
+            "2112816158860607855"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "conversation_id": "2113185413980700995",
+        "created_at": "2026-10-22T08:27:18.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T09:27:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113185413980700995"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1741255533326409728",
+              "start": 3,
+              "username": "kantea_32837"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/jTsTxl4Oax",
+              "end": 68,
+              "expanded_url": "https://x.com/kantea_32837/status/2112816158860607855/video/1",
+              "media_key": "13_2112706797941452800",
+              "start": 45,
+              "url": "https://t.co/jTsTxl4Oax"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113185413980700995",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2112706797941452800"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 117
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112816158860607855",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kantea_32837: 今日のもちミクわき！\n（ウィッグの絡まりゆるちて🥹） https://t.co/jTsTxl4Oax"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2112706797941452800"
+          ]
+        },
+        "author_id": "1741255533326409728",
+        "conversation_id": "2112816158860607855",
+        "created_at": "2026-10-21T08:00:01.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T09:00:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112816158860607855"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/jTsTxl4Oax",
+              "end": 50,
+              "expanded_url": "https://x.com/kantea_32837/status/2112816158860607855/video/1",
+              "media_key": "13_2112706797941452800",
+              "start": 27,
+              "url": "https://t.co/jTsTxl4Oax"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112816158860607855",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2112706797941452800"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 616,
+          "impression_count": 29432,
+          "like_count": 3016,
+          "quote_count": 1,
+          "reply_count": 13,
+          "retweet_count": 117
+        },
+        "reply_settings": "everyone",
+        "text": "今日のもちミクわき！\n（ウィッグの絡まりゆるちて🥹） https://t.co/jTsTxl4Oax"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/CheeseGhostfox",
+                "end": 23,
+                "expanded_url": "https://github.com/CheeseGhostfox",
+                "start": 0,
+                "url": "https://t.co/COn8ugIjyQ"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2113185413980700995",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1894,
+          "following_count": 1551,
+          "like_count": 27988,
+          "listed_count": 6,
+          "media_count": 914,
+          "tweet_count": 8362
+        },
+        "url": "https://t.co/COn8ugIjyQ",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-31T00:30:53.000Z",
+        "description": "コスプレおチビ美腋ニキ♂/20⤴︎︎︎/加工厨/身長体重＝初音ミク/体ナルシスト/空Ｎピカチュウ万バズを擦り散らす！",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/kantea32837",
+                "end": 23,
+                "expanded_url": "https://lit.link/kantea32837",
+                "start": 0,
+                "url": "https://t.co/8U4DLAIThX"
+              }
+            ]
+          }
+        },
+        "id": "1741255533326409728",
+        "is_identity_verified": false,
+        "location": "関西",
+        "most_recent_tweet_id": "2113158793593037254",
+        "name": "かんてあ 10/24大日a!",
+        "pinned_tweet_id": "1874007235636166856",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1741255533326409728/1762699979",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1915696747994898433/zFePvWzk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8268,
+          "following_count": 575,
+          "like_count": 50290,
+          "listed_count": 29,
+          "media_count": 406,
+          "tweet_count": 2957
+        },
+        "url": "https://t.co/8U4DLAIThX",
+        "username": "kantea_32837",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

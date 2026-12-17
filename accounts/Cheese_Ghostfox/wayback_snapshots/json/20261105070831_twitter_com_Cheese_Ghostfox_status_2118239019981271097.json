@@ -1,0 +1,364 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2117885282104332289"
+      ],
+      "media_source_tweet_id": [
+        "2117885343282471187"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2118239019981271097",
+    "created_at": "2026-11-05T07:08:31.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T08:08:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118239019981271097"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1102694550",
+          "start": 3,
+          "username": "setsu_aiai"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/UHDADhtlX0",
+          "end": 44,
+          "expanded_url": "https://x.com/setsu_aiai/status/2117885343282471187/video/1",
+          "media_key": "13_2117885282104332289",
+          "start": 21,
+          "url": "https://t.co/UHDADhtlX0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118239019981271097",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "13_2117885282104332289"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1176
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117885343282471187",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @setsu_aiai: 🙀❓🙀❓ https://t.co/UHDADhtlX0"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 6082,
+        "height": 2160,
+        "media_key": "13_2117885282104332289",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2117885282104332289/img/bygRBGOJBEBquFUB.jpg",
+        "public_metrics": {
+          "view_count": 191224
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117885282104332289/vid/avc1/320x320/_I2-kAYfQfhy0TTM.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117885282104332289/vid/avc1/540x540/HJBxv61TBwjI5ZnE.mp4?tag=14"
+          },
+          {
+            "bit_rate": 1280000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117885282104332289/vid/avc1/720x720/zphYoq5Y-P3X-qd-.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2117885282104332289/pl/UYLWN71n4Xaqmi1r.m3u8?tag=14"
+          }
+        ],
+        "width": 2160
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2117885282104332289"
+          ],
+          "media_source_tweet_id": [
+            "2117885343282471187"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2118239019981271097",
+        "created_at": "2026-11-05T07:08:31.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T08:08:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118239019981271097"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1102694550",
+              "start": 3,
+              "username": "setsu_aiai"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/UHDADhtlX0",
+              "end": 44,
+              "expanded_url": "https://x.com/setsu_aiai/status/2117885343282471187/video/1",
+              "media_key": "13_2117885282104332289",
+              "start": 21,
+              "url": "https://t.co/UHDADhtlX0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118239019981271097",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "13_2117885282104332289"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1176
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117885343282471187",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @setsu_aiai: 🙀❓🙀❓ https://t.co/UHDADhtlX0"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2117885282104332289"
+          ]
+        },
+        "author_id": "1102694550",
+        "conversation_id": "2117885343282471187",
+        "created_at": "2026-11-04T07:43:08.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T08:43:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117885343282471187"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/UHDADhtlX0",
+              "end": 28,
+              "expanded_url": "https://x.com/setsu_aiai/status/2117885343282471187/video/1",
+              "media_key": "13_2117885282104332289",
+              "start": 5,
+              "url": "https://t.co/UHDADhtlX0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117885343282471187",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "13_2117885282104332289"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5776,
+          "impression_count": 320103,
+          "like_count": 24010,
+          "quote_count": 25,
+          "reply_count": 36,
+          "retweet_count": 1176
+        },
+        "reply_settings": "everyone",
+        "text": "🙀❓🙀❓ https://t.co/UHDADhtlX0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/CheeseGhostfox",
+                "end": 23,
+                "expanded_url": "https://github.com/CheeseGhostfox",
+                "start": 0,
+                "url": "https://t.co/COn8ugIjyQ"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2118239019981271097",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1913,
+          "following_count": 1575,
+          "like_count": 29006,
+          "listed_count": 6,
+          "media_count": 923,
+          "tweet_count": 8530
+        },
+        "url": "https://t.co/COn8ugIjyQ",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-01-19T03:48:08.000Z",
+        "description": "下半身の血流を促すVTuberです。\n\n耳を👅めながらVTuber活動中🐱",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/setsuneko",
+                "end": 23,
+                "expanded_url": "http://lit.link/setsuneko",
+                "start": 0,
+                "url": "https://t.co/Nnj7RtauIv"
+              }
+            ]
+          }
+        },
+        "id": "1102694550",
+        "is_identity_verified": false,
+        "location": "各種link👉",
+        "most_recent_tweet_id": "2118207933892927896",
+        "name": "せつね💖💖",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1102694550/1787205455",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090317296560721920/FF9IHANE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5424,
+          "following_count": 0,
+          "like_count": 2,
+          "listed_count": 7,
+          "media_count": 8,
+          "tweet_count": 19
+        },
+        "url": "https://t.co/Nnj7RtauIv",
+        "username": "setsu_aiai",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

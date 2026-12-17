@@ -1,0 +1,414 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2131691677169688576"
+      ],
+      "media_source_tweet_id": [
+        "2131691694735393209"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "conversation_id": "2131766130465472555",
+    "created_at": "2026-12-12T15:00:26.000Z",
+    "display_text_range": [
+      0,
+      111
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T16:00:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131766130465472555"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 81,
+          "start": 77,
+          "tag": "ガレキ"
+        },
+        {
+          "end": 87,
+          "start": 82,
+          "tag": "重音テト"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 14,
+          "id": "877873590095405056",
+          "start": 3,
+          "username": "white_alte"
+        },
+        {
+          "end": 75,
+          "id": "1159680479416553472",
+          "start": 65,
+          "username": "KE2August"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Dj14Ci0cQ3",
+          "end": 111,
+          "expanded_url": "https://x.com/white_alte/status/2131691694735393209/photo/1",
+          "media_key": "3_2131691677169688576",
+          "start": 88,
+          "url": "https://t.co/Dj14Ci0cQ3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131766130465472555",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2131691677169688576"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 47
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131691694735393209",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @white_alte: 重音テト、完成しました！☺️\n\nテトの髪色調色が上手くいったので良かったです😎👍\n\n原型：KEⅡ様@KE2August\n\n#ガレキ\n#重音テト https://t.co/Dj14Ci0cQ3"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2131691677169688576",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZVKSURbIAArCL5.jpg",
+        "width": 1366
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2131691677161295872",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZVKSUPbEAAS_l8.jpg",
+        "width": 1366
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131691677169688576"
+          ],
+          "media_source_tweet_id": [
+            "2131691694735393209"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "conversation_id": "2131766130465472555",
+        "created_at": "2026-12-12T15:00:26.000Z",
+        "display_text_range": [
+          0,
+          111
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T16:00:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131766130465472555"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 81,
+              "start": 77,
+              "tag": "ガレキ"
+            },
+            {
+              "end": 87,
+              "start": 82,
+              "tag": "重音テト"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 14,
+              "id": "877873590095405056",
+              "start": 3,
+              "username": "white_alte"
+            },
+            {
+              "end": 75,
+              "id": "1159680479416553472",
+              "start": 65,
+              "username": "KE2August"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Dj14Ci0cQ3",
+              "end": 111,
+              "expanded_url": "https://x.com/white_alte/status/2131691694735393209/photo/1",
+              "media_key": "3_2131691677169688576",
+              "start": 88,
+              "url": "https://t.co/Dj14Ci0cQ3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131766130465472555",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2131691677169688576"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 47
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131691694735393209",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @white_alte: 重音テト、完成しました！☺️\n\nテトの髪色調色が上手くいったので良かったです😎👍\n\n原型：KEⅡ様@KE2August\n\n#ガレキ\n#重音テト https://t.co/Dj14Ci0cQ3"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131691677169688576",
+            "3_2131691677161295872"
+          ]
+        },
+        "author_id": "877873590095405056",
+        "conversation_id": "2131691694735393209",
+        "created_at": "2026-12-12T10:04:39.000Z",
+        "display_text_range": [
+          0,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T11:04:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131691694735393209"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 65,
+              "start": 61,
+              "tag": "ガレキ"
+            },
+            {
+              "end": 71,
+              "start": 66,
+              "tag": "重音テト"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 59,
+              "id": "1159680479416553472",
+              "start": 49,
+              "username": "KE2August"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Dj14Ci0cQ3",
+              "end": 95,
+              "expanded_url": "https://x.com/white_alte/status/2131691694735393209/photo/1",
+              "media_key": "3_2131691677169688576",
+              "start": 72,
+              "url": "https://t.co/Dj14Ci0cQ3"
+            },
+            {
+              "display_url": "pic.x.com/Dj14Ci0cQ3",
+              "end": 95,
+              "expanded_url": "https://x.com/white_alte/status/2131691694735393209/photo/2",
+              "media_key": "3_2131691677161295872",
+              "start": 72,
+              "url": "https://t.co/Dj14Ci0cQ3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131691694735393209",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2131691677169688576"
+          },
+          {
+            "media_key": "3_2131691677161295872"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 22,
+          "impression_count": 3300,
+          "like_count": 237,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 47
+        },
+        "reply_settings": "everyone",
+        "text": "重音テト、完成しました！☺️\n\nテトの髪色調色が上手くいったので良かったです😎👍\n\n原型：KEⅡ様@KE2August\n\n#ガレキ\n#重音テト https://t.co/Dj14Ci0cQ3"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "afdian.com/a/KiriakigawaN…",
+                "end": 23,
+                "expanded_url": "https://afdian.com/a/KiriakigawaNozomi",
+                "start": 0,
+                "url": "https://t.co/B6FMQpNXft"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2131766130465472555",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1963,
+          "following_count": 1591,
+          "like_count": 33300,
+          "listed_count": 5,
+          "media_count": 1008,
+          "tweet_count": 9158
+        },
+        "url": "https://t.co/B6FMQpNXft",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-06-22T12:59:08.000Z",
+        "description": "白のアルテッツァ、元チェイサー乗り 車好き、模型好きの人気軽にフォローして下さい！ サーキット走行したり模型製作してます！(カーモデル、ガレキ中心) 無言フォロー失礼します🙇‍♂️\n制作のご依頼はお気軽にDM📩まで",
+        "id": "877873590095405056",
+        "is_identity_verified": false,
+        "location": "東京都",
+        "most_recent_tweet_id": "2131726391964295564",
+        "name": "オーテッツァ🎣",
+        "pinned_tweet_id": "942356861461733376",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/877873590095405056/1533466275",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1117690200790982657/dIwtw-8E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1062,
+          "following_count": 1216,
+          "like_count": 112512,
+          "listed_count": 5,
+          "media_count": 1330,
+          "tweet_count": 7487
+        },
+        "url": "",
+        "username": "white_alte",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-08-09T04:19:06.000Z",
+        "description": "自由原型师/Digital Figure Sculptor\n\nemail:1984543278@qq.com",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "b23.tv/BKFedZW",
+                "end": 23,
+                "expanded_url": "https://b23.tv/BKFedZW",
+                "start": 0,
+                "url": "https://t.co/rcH6m2lt5W"
+              }
+            ]
+          }
+        },
+        "id": "1159680479416553472",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131748489822666981",
+        "name": "KEII【となモ10 A02】",
+        "pinned_tweet_id": "2123388396043452715",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2084708938528993280/R6aXsfSF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3309,
+          "following_count": 215,
+          "like_count": 200,
+          "listed_count": 24,
+          "media_count": 19,
+          "tweet_count": 168
+        },
+        "url": "https://t.co/rcH6m2lt5W",
+        "username": "KE2August",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

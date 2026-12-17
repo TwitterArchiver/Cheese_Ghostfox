@@ -1,0 +1,310 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2130300800996143105"
+      ],
+      "media_source_tweet_id": [
+        "2130300805395935464"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "conversation_id": "2130464049024675868",
+    "created_at": "2026-12-09T00:46:26.000Z",
+    "display_text_range": [
+      0,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T01:46:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130464049024675868"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1921476513255567360",
+          "start": 3,
+          "username": "mh_0831__"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/azIIOm4P0h",
+          "end": 45,
+          "expanded_url": "https://x.com/mh_0831__/status/2130300805395935464/photo/1",
+          "media_key": "3_2130300800996143105",
+          "start": 22,
+          "url": "https://t.co/azIIOm4P0h"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130464049024675868",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2130300800996143105"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 57
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130300805395935464",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @mh_0831__: 火星 擬人化 https://t.co/azIIOm4P0h"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2130300800996143105",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZBZSqwa8AEI5G2.jpg",
+        "width": 1024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130300800996143105"
+          ],
+          "media_source_tweet_id": [
+            "2130300805395935464"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "conversation_id": "2130464049024675868",
+        "created_at": "2026-12-09T00:46:26.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T01:46:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130464049024675868"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1921476513255567360",
+              "start": 3,
+              "username": "mh_0831__"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/azIIOm4P0h",
+              "end": 45,
+              "expanded_url": "https://x.com/mh_0831__/status/2130300805395935464/photo/1",
+              "media_key": "3_2130300800996143105",
+              "start": 22,
+              "url": "https://t.co/azIIOm4P0h"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130464049024675868",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2130300800996143105"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 57
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130300805395935464",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @mh_0831__: 火星 擬人化 https://t.co/azIIOm4P0h"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130300800996143105"
+          ]
+        },
+        "author_id": "1921476513255567360",
+        "conversation_id": "2130300805395935464",
+        "created_at": "2026-12-08T13:57:45.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T14:57:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130300805395935464"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/azIIOm4P0h",
+              "end": 30,
+              "expanded_url": "https://x.com/mh_0831__/status/2130300805395935464/photo/1",
+              "media_key": "3_2130300800996143105",
+              "start": 7,
+              "url": "https://t.co/azIIOm4P0h"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130300805395935464",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2130300800996143105"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 105,
+          "impression_count": 10101,
+          "like_count": 943,
+          "quote_count": 2,
+          "reply_count": 2,
+          "retweet_count": 57
+        },
+        "reply_settings": "everyone",
+        "text": "火星 擬人化 https://t.co/azIIOm4P0h"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "afdian.com/a/KiriakigawaN…",
+                "end": 23,
+                "expanded_url": "https://afdian.com/a/KiriakigawaNozomi",
+                "start": 0,
+                "url": "https://t.co/B6FMQpNXft"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2130464049024675868",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1959,
+          "following_count": 1594,
+          "like_count": 32908,
+          "listed_count": 5,
+          "media_count": 1002,
+          "tweet_count": 9055
+        },
+        "url": "https://t.co/B6FMQpNXft",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-11T08:04:44.000Z",
+        "description": "AI サブ垢 ☞ 『@24rr99』",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 10,
+                "username": "24rr99"
+              }
+            ]
+          }
+        },
+        "id": "1921476513255567360",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130300805395935464",
+        "name": "かりん",
+        "pinned_tweet_id": "2120884928359608343",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1921476513255567360/1749134626",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1946470307470168064/5mq5sfMu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 41946,
+          "following_count": 892,
+          "like_count": 3096,
+          "listed_count": 99,
+          "media_count": 417,
+          "tweet_count": 846
+        },
+        "url": "",
+        "username": "mh_0831__",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

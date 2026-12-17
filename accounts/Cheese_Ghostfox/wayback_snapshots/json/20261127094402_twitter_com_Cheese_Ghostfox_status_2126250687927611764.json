@@ -1,0 +1,342 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125498664982630400"
+      ],
+      "media_source_tweet_id": [
+        "2125869668040577427"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2126250687927611764",
+    "created_at": "2026-11-27T09:44:02.000Z",
+    "display_text_range": [
+      0,
+      72
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T10:44:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126250687927611764"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2757796010",
+          "start": 3,
+          "username": "Jacobaaaaa154"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/xZ1sF4WL4D",
+          "end": 72,
+          "expanded_url": "https://x.com/Jacobaaaaa154/status/2125869668040577427/photo/1",
+          "media_key": "3_2125498664982630400",
+          "start": 49,
+          "url": "https://t.co/xZ1sF4WL4D"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126250687927611764",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2125498664982630400"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125869668040577427",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Jacobaaaaa154: 圣诞节要到了，哈基米给我了圣诞礼物😋😋\n\n这我要好好享受了 https://t.co/xZ1sF4WL4D"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1254,
+        "media_key": "3_2125498664982630400",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX9JxkDbUAA6seW.jpg",
+        "width": 1254
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125498664982630400"
+          ],
+          "media_source_tweet_id": [
+            "2125869668040577427"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2126250687927611764",
+        "created_at": "2026-11-27T09:44:02.000Z",
+        "display_text_range": [
+          0,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T10:44:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126250687927611764"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2757796010",
+              "start": 3,
+              "username": "Jacobaaaaa154"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/xZ1sF4WL4D",
+              "end": 72,
+              "expanded_url": "https://x.com/Jacobaaaaa154/status/2125869668040577427/photo/1",
+              "media_key": "3_2125498664982630400",
+              "start": 49,
+              "url": "https://t.co/xZ1sF4WL4D"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126250687927611764",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125498664982630400"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125869668040577427",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Jacobaaaaa154: 圣诞节要到了，哈基米给我了圣诞礼物😋😋\n\n这我要好好享受了 https://t.co/xZ1sF4WL4D"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125498664982630400"
+          ]
+        },
+        "author_id": "2757796010",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2125869668040577427",
+        "created_at": "2026-11-26T08:30:00.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T09:30:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125869668040577427"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/xZ1sF4WL4D",
+              "end": 53,
+              "expanded_url": "https://x.com/Jacobaaaaa154/status/2125869668040577427/photo/1",
+              "media_key": "3_2125498664982630400",
+              "start": 30,
+              "url": "https://t.co/xZ1sF4WL4D"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125869668040577427",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125498664982630400"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 19,
+          "impression_count": 2278,
+          "like_count": 178,
+          "quote_count": 0,
+          "reply_count": 17,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "圣诞节要到了，哈基米给我了圣诞礼物😋😋\n\n这我要好好享受了 https://t.co/xZ1sF4WL4D"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "afdian.com/a/KiriakigawaN…",
+                "end": 23,
+                "expanded_url": "https://afdian.com/a/KiriakigawaNozomi",
+                "start": 0,
+                "url": "https://t.co/B6FMQpNXft"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2126250687927611764",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1938,
+          "following_count": 1583,
+          "like_count": 31585,
+          "listed_count": 5,
+          "media_count": 969,
+          "tweet_count": 8820
+        },
+        "url": "https://t.co/B6FMQpNXft",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-08-23T05:20:03.000Z",
+        "description": "💻 数据库运维工程师｜DBA\n\n🤖 AI 爱好者｜探索 AI 工具与前沿科技\n\n🎨 AI 绘图｜分享创作与灵感\n\n📈 美股投资｜关注科技股与市场趋势\n\n🤝 分享经验、交流观点、欢迎同好关注",
+        "id": "2757796010",
+        "is_identity_verified": false,
+        "location": "奶蛙村",
+        "most_recent_tweet_id": "2126247157128999142",
+        "name": "Jacob│AIart",
+        "pinned_tweet_id": "2115015240098398622",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2757796010/1790869044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057085462289022976/f3zXSLgT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7867,
+          "following_count": 5737,
+          "like_count": 31135,
+          "listed_count": 19,
+          "media_count": 1718,
+          "tweet_count": 24198
+        },
+        "url": "",
+        "username": "Jacobaaaaa154",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

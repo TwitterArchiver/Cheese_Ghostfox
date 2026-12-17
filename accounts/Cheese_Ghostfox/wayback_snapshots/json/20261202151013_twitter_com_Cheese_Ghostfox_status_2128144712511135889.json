@@ -1,0 +1,243 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1620506107306479617",
+    "conversation_id": "2128142766958162346",
+    "created_at": "2026-12-02T15:10:13.000Z",
+    "display_text_range": [
+      13,
+      111
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T16:10:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128144712511135889"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "3123084528",
+          "start": 0,
+          "username": "KalinJunYAI"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128144712511135889",
+    "in_reply_to_user_id": "3123084528",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128143549229309973",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@KalinJunYAI 是的\n给了一张人物参考图,一张原PV参考图,一个《I'm Upping My P(doom)》的参考工程仓库链接,一个歌词文本和歌曲音频\nFFmpeg+Agent is all you need!"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1620506107306479617",
+        "conversation_id": "2128142766958162346",
+        "created_at": "2026-12-02T15:10:13.000Z",
+        "display_text_range": [
+          13,
+          111
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T16:10:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128144712511135889"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "3123084528",
+              "start": 0,
+              "username": "KalinJunYAI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128144712511135889",
+        "in_reply_to_user_id": "3123084528",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128143549229309973",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@KalinJunYAI 是的\n给了一张人物参考图,一张原PV参考图,一个《I'm Upping My P(doom)》的参考工程仓库链接,一个歌词文本和歌曲音频\nFFmpeg+Agent is all you need!"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "3123084528",
+        "conversation_id": "2128142766958162346",
+        "created_at": "2026-12-02T15:05:35.000Z",
+        "display_text_range": [
+          17,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T16:05:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128143549229309973"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1620506107306479617",
+              "start": 0,
+              "username": "Cheese_Ghostfox"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128143549229309973",
+        "in_reply_to_user_id": "1620506107306479617",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128142766958162346",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Cheese_Ghostfox 连手书都能四轮调出来吗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "afdian.com/a/KiriakigawaN…",
+                "end": 23,
+                "expanded_url": "https://afdian.com/a/KiriakigawaNozomi",
+                "start": 0,
+                "url": "https://t.co/B6FMQpNXft"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2128144712511135889",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1943,
+          "following_count": 1585,
+          "like_count": 32195,
+          "listed_count": 6,
+          "media_count": 986,
+          "tweet_count": 8912
+        },
+        "url": "https://t.co/B6FMQpNXft",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-04-01T05:50:52.000Z",
+        "description": "🛡️ 信息安全出身，赶鸭子上架 PM。\n🛠️ 做喜欢的 AI 产品，从想法到落地，分享过程。\n🧪 实测 AI 工具，帮你踩坑。\n🌍 用 AI 探索世界，好用的、好玩的，我都想帮你看看。\n📮 公众号：卡霖说。",
+        "id": "3123084528",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128143549229309973",
+        "name": "Kalin | AI builds & gotchas",
+        "pinned_tweet_id": "2120910014345040361",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3123084528/1791220839",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093660551486517248/uglSLEXN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2545,
+          "following_count": 2103,
+          "like_count": 3044,
+          "listed_count": 1,
+          "media_count": 480,
+          "tweet_count": 6492
+        },
+        "url": "",
+        "username": "KalinJunYAI",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,298 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2130624112355844096"
+      ],
+      "media_source_tweet_id": [
+        "2130624227850207715"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "conversation_id": "2130663520509559290",
+    "created_at": "2026-12-09T13:59:03.000Z",
+    "display_text_range": [
+      0,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T14:59:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130663520509559290"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1137416916660678656",
+          "start": 3,
+          "username": "Thinker2525"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/qS7MM6IrW9",
+          "end": 51,
+          "expanded_url": "https://x.com/Thinker2525/status/2130624227850207715/photo/1",
+          "media_key": "3_2130624112355844096",
+          "start": 28,
+          "url": "https://t.co/qS7MM6IrW9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130663520509559290",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2130624112355844096"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 77
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130624227850207715",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Thinker2525: ミクテトの脚見たいズ https://t.co/qS7MM6IrW9"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2000,
+        "media_key": "3_2130624112355844096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZF_V3baIAAAeMR.jpg",
+        "width": 1205
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130624112355844096"
+          ],
+          "media_source_tweet_id": [
+            "2130624227850207715"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "conversation_id": "2130663520509559290",
+        "created_at": "2026-12-09T13:59:03.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T14:59:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130663520509559290"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1137416916660678656",
+              "start": 3,
+              "username": "Thinker2525"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/qS7MM6IrW9",
+              "end": 51,
+              "expanded_url": "https://x.com/Thinker2525/status/2130624227850207715/photo/1",
+              "media_key": "3_2130624112355844096",
+              "start": 28,
+              "url": "https://t.co/qS7MM6IrW9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130663520509559290",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2130624112355844096"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 77
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130624227850207715",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Thinker2525: ミクテトの脚見たいズ https://t.co/qS7MM6IrW9"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130624112355844096"
+          ]
+        },
+        "author_id": "1137416916660678656",
+        "conversation_id": "2130624227850207715",
+        "created_at": "2026-12-09T11:22:55.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T12:22:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130624227850207715"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/qS7MM6IrW9",
+              "end": 34,
+              "expanded_url": "https://x.com/Thinker2525/status/2130624227850207715/photo/1",
+              "media_key": "3_2130624112355844096",
+              "start": 11,
+              "url": "https://t.co/qS7MM6IrW9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130624227850207715",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2130624112355844096"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 125,
+          "impression_count": 5957,
+          "like_count": 916,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 77
+        },
+        "reply_settings": "everyone",
+        "text": "ミクテトの脚見たいズ https://t.co/qS7MM6IrW9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "afdian.com/a/KiriakigawaN…",
+                "end": 23,
+                "expanded_url": "https://afdian.com/a/KiriakigawaNozomi",
+                "start": 0,
+                "url": "https://t.co/B6FMQpNXft"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2130663520509559290",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1961,
+          "following_count": 1595,
+          "like_count": 32997,
+          "listed_count": 5,
+          "media_count": 1003,
+          "tweet_count": 9081
+        },
+        "url": "https://t.co/B6FMQpNXft",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-06-08T17:51:39.000Z",
+        "description": "ミクテトリン",
+        "id": "1137416916660678656",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130624227850207715",
+        "name": "MEGAシンカー/Thinker",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1137416916660678656/1659828989",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1919824243560480770/7rQ7Xw43_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 32156,
+          "following_count": 254,
+          "like_count": 3173,
+          "listed_count": 195,
+          "media_count": 457,
+          "tweet_count": 629
+        },
+        "url": "",
+        "username": "Thinker2525",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,300 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2113704256330969088"
+      ],
+      "media_source_tweet_id": [
+        "2113704265990439045"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "conversation_id": "2114206762895380713",
+    "created_at": "2026-10-25T04:05:46.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T05:05:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114206762895380713"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1772364118672203776",
+          "start": 3,
+          "username": "God_Questioner"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/b5P6urbZqC",
+          "end": 43,
+          "expanded_url": "https://x.com/God_Questioner/status/2113704265990439045/photo/1",
+          "media_key": "3_2113704256330969088",
+          "start": 20,
+          "url": "https://t.co/b5P6urbZqC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114206762895380713",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2113704256330969088"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4207
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113704265990439045",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @God_Questioner: https://t.co/b5P6urbZqC"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 924,
+        "media_key": "3_2113704256330969088",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVVi0n7WsAA-VGn.jpg",
+        "width": 977
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113704256330969088"
+          ],
+          "media_source_tweet_id": [
+            "2113704265990439045"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "conversation_id": "2114206762895380713",
+        "created_at": "2026-10-25T04:05:46.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T05:05:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114206762895380713"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1772364118672203776",
+              "start": 3,
+              "username": "God_Questioner"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/b5P6urbZqC",
+              "end": 43,
+              "expanded_url": "https://x.com/God_Questioner/status/2113704265990439045/photo/1",
+              "media_key": "3_2113704256330969088",
+              "start": 20,
+              "url": "https://t.co/b5P6urbZqC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114206762895380713",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2113704256330969088"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4207
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113704265990439045",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @God_Questioner: https://t.co/b5P6urbZqC"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113704256330969088"
+          ]
+        },
+        "author_id": "1772364118672203776",
+        "conversation_id": "2113704265990439045",
+        "created_at": "2026-10-23T18:49:02.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T19:49:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113704265990439045"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/b5P6urbZqC",
+              "end": 23,
+              "expanded_url": "https://x.com/God_Questioner/status/2113704265990439045/photo/1",
+              "media_key": "3_2113704256330969088",
+              "start": 0,
+              "url": "https://t.co/b5P6urbZqC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113704265990439045",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2113704256330969088"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2075,
+          "impression_count": 427593,
+          "like_count": 54545,
+          "quote_count": 32,
+          "reply_count": 75,
+          "retweet_count": 4207
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/b5P6urbZqC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/CheeseGhostfox",
+                "end": 23,
+                "expanded_url": "https://github.com/CheeseGhostfox",
+                "start": 0,
+                "url": "https://t.co/COn8ugIjyQ"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2114206762895380713",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1904,
+          "following_count": 1558,
+          "like_count": 28214,
+          "listed_count": 6,
+          "media_count": 916,
+          "tweet_count": 8391
+        },
+        "url": "https://t.co/COn8ugIjyQ",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-25T20:45:22.000Z",
+        "description": "Irreligious | Question Everything 💭",
+        "id": "1772364118672203776",
+        "is_identity_verified": false,
+        "location": "Space, Earth",
+        "most_recent_tweet_id": "2114118875465843049",
+        "name": "God Questioner",
+        "pinned_tweet_id": "2113704265990439045",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1772364118672203776/1784990795",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2081653473750224896/0eMxMaC__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4847,
+          "following_count": 1050,
+          "like_count": 64331,
+          "listed_count": 68,
+          "media_count": 6761,
+          "tweet_count": 69581
+        },
+        "url": "",
+        "username": "God_Questioner",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

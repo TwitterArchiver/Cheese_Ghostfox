@@ -1,0 +1,385 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124556897043058688"
+      ],
+      "media_source_tweet_id": [
+        "2124556917100175383"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2124857898706829551",
+    "created_at": "2026-11-23T13:29:35.000Z",
+    "display_text_range": [
+      0,
+      117
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T14:29:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124857898706829551"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1649754190514618368",
+          "start": 3,
+          "username": "798145343h"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/gB7dAt90hK",
+          "end": 117,
+          "expanded_url": "https://x.com/798145343h/status/2124556917100175383/photo/1",
+          "media_key": "3_2124556897043058688",
+          "start": 94,
+          "url": "https://t.co/gB7dAt90hK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124857898706829551",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2124556897043058688"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124556917100175383",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @798145343h: 今晚是哈基米和Claude小姐🤤\n\n玩了一天哈基米，做的东西效果还挺好的，哈基米驾驶GPT是对的。\n\n可惜明天早八满课，不得不早睡了😭\n\n大家晚安💤明天见 https://t.co/gB7dAt90hK"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 941,
+        "media_key": "3_2124556897043058688",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXvxPdFbkAAcyhm.jpg",
+        "width": 1672
+      },
+      {
+        "height": 941,
+        "media_key": "3_2124556907541393408",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXvxQEMbcAAg_RW.jpg",
+        "width": 1672
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124556897043058688"
+          ],
+          "media_source_tweet_id": [
+            "2124556917100175383"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2124857898706829551",
+        "created_at": "2026-11-23T13:29:35.000Z",
+        "display_text_range": [
+          0,
+          117
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T14:29:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124857898706829551"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1649754190514618368",
+              "start": 3,
+              "username": "798145343h"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/gB7dAt90hK",
+              "end": 117,
+              "expanded_url": "https://x.com/798145343h/status/2124556917100175383/photo/1",
+              "media_key": "3_2124556897043058688",
+              "start": 94,
+              "url": "https://t.co/gB7dAt90hK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124857898706829551",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124556897043058688"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124556917100175383",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @798145343h: 今晚是哈基米和Claude小姐🤤\n\n玩了一天哈基米，做的东西效果还挺好的，哈基米驾驶GPT是对的。\n\n可惜明天早八满课，不得不早睡了😭\n\n大家晚安💤明天见 https://t.co/gB7dAt90hK"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124556897043058688",
+            "3_2124556907541393408"
+          ]
+        },
+        "author_id": "1649754190514618368",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2124556917100175383",
+        "created_at": "2026-11-22T17:33:36.000Z",
+        "display_text_range": [
+          0,
+          77
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T18:33:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124556917100175383"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gB7dAt90hK",
+              "end": 101,
+              "expanded_url": "https://x.com/798145343h/status/2124556917100175383/photo/1",
+              "media_key": "3_2124556897043058688",
+              "start": 78,
+              "url": "https://t.co/gB7dAt90hK"
+            },
+            {
+              "display_url": "pic.x.com/gB7dAt90hK",
+              "end": 101,
+              "expanded_url": "https://x.com/798145343h/status/2124556917100175383/photo/2",
+              "media_key": "3_2124556907541393408",
+              "start": 78,
+              "url": "https://t.co/gB7dAt90hK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124556917100175383",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124556897043058688"
+          },
+          {
+            "media_key": "3_2124556907541393408"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 39,
+          "impression_count": 4972,
+          "like_count": 220,
+          "quote_count": 0,
+          "reply_count": 19,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "今晚是哈基米和Claude小姐🤤\n\n玩了一天哈基米，做的东西效果还挺好的，哈基米驾驶GPT是对的。\n\n可惜明天早八满课，不得不早睡了😭\n\n大家晚安💤明天见 https://t.co/gB7dAt90hK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "afdian.com/a/KiriakigawaN…",
+                "end": 23,
+                "expanded_url": "https://afdian.com/a/KiriakigawaNozomi",
+                "start": 0,
+                "url": "https://t.co/B6FMQpNXft"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2124857898706829551",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1938,
+          "following_count": 1589,
+          "like_count": 31146,
+          "listed_count": 5,
+          "media_count": 965,
+          "tweet_count": 8776
+        },
+        "url": "https://t.co/B6FMQpNXft",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-22T12:37:10.000Z",
+        "description": "钢板喵\n🐱大学牲|日常|AI|有趣的段子分享\n💡不涉政涉黄，非ai，互动多的朋友都会回关！\n💰哈气猫小店：https://t.co/CRDz3yL94o\n有便宜好用的ai工具会员喔！欢迎大家光顾！",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "wzyp.cn/shop/GangBan",
+                "end": 76,
+                "expanded_url": "https://wzyp.cn/shop/GangBan",
+                "start": 53,
+                "url": "https://t.co/CRDz3yL94o"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wzyp.cn/shop/GangBan",
+                "end": 23,
+                "expanded_url": "https://wzyp.cn/shop/GangBan",
+                "start": 0,
+                "url": "https://t.co/CRDz3yLGTW"
+              }
+            ]
+          }
+        },
+        "id": "1649754190514618368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124846317625327965",
+        "name": "Gangban",
+        "pinned_tweet_id": "2099771141065720027",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1649754190514618368/1751789054",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2035385678150914048/Iwo2e10s_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8485,
+          "following_count": 5466,
+          "like_count": 73018,
+          "listed_count": 10,
+          "media_count": 1083,
+          "tweet_count": 40614
+        },
+        "url": "https://t.co/CRDz3yLGTW",
+        "username": "798145343h",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

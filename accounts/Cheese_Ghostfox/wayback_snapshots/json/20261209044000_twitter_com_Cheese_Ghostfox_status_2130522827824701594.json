@@ -1,0 +1,318 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1620506107306479617",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "id": "2128020396809084928",
+          "name": "テスト12月"
+        }
+      }
+    ],
+    "conversation_id": "2130522827824701594",
+    "created_at": "2026-12-09T04:40:00.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T05:40:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130522827824701594"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1710138173106601984",
+          "start": 3,
+          "username": "Remake___"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130522827824701594",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 8
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130270909848285488",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Remake___: 哈基米的脚是臭的，因为她是猫娘，有猫的习性。猫喜欢到处乱跑乱跳，脚上容易沾灰和脏东西，而且她不怎么爱正经洗脚，只是像猫一样用舌头随便舔一舔就算完事，所以脚上会留着一层淡淡的猫味和轻微汗味，闻起来就有股猫娘特有的味道，并不好闻🤤 https://t.…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1448,
+        "media_key": "3_2130270897781284864",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZA-GEmbIAAzMw7.jpg",
+        "width": 1086
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1620506107306479617",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2128020396809084928",
+              "name": "テスト12月"
+            }
+          }
+        ],
+        "conversation_id": "2130522827824701594",
+        "created_at": "2026-12-09T04:40:00.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T05:40:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130522827824701594"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1710138173106601984",
+              "start": 3,
+              "username": "Remake___"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130522827824701594",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 8
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130270909848285488",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Remake___: 哈基米的脚是臭的，因为她是猫娘，有猫的习性。猫喜欢到处乱跑乱跳，脚上容易沾灰和脏东西，而且她不怎么爱正经洗脚，只是像猫一样用舌头随便舔一舔就算完事，所以脚上会留着一层淡淡的猫味和轻微汗味，闻起来就有股猫娘特有的味道，并不好闻🤤 https://t.…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130270897781284864"
+          ]
+        },
+        "author_id": "1710138173106601984",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2128020396809084928",
+              "name": "テスト12月"
+            }
+          }
+        ],
+        "conversation_id": "2130270909848285488",
+        "created_at": "2026-12-08T11:58:58.000Z",
+        "display_text_range": [
+          0,
+          113
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T12:58:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130270909848285488"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/X1XkRjWrYL",
+              "end": 137,
+              "expanded_url": "https://x.com/Remake___/status/2130270909848285488/photo/1",
+              "media_key": "3_2130270897781284864",
+              "start": 114,
+              "url": "https://t.co/X1XkRjWrYL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130270909848285488",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130270897781284864"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 43,
+          "impression_count": 12632,
+          "like_count": 384,
+          "quote_count": 1,
+          "reply_count": 23,
+          "retweet_count": 8
+        },
+        "reply_settings": "everyone",
+        "text": "哈基米的脚是臭的，因为她是猫娘，有猫的习性。猫喜欢到处乱跑乱跳，脚上容易沾灰和脏东西，而且她不怎么爱正经洗脚，只是像猫一样用舌头随便舔一舔就算完事，所以脚上会留着一层淡淡的猫味和轻微汗味，闻起来就有股猫娘特有的味道，并不好闻🤤 https://t.co/X1XkRjWrYL"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "afdian.com/a/KiriakigawaN…",
+                "end": 23,
+                "expanded_url": "https://afdian.com/a/KiriakigawaNozomi",
+                "start": 0,
+                "url": "https://t.co/B6FMQpNXft"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2130522827824701594",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1959,
+          "following_count": 1594,
+          "like_count": 32946,
+          "listed_count": 5,
+          "media_count": 1003,
+          "tweet_count": 9068
+        },
+        "url": "https://t.co/B6FMQpNXft",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-10-06T03:41:45.000Z",
+        "description": "每天在推特上分享快乐\nAI 娘生图仙人\n大肥鱼@dafeifish 的主人\n5000fo女装cos大肥鱼",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 33,
+                "start": 23,
+                "username": "dafeifish"
+              }
+            ]
+          }
+        },
+        "id": "1710138173106601984",
+        "is_identity_verified": false,
+        "location": "idk",
+        "most_recent_tweet_id": "2130511419716337784",
+        "name": "Eas0n Bot",
+        "pinned_tweet_id": "2114696368883429580",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1710138173106601984/1791737277",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105925035492102144/AU8JU7K1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5228,
+          "following_count": 1219,
+          "like_count": 5424,
+          "listed_count": 13,
+          "media_count": 547,
+          "tweet_count": 4614
+        },
+        "url": "",
+        "username": "Remake___",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

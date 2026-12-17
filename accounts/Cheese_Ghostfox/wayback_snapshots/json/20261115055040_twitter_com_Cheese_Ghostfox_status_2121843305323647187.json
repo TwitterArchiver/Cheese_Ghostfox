@@ -1,0 +1,322 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121480524174970880"
+      ],
+      "media_source_tweet_id": [
+        "2121480534337728963"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "conversation_id": "2121843305323647187",
+    "created_at": "2026-11-15T05:50:40.000Z",
+    "display_text_range": [
+      0,
+      67
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T06:50:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121843305323647187"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2083431637027823616",
+          "start": 3,
+          "username": "MeridianDspatch"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Xlsl6RK9cL",
+          "end": 67,
+          "expanded_url": "https://x.com/MeridianDspatch/status/2121480534337728963/photo/1",
+          "media_key": "3_2121480524174970880",
+          "start": 44,
+          "url": "https://t.co/Xlsl6RK9cL"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121843305323647187",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2121480524174970880"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 7
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121480534337728963",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @MeridianDspatch: 成功解决了，外卖点没有摄像头的问题，以身入局 https://t.co/Xlsl6RK9cL"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3200,
+        "media_key": "3_2121480524174970880",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXEDS_Fb0AAoz8Q.jpg",
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121480524174970880"
+          ],
+          "media_source_tweet_id": [
+            "2121480534337728963"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "conversation_id": "2121843305323647187",
+        "created_at": "2026-11-15T05:50:40.000Z",
+        "display_text_range": [
+          0,
+          67
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T06:50:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121843305323647187"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2083431637027823616",
+              "start": 3,
+              "username": "MeridianDspatch"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Xlsl6RK9cL",
+              "end": 67,
+              "expanded_url": "https://x.com/MeridianDspatch/status/2121480534337728963/photo/1",
+              "media_key": "3_2121480524174970880",
+              "start": 44,
+              "url": "https://t.co/Xlsl6RK9cL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121843305323647187",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121480524174970880"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121480534337728963",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @MeridianDspatch: 成功解决了，外卖点没有摄像头的问题，以身入局 https://t.co/Xlsl6RK9cL"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121480524174970880"
+          ]
+        },
+        "author_id": "2083431637027823616",
+        "conversation_id": "2121480534337728963",
+        "created_at": "2026-11-14T05:49:09.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T06:49:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121480534337728963"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Xlsl6RK9cL",
+              "end": 46,
+              "expanded_url": "https://x.com/MeridianDspatch/status/2121480534337728963/photo/1",
+              "media_key": "3_2121480524174970880",
+              "start": 23,
+              "url": "https://t.co/Xlsl6RK9cL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121480534337728963",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121480524174970880"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 61,
+          "impression_count": 693679,
+          "like_count": 1179,
+          "quote_count": 0,
+          "reply_count": 74,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "成功解决了，外卖点没有摄像头的问题，以身入局 https://t.co/Xlsl6RK9cL"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/CheeseGhostfox",
+                "end": 23,
+                "expanded_url": "https://github.com/CheeseGhostfox",
+                "start": 0,
+                "url": "https://t.co/COn8ugIjyQ"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2121843305323647187",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1934,
+          "following_count": 1582,
+          "like_count": 30027,
+          "listed_count": 5,
+          "media_count": 943,
+          "tweet_count": 8643
+        },
+        "url": "https://t.co/COn8ugIjyQ",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-01T05:57:25.000Z",
+        "description": "走自己的道，问心无愧\n上善若水\n不争，不同流，不违背\n加密/美股/AI/C语言/法语学习者/心理咨询师/起点签约作家\n心理咨询聊天@Loveqingqiu",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 77,
+                "start": 65,
+                "username": "Loveqingqiu"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+2By3rI8iXyYzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+2By3rI8iXyYzZjA1",
+                "start": 0,
+                "url": "https://t.co/6xWtOnP2Ry"
+              }
+            ]
+          }
+        },
+        "id": "2083431637027823616",
+        "is_identity_verified": false,
+        "location": "巴黎",
+        "most_recent_tweet_id": "2121756762269450354",
+        "name": "菩提下的樱花",
+        "pinned_tweet_id": "2113599474593628259",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2083431637027823616/1791859322",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111699359800983552/W5Qy4Ll-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2522,
+          "following_count": 1554,
+          "like_count": 1703,
+          "listed_count": 0,
+          "media_count": 535,
+          "tweet_count": 1205
+        },
+        "url": "https://t.co/6xWtOnP2Ry",
+        "username": "MeridianDspatch",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,551 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120652078678966272",
+        "3_2120652078687346688",
+        "3_2120652145003573248",
+        "3_2120652176687251456"
+      ],
+      "media_source_tweet_id": [
+        "2120652330291122526",
+        "2120652330291122526",
+        "2120652330291122526",
+        "2120652330291122526"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Piano",
+          "id": "1432716806444093440",
+          "name": "Synthesizer"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Musical Instruments",
+          "id": "1131990542198247424",
+          "name": "Musical instruments"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Piano",
+          "id": "1432716806444093440",
+          "name": "Synthesizer"
+        }
+      }
+    ],
+    "conversation_id": "2120757536974635279",
+    "created_at": "2026-11-12T05:56:13.000Z",
+    "display_text_range": [
+      0,
+      62
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T06:56:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120757536974635279"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1902330313252204545",
+          "start": 3,
+          "username": "phapha_reiteto"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/JBVB9Kydb6",
+          "end": 62,
+          "expanded_url": "https://x.com/phapha_reiteto/status/2120652330291122526/photo/1",
+          "media_key": "3_2120652078678966272",
+          "start": 39,
+          "url": "https://t.co/JBVB9Kydb6"
+        },
+        {
+          "display_url": "pic.x.com/JBVB9Kydb6",
+          "end": 62,
+          "expanded_url": "https://x.com/phapha_reiteto/status/2120652330291122526/photo/1",
+          "media_key": "3_2120652078687346688",
+          "start": 39,
+          "url": "https://t.co/JBVB9Kydb6"
+        },
+        {
+          "display_url": "pic.x.com/JBVB9Kydb6",
+          "end": 62,
+          "expanded_url": "https://x.com/phapha_reiteto/status/2120652330291122526/photo/1",
+          "media_key": "3_2120652145003573248",
+          "start": 39,
+          "url": "https://t.co/JBVB9Kydb6"
+        },
+        {
+          "display_url": "pic.x.com/JBVB9Kydb6",
+          "end": 62,
+          "expanded_url": "https://x.com/phapha_reiteto/status/2120652330291122526/photo/1",
+          "media_key": "3_2120652176687251456",
+          "start": 39,
+          "url": "https://t.co/JBVB9Kydb6"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120757536974635279",
+    "lang": "und",
+    "media_metadata": [
+      {
+        "media_key": "3_2120652078678966272"
+      },
+      {
+        "media_key": "3_2120652078687346688"
+      },
+      {
+        "media_key": "3_2120652145003573248"
+      },
+      {
+        "media_key": "3_2120652176687251456"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 125
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120652330291122526",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @phapha_reiteto: Synthesizer V teto https://t.co/JBVB9Kydb6"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1341,
+        "media_key": "3_2120652078678966272",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW4R1HHagAAY05q.jpg",
+        "width": 1259
+      },
+      {
+        "height": 1591,
+        "media_key": "3_2120652078687346688",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW4R1HJaYAAA0nI.jpg",
+        "width": 1444
+      },
+      {
+        "height": 876,
+        "media_key": "3_2120652145003573248",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW4R4-MbsAA6cU_.jpg",
+        "width": 882
+      },
+      {
+        "height": 1222,
+        "media_key": "3_2120652176687251456",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW4R60OaQAAauWf.jpg",
+        "width": 1270
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120652078678966272",
+            "3_2120652078687346688",
+            "3_2120652145003573248",
+            "3_2120652176687251456"
+          ],
+          "media_source_tweet_id": [
+            "2120652330291122526",
+            "2120652330291122526",
+            "2120652330291122526",
+            "2120652330291122526"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Piano",
+              "id": "1432716806444093440",
+              "name": "Synthesizer"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Musical Instruments",
+              "id": "1131990542198247424",
+              "name": "Musical instruments"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Piano",
+              "id": "1432716806444093440",
+              "name": "Synthesizer"
+            }
+          }
+        ],
+        "conversation_id": "2120757536974635279",
+        "created_at": "2026-11-12T05:56:13.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T06:56:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120757536974635279"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1902330313252204545",
+              "start": 3,
+              "username": "phapha_reiteto"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/JBVB9Kydb6",
+              "end": 62,
+              "expanded_url": "https://x.com/phapha_reiteto/status/2120652330291122526/photo/1",
+              "media_key": "3_2120652078678966272",
+              "start": 39,
+              "url": "https://t.co/JBVB9Kydb6"
+            },
+            {
+              "display_url": "pic.x.com/JBVB9Kydb6",
+              "end": 62,
+              "expanded_url": "https://x.com/phapha_reiteto/status/2120652330291122526/photo/1",
+              "media_key": "3_2120652078687346688",
+              "start": 39,
+              "url": "https://t.co/JBVB9Kydb6"
+            },
+            {
+              "display_url": "pic.x.com/JBVB9Kydb6",
+              "end": 62,
+              "expanded_url": "https://x.com/phapha_reiteto/status/2120652330291122526/photo/1",
+              "media_key": "3_2120652145003573248",
+              "start": 39,
+              "url": "https://t.co/JBVB9Kydb6"
+            },
+            {
+              "display_url": "pic.x.com/JBVB9Kydb6",
+              "end": 62,
+              "expanded_url": "https://x.com/phapha_reiteto/status/2120652330291122526/photo/1",
+              "media_key": "3_2120652176687251456",
+              "start": 39,
+              "url": "https://t.co/JBVB9Kydb6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120757536974635279",
+        "lang": "und",
+        "media_metadata": [
+          {
+            "media_key": "3_2120652078678966272"
+          },
+          {
+            "media_key": "3_2120652078687346688"
+          },
+          {
+            "media_key": "3_2120652145003573248"
+          },
+          {
+            "media_key": "3_2120652176687251456"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 125
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120652330291122526",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @phapha_reiteto: Synthesizer V teto https://t.co/JBVB9Kydb6"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120652078678966272",
+            "3_2120652078687346688",
+            "3_2120652145003573248",
+            "3_2120652176687251456"
+          ]
+        },
+        "author_id": "1902330313252204545",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Piano",
+              "id": "1432716806444093440",
+              "name": "Synthesizer"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Musical Instruments",
+              "id": "1131990542198247424",
+              "name": "Musical instruments"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Piano",
+              "id": "1432716806444093440",
+              "name": "Synthesizer"
+            }
+          }
+        ],
+        "conversation_id": "2120652330291122526",
+        "created_at": "2026-11-11T22:58:10.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T23:58:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120652330291122526"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/JBVB9Kydb6",
+              "end": 42,
+              "expanded_url": "https://x.com/phapha_reiteto/status/2120652330291122526/photo/1",
+              "media_key": "3_2120652078678966272",
+              "start": 19,
+              "url": "https://t.co/JBVB9Kydb6"
+            },
+            {
+              "display_url": "pic.x.com/JBVB9Kydb6",
+              "end": 42,
+              "expanded_url": "https://x.com/phapha_reiteto/status/2120652330291122526/photo/1",
+              "media_key": "3_2120652078687346688",
+              "start": 19,
+              "url": "https://t.co/JBVB9Kydb6"
+            },
+            {
+              "display_url": "pic.x.com/JBVB9Kydb6",
+              "end": 42,
+              "expanded_url": "https://x.com/phapha_reiteto/status/2120652330291122526/photo/1",
+              "media_key": "3_2120652145003573248",
+              "start": 19,
+              "url": "https://t.co/JBVB9Kydb6"
+            },
+            {
+              "display_url": "pic.x.com/JBVB9Kydb6",
+              "end": 42,
+              "expanded_url": "https://x.com/phapha_reiteto/status/2120652330291122526/photo/1",
+              "media_key": "3_2120652176687251456",
+              "start": 19,
+              "url": "https://t.co/JBVB9Kydb6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120652330291122526",
+        "lang": "und",
+        "media_metadata": [
+          {
+            "media_key": "3_2120652078678966272"
+          },
+          {
+            "media_key": "3_2120652078687346688"
+          },
+          {
+            "media_key": "3_2120652145003573248"
+          },
+          {
+            "media_key": "3_2120652176687251456"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 205,
+          "impression_count": 7011,
+          "like_count": 1770,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 125
+        },
+        "reply_settings": "everyone",
+        "text": "Synthesizer V teto https://t.co/JBVB9Kydb6"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/CheeseGhostfox",
+                "end": 23,
+                "expanded_url": "https://github.com/CheeseGhostfox",
+                "start": 0,
+                "url": "https://t.co/COn8ugIjyQ"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2120757536974635279",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1928,
+          "following_count": 1579,
+          "like_count": 29740,
+          "listed_count": 5,
+          "media_count": 939,
+          "tweet_count": 8611
+        },
+        "url": "https://t.co/COn8ugIjyQ",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-19T12:04:44.000Z",
+        "description": "1살(레이)과 31살(테토)인 두 소녀의 연애를 그리고 있습니다",
+        "id": "1902330313252204545",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120653431711117737",
+        "name": "퍄퍄",
+        "pinned_tweet_id": "2111288453757587674",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1902330313252204545/1792934114",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104012905704456192/oU88EeZh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1989,
+          "following_count": 400,
+          "like_count": 34728,
+          "listed_count": 6,
+          "media_count": 377,
+          "tweet_count": 9597
+        },
+        "url": "",
+        "username": "phapha_reiteto",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

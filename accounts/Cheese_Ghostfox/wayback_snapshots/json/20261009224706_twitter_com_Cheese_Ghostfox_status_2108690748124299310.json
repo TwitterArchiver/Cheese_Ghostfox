@@ -1,0 +1,320 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108175070212567040"
+      ],
+      "media_source_tweet_id": [
+        "2108175077166760094"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "conversation_id": "2108690748124299310",
+    "created_at": "2026-10-09T22:47:06.000Z",
+    "display_text_range": [
+      0,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T23:47:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108690748124299310"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1261983663513690112",
+          "start": 3,
+          "username": "utugianone"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/pnjS6rHiDu",
+          "end": 39,
+          "expanded_url": "https://x.com/utugianone/status/2108175077166760094/photo/1",
+          "media_key": "3_2108175070212567040",
+          "start": 16,
+          "url": "https://t.co/pnjS6rHiDu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108690748124299310",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2108175070212567040"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 467
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108175077166760094",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @utugianone: https://t.co/pnjS6rHiDu"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1278,
+        "media_key": "3_2108175070212567040",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUG-DohasAAs4ET.jpg",
+        "width": 930
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108175070212567040"
+          ],
+          "media_source_tweet_id": [
+            "2108175077166760094"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "conversation_id": "2108690748124299310",
+        "created_at": "2026-10-09T22:47:06.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T23:47:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108690748124299310"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1261983663513690112",
+              "start": 3,
+              "username": "utugianone"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/pnjS6rHiDu",
+              "end": 39,
+              "expanded_url": "https://x.com/utugianone/status/2108175077166760094/photo/1",
+              "media_key": "3_2108175070212567040",
+              "start": 16,
+              "url": "https://t.co/pnjS6rHiDu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108690748124299310",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2108175070212567040"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 467
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108175077166760094",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @utugianone: https://t.co/pnjS6rHiDu"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108175070212567040"
+          ]
+        },
+        "author_id": "1261983663513690112",
+        "conversation_id": "2108175077166760094",
+        "created_at": "2026-10-08T12:38:01.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T13:38:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108175077166760094"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/pnjS6rHiDu",
+              "end": 23,
+              "expanded_url": "https://x.com/utugianone/status/2108175077166760094/photo/1",
+              "media_key": "3_2108175070212567040",
+              "start": 0,
+              "url": "https://t.co/pnjS6rHiDu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108175077166760094",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2108175070212567040"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1281,
+          "impression_count": 80101,
+          "like_count": 11507,
+          "quote_count": 11,
+          "reply_count": 18,
+          "retweet_count": 467
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/pnjS6rHiDu"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/CheeseGhostfox",
+                "end": 23,
+                "expanded_url": "https://github.com/CheeseGhostfox",
+                "start": 0,
+                "url": "https://t.co/COn8ugIjyQ"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2108690748124299310",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1851,
+          "following_count": 1545,
+          "like_count": 26902,
+          "listed_count": 6,
+          "media_count": 891,
+          "tweet_count": 8121
+        },
+        "url": "https://t.co/COn8ugIjyQ",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-05-17T11:35:32.000Z",
+        "description": "湿度の高い悪魔ですㅤ◆fanbox ( https://t.co/a4m1SYAK6g ) ◆歌 （@anyo_uta ）◆無断転載.AI学習.絵使用禁止",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 59,
+                "start": 50,
+                "username": "anyo_uta"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "utugianone.fanbox.cc",
+                "end": 43,
+                "expanded_url": "http://utugianone.fanbox.cc",
+                "start": 20,
+                "url": "https://t.co/a4m1SYAK6g"
+              }
+            ]
+          }
+        },
+        "id": "1261983663513690112",
+        "is_identity_verified": false,
+        "location": "未成年だめ",
+        "most_recent_tweet_id": "2108452563108696201",
+        "name": "空木あのね",
+        "pinned_tweet_id": "1946851878043824440",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1261983663513690112/1708006320",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2012877181081272321/F9BJs6BM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 103164,
+          "following_count": 364,
+          "like_count": 4428,
+          "listed_count": 555,
+          "media_count": 805,
+          "tweet_count": 15638
+        },
+        "url": "",
+        "username": "utugianone",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

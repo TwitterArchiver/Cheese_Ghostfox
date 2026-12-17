@@ -1,0 +1,372 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2132704901298102272"
+      ],
+      "media_source_tweet_id": [
+        "2132705397605900425"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2133027734800720169",
+    "created_at": "2026-12-16T02:33:36.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-16T03:33:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133027734800720169"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1851608981271420929",
+          "start": 3,
+          "username": "niulaibaola"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/JZDc2MVpLZ",
+          "end": 44,
+          "expanded_url": "https://x.com/niulaibaola/status/2132705397605900425/video/1",
+          "media_key": "13_2132704901298102272",
+          "start": 21,
+          "url": "https://t.co/JZDc2MVpLZ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133027734800720169",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2132704901298102272"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 54
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132705397605900425",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @niulaibaola: 有牛啊 https://t.co/JZDc2MVpLZ"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 138112,
+        "height": 1080,
+        "media_key": "13_2132704901298102272",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2132704901298102272/img/YISqYIoEoThRCNl_.jpg",
+        "public_metrics": {
+          "view_count": 25962
+        },
+        "type": "video",
+        "variants": [
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2132704901298102272/pl/c9c6JNdgtoLWQmtt.m3u8"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2132704901298102272/vid/avc1/480x270/fecWIE5hvCMgv4wu.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2132704901298102272/vid/avc1/1280x720/9GZxqyp9vBQWaNCg.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2132704901298102272/vid/avc1/1920x1080/9HyM3C2-DPm5Kvas.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2132704901298102272/vid/avc1/640x360/R-ioljpPoFTwu9CN.mp4"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2132704901298102272"
+          ],
+          "media_source_tweet_id": [
+            "2132705397605900425"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2133027734800720169",
+        "created_at": "2026-12-16T02:33:36.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T03:33:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133027734800720169"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1851608981271420929",
+              "start": 3,
+              "username": "niulaibaola"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/JZDc2MVpLZ",
+              "end": 44,
+              "expanded_url": "https://x.com/niulaibaola/status/2132705397605900425/video/1",
+              "media_key": "13_2132704901298102272",
+              "start": 21,
+              "url": "https://t.co/JZDc2MVpLZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133027734800720169",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2132704901298102272"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 54
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132705397605900425",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @niulaibaola: 有牛啊 https://t.co/JZDc2MVpLZ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2132704901298102272"
+          ]
+        },
+        "author_id": "1851608981271420929",
+        "conversation_id": "2132705397605900425",
+        "created_at": "2026-12-15T05:12:45.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T06:12:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132705397605900425"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/JZDc2MVpLZ",
+              "end": 27,
+              "expanded_url": "https://x.com/niulaibaola/status/2132705397605900425/video/1",
+              "media_key": "13_2132704901298102272",
+              "start": 4,
+              "url": "https://t.co/JZDc2MVpLZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132705397605900425",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2132704901298102272"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 292,
+          "impression_count": 45947,
+          "like_count": 765,
+          "quote_count": 6,
+          "reply_count": 16,
+          "retweet_count": 54
+        },
+        "reply_settings": "everyone",
+        "text": "有牛啊 https://t.co/JZDc2MVpLZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "afdian.com/a/KiriakigawaN…",
+                "end": 23,
+                "expanded_url": "https://afdian.com/a/KiriakigawaNozomi",
+                "start": 0,
+                "url": "https://t.co/B6FMQpNXft"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2133027734800720169",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1965,
+          "following_count": 1595,
+          "like_count": 33516,
+          "listed_count": 5,
+          "media_count": 1010,
+          "tweet_count": 9218
+        },
+        "url": "https://t.co/B6FMQpNXft",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-30T12:56:06.000Z",
+        "description": "#DeepSeek #AI\n$大肥鱼\n0x22cc04d8d201eeaecbace9ce91c5ef117f167777",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 9,
+                "start": 0,
+                "tag": "DeepSeek"
+              },
+              {
+                "end": 13,
+                "start": 10,
+                "tag": "AI"
+              }
+            ]
+          }
+        },
+        "id": "1851608981271420929",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132994604823953816",
+        "name": "焰火",
+        "pinned_tweet_id": "2118928847425159445",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1851608981271420929/1788518984",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111826165304573952/-uTKGthv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4450,
+          "following_count": 7137,
+          "like_count": 3591,
+          "listed_count": 8,
+          "media_count": 717,
+          "tweet_count": 1417
+        },
+        "url": "",
+        "username": "niulaibaola",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

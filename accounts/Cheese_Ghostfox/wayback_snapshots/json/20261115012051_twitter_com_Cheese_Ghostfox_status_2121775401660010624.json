@@ -1,0 +1,342 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2121573023228817408"
+      ],
+      "media_source_tweet_id": [
+        "2121573952497832340"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "conversation_id": "2121775401660010624",
+    "created_at": "2026-11-15T01:20:51.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T02:20:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121775401660010624"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1263026940446773248",
+          "start": 3,
+          "username": "Mitsukii_hoshi"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/5KkaIJkuOW",
+          "end": 43,
+          "expanded_url": "https://x.com/Mitsukii_hoshi/status/2121573952497832340/video/1",
+          "media_key": "13_2121573023228817408",
+          "start": 20,
+          "url": "https://t.co/5KkaIJkuOW"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121775401660010624",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2121573023228817408"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 838
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121573952497832340",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Mitsukii_hoshi: https://t.co/5KkaIJkuOW"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 59906,
+        "height": 1440,
+        "media_key": "13_2121573023228817408",
+        "preview_image_url": "https://pbs.twimg.com/media/HXFXbOLbYAAtomP.jpg",
+        "public_metrics": {
+          "view_count": 52953
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121573023228817408/vid/avc1/480x640/5c4VZibkjLyzCJ52.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2121573023228817408/pl/L8sN9jYsl1SzUDcx.m3u8"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121573023228817408/vid/avc1/320x426/Gwal3Faa4X3VWWNf.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121573023228817408/vid/avc1/1080x1440/ha3-a61FwLRp7H7h.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121573023228817408/vid/avc1/720x960/Ggz7gbDnvZELvDCm.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121573023228817408"
+          ],
+          "media_source_tweet_id": [
+            "2121573952497832340"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "conversation_id": "2121775401660010624",
+        "created_at": "2026-11-15T01:20:51.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T02:20:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121775401660010624"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1263026940446773248",
+              "start": 3,
+              "username": "Mitsukii_hoshi"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/5KkaIJkuOW",
+              "end": 43,
+              "expanded_url": "https://x.com/Mitsukii_hoshi/status/2121573952497832340/video/1",
+              "media_key": "13_2121573023228817408",
+              "start": 20,
+              "url": "https://t.co/5KkaIJkuOW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121775401660010624",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2121573023228817408"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 838
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121573952497832340",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Mitsukii_hoshi: https://t.co/5KkaIJkuOW"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121573023228817408"
+          ]
+        },
+        "author_id": "1263026940446773248",
+        "conversation_id": "2121573952497832340",
+        "created_at": "2026-11-14T12:00:21.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T13:00:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121573952497832340"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/5KkaIJkuOW",
+              "end": 23,
+              "expanded_url": "https://x.com/Mitsukii_hoshi/status/2121573952497832340/video/1",
+              "media_key": "13_2121573023228817408",
+              "start": 0,
+              "url": "https://t.co/5KkaIJkuOW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121573952497832340",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2121573023228817408"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 4559,
+          "impression_count": 114435,
+          "like_count": 10414,
+          "quote_count": 5,
+          "reply_count": 62,
+          "retweet_count": 838
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/5KkaIJkuOW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/CheeseGhostfox",
+                "end": 23,
+                "expanded_url": "https://github.com/CheeseGhostfox",
+                "start": 0,
+                "url": "https://t.co/COn8ugIjyQ"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2121775401660010624",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1934,
+          "following_count": 1583,
+          "like_count": 29998,
+          "listed_count": 5,
+          "media_count": 943,
+          "tweet_count": 8639
+        },
+        "url": "https://t.co/COn8ugIjyQ",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-05-20T08:41:35.000Z",
+        "description": "NSFW🔞 | Cosplayer🩵 | No other accounts",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/Mitsukiihoshi",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/Mitsukiihoshi",
+                "start": 0,
+                "url": "https://t.co/VQk6lNoM1o"
+              }
+            ]
+          }
+        },
+        "id": "1263026940446773248",
+        "is_identity_verified": false,
+        "location": "Fansly/Fansone➡️",
+        "most_recent_tweet_id": "2121646332796674271",
+        "name": "星野みつき✨",
+        "pinned_tweet_id": "2121573952497832340",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1263026940446773248/1772649044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079191634399637504/UAfrCG1l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 149707,
+          "following_count": 1027,
+          "like_count": 9851,
+          "listed_count": 585,
+          "media_count": 33,
+          "tweet_count": 564
+        },
+        "url": "https://t.co/VQk6lNoM1o",
+        "username": "Mitsukii_hoshi",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,411 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114360978779619328",
+        "3_2114360996727025665"
+      ],
+      "media_source_tweet_id": [
+        "2114361062363664570",
+        "2114361062363664570"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "conversation_id": "2114488255915884854",
+    "created_at": "2026-10-25T22:44:20.000Z",
+    "display_text_range": [
+      0,
+      73
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T23:44:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114488255915884854"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 30,
+          "start": 24,
+          "tag": "China"
+        },
+        {
+          "end": 38,
+          "start": 31,
+          "tag": "Turkey"
+        },
+        {
+          "end": 44,
+          "start": 39,
+          "tag": "中国网友"
+        },
+        {
+          "end": 49,
+          "start": 45,
+          "tag": "土耳其"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1668556577786462213",
+          "start": 3,
+          "username": "yangsanqia28377"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/rMVMneUa8E",
+          "end": 73,
+          "expanded_url": "https://x.com/yangsanqia28377/status/2114361062363664570/photo/1",
+          "media_key": "3_2114360978779619328",
+          "start": 50,
+          "url": "https://t.co/rMVMneUa8E"
+        },
+        {
+          "display_url": "pic.x.com/rMVMneUa8E",
+          "end": 73,
+          "expanded_url": "https://x.com/yangsanqia28377/status/2114361062363664570/photo/1",
+          "media_key": "3_2114360996727025665",
+          "start": 50,
+          "url": "https://t.co/rMVMneUa8E"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114488255915884854",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2114360978779619328"
+      },
+      {
+        "media_key": "3_2114360996727025665"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114361062363664570",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @yangsanqia28377: 合理\n#China #Turkey #中国网友 #土耳其 https://t.co/rMVMneUa8E"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1143,
+        "media_key": "3_2114360978779619328",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVe4G5sbQAAZNDe.jpg",
+        "width": 690
+      },
+      {
+        "height": 1172,
+        "media_key": "3_2114360996727025665",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVe4H8ja8AEBm2P.jpg",
+        "width": 690
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114360978779619328",
+            "3_2114360996727025665"
+          ],
+          "media_source_tweet_id": [
+            "2114361062363664570",
+            "2114361062363664570"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "conversation_id": "2114488255915884854",
+        "created_at": "2026-10-25T22:44:20.000Z",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T23:44:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114488255915884854"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 30,
+              "start": 24,
+              "tag": "China"
+            },
+            {
+              "end": 38,
+              "start": 31,
+              "tag": "Turkey"
+            },
+            {
+              "end": 44,
+              "start": 39,
+              "tag": "中国网友"
+            },
+            {
+              "end": 49,
+              "start": 45,
+              "tag": "土耳其"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1668556577786462213",
+              "start": 3,
+              "username": "yangsanqia28377"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/rMVMneUa8E",
+              "end": 73,
+              "expanded_url": "https://x.com/yangsanqia28377/status/2114361062363664570/photo/1",
+              "media_key": "3_2114360978779619328",
+              "start": 50,
+              "url": "https://t.co/rMVMneUa8E"
+            },
+            {
+              "display_url": "pic.x.com/rMVMneUa8E",
+              "end": 73,
+              "expanded_url": "https://x.com/yangsanqia28377/status/2114361062363664570/photo/1",
+              "media_key": "3_2114360996727025665",
+              "start": 50,
+              "url": "https://t.co/rMVMneUa8E"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114488255915884854",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2114360978779619328"
+          },
+          {
+            "media_key": "3_2114360996727025665"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114361062363664570",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @yangsanqia28377: 合理\n#China #Turkey #中国网友 #土耳其 https://t.co/rMVMneUa8E"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114360978779619328",
+            "3_2114360996727025665"
+          ]
+        },
+        "author_id": "1668556577786462213",
+        "conversation_id": "2114361062363664570",
+        "created_at": "2026-10-25T14:18:54.000Z",
+        "display_text_range": [
+          0,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T15:18:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114361062363664570"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 9,
+              "start": 3,
+              "tag": "China"
+            },
+            {
+              "end": 17,
+              "start": 10,
+              "tag": "Turkey"
+            },
+            {
+              "end": 23,
+              "start": 18,
+              "tag": "中国网友"
+            },
+            {
+              "end": 28,
+              "start": 24,
+              "tag": "土耳其"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/rMVMneUa8E",
+              "end": 52,
+              "expanded_url": "https://x.com/yangsanqia28377/status/2114361062363664570/photo/1",
+              "media_key": "3_2114360978779619328",
+              "start": 29,
+              "url": "https://t.co/rMVMneUa8E"
+            },
+            {
+              "display_url": "pic.x.com/rMVMneUa8E",
+              "end": 52,
+              "expanded_url": "https://x.com/yangsanqia28377/status/2114361062363664570/photo/1",
+              "media_key": "3_2114360996727025665",
+              "start": 29,
+              "url": "https://t.co/rMVMneUa8E"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114361062363664570",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2114360978779619328"
+          },
+          {
+            "media_key": "3_2114360996727025665"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 18,
+          "impression_count": 28493,
+          "like_count": 84,
+          "quote_count": 0,
+          "reply_count": 9,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "合理\n#China #Turkey #中国网友 #土耳其 https://t.co/rMVMneUa8E"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/CheeseGhostfox",
+                "end": 23,
+                "expanded_url": "https://github.com/CheeseGhostfox",
+                "start": 0,
+                "url": "https://t.co/COn8ugIjyQ"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2114488255915884854",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1906,
+          "following_count": 1558,
+          "like_count": 28296,
+          "listed_count": 6,
+          "media_count": 917,
+          "tweet_count": 8402
+        },
+        "url": "https://t.co/COn8ugIjyQ",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-13T09:51:11.000Z",
+        "description": "我与 AI 周旋久，宁做我。\n在 X 边起号，边研究涨粉、流量和收益。",
+        "id": "1668556577786462213",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114386708573966754",
+        "name": "杨三千",
+        "pinned_tweet_id": "2109301592700920252",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1668556577786462213/1791777316",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1960330431066447872/_k8MW7Ka_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3637,
+          "following_count": 3322,
+          "like_count": 4570,
+          "listed_count": 2,
+          "media_count": 717,
+          "tweet_count": 3831
+        },
+        "url": "",
+        "username": "yangsanqia28377",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,432 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2113958278418030592"
+      ],
+      "media_source_tweet_id": [
+        "2113958299125399712"
+      ]
+    },
+    "author_id": "1620506107306479617",
+    "conversation_id": "2114005885861409110",
+    "created_at": "2026-10-24T14:47:34.000Z",
+    "display_text_range": [
+      0,
+      68
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T15:47:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114005885861409110"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1508138078069788682",
+          "start": 3,
+          "username": "LRxinns"
+        },
+        {
+          "end": 25,
+          "id": "1944768657403551744",
+          "start": 13,
+          "username": "APPLE871355"
+        },
+        {
+          "end": 41,
+          "id": "1918274202580467713",
+          "start": 26,
+          "username": "CyberKanjousen"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/buCEYw7nHg",
+          "end": 68,
+          "expanded_url": "https://x.com/LRxinns/status/2113958299125399712/photo/1",
+          "media_key": "3_2113958278418030592",
+          "start": 45,
+          "url": "https://t.co/buCEYw7nHg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114005885861409110",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2113958278418030592"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113958299125399712",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @LRxinns: @APPLE871355 @CyberKanjousen 不赖 https://t.co/buCEYw7nHg"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2113958278418030592",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVZJ2p8aYAAzMAN.jpg",
+        "width": 3058
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113958278418030592"
+          ],
+          "media_source_tweet_id": [
+            "2113958299125399712"
+          ]
+        },
+        "author_id": "1620506107306479617",
+        "conversation_id": "2114005885861409110",
+        "created_at": "2026-10-24T14:47:34.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T15:47:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114005885861409110"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1508138078069788682",
+              "start": 3,
+              "username": "LRxinns"
+            },
+            {
+              "end": 25,
+              "id": "1944768657403551744",
+              "start": 13,
+              "username": "APPLE871355"
+            },
+            {
+              "end": 41,
+              "id": "1918274202580467713",
+              "start": 26,
+              "username": "CyberKanjousen"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/buCEYw7nHg",
+              "end": 68,
+              "expanded_url": "https://x.com/LRxinns/status/2113958299125399712/photo/1",
+              "media_key": "3_2113958278418030592",
+              "start": 45,
+              "url": "https://t.co/buCEYw7nHg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114005885861409110",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113958278418030592"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113958299125399712",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @LRxinns: @APPLE871355 @CyberKanjousen 不赖 https://t.co/buCEYw7nHg"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113958278418030592"
+          ]
+        },
+        "author_id": "1508138078069788682",
+        "conversation_id": "2113892748894060673",
+        "created_at": "2026-10-24T11:38:28.000Z",
+        "display_text_range": [
+          29,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T12:38:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113958299125399712"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1944768657403551744",
+              "start": 0,
+              "username": "APPLE871355"
+            },
+            {
+              "end": 28,
+              "id": "1918274202580467713",
+              "start": 13,
+              "username": "CyberKanjousen"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/buCEYw7nHg",
+              "end": 55,
+              "expanded_url": "https://x.com/LRxinns/status/2113958299125399712/photo/1",
+              "media_key": "3_2113958278418030592",
+              "start": 32,
+              "url": "https://t.co/buCEYw7nHg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113958299125399712",
+        "in_reply_to_user_id": "1944768657403551744",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113958278418030592"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1171,
+          "like_count": 19,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113928841119051868",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@APPLE871355 @CyberKanjousen 不赖 https://t.co/buCEYw7nHg"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/CheeseGhostfox",
+                "end": 23,
+                "expanded_url": "https://github.com/CheeseGhostfox",
+                "start": 0,
+                "url": "https://t.co/COn8ugIjyQ"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2114005885861409110",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1905,
+          "following_count": 1559,
+          "like_count": 28203,
+          "listed_count": 6,
+          "media_count": 916,
+          "tweet_count": 8387
+        },
+        "url": "https://t.co/COn8ugIjyQ",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-03-27T17:46:19.000Z",
+        "description": "◆ 分享一些可爱的东西，以及碎碎念。\n◆ 点击我的置顶推文，查看我的政治倾向，以免发生不必要的争吵，谢谢您。\n◆ 和其它语言的用户交流的时候，我会有意地调整我的措辞，并尝试将一些专有名词（例如角色名字）替换成英文名，确保全世界的人都可以看懂。欢迎和我聊天！",
+        "id": "1508138078069788682",
+        "is_identity_verified": false,
+        "location": "某个拥有一个叛乱省的国家",
+        "most_recent_tweet_id": "2113958299125399712",
+        "name": "Rx1nnS",
+        "pinned_tweet_id": "1733113155692478962",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1508146870983569408/Hma2rb4m_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 22,
+          "following_count": 124,
+          "like_count": 4182,
+          "listed_count": 1,
+          "media_count": 63,
+          "tweet_count": 866
+        },
+        "url": "",
+        "username": "LRxinns",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-14T14:39:26.000Z",
+        "description": "",
+        "id": "1944768657403551744",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113981318174269936",
+        "name": "暴雨梨花詩",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1944768657403551744/1792835255",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113930391904284673/DD5yMCY0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 13,
+          "like_count": 3,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 9
+        },
+        "url": "",
+        "username": "APPLE871355",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-02T12:00:51.000Z",
+        "description": "中国人 | 男 | CN/EN/JP | 女装大好き | 猫猫\n日语号：@NihonKanjousen\n環友的 AI 中转站：https://t.co/OPEJHE1514\n给我钱：https://t.co/OB4bJVjpNC\n发邮箱：cyber@kanjousen.com",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 51,
+                "start": 36,
+                "username": "NihonKanjousen"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "keda8.ai/kanjousen",
+                "end": 86,
+                "expanded_url": "https://keda8.ai/kanjousen",
+                "start": 63,
+                "url": "https://t.co/OPEJHE1514"
+              },
+              {
+                "display_url": "kanjousen.com/s",
+                "end": 114,
+                "expanded_url": "https://kanjousen.com/s",
+                "start": 91,
+                "url": "https://t.co/OB4bJVjpNC"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kanjousen.com",
+                "end": 23,
+                "expanded_url": "https://kanjousen.com",
+                "start": 0,
+                "url": "https://t.co/s9lflnL0nr"
+              }
+            ]
+          }
+        },
+        "id": "1918274202580467713",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2113998506621055476",
+        "name": "サイバー環状線",
+        "pinned_tweet_id": "2061036992599925240",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1918274202580467713/1792761860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104975397016219648/zuGLMOkY_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 23728,
+          "following_count": 908,
+          "like_count": 38322,
+          "listed_count": 37,
+          "media_count": 3759,
+          "tweet_count": 15230
+        },
+        "url": "https://t.co/s9lflnL0nr",
+        "username": "CyberKanjousen",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

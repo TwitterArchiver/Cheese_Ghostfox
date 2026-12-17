@@ -1,0 +1,389 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1620506107306479617",
+    "conversation_id": "2128617096003350710",
+    "created_at": "2026-12-03T22:27:18.000Z",
+    "display_text_range": [
+      0,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T23:27:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2128617096003350710"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Moutai_H_Maple…",
+          "end": 57,
+          "expanded_url": "https://twitter.com/Moutai_H_Maple/status/2128439267009741005",
+          "start": 34,
+          "url": "https://t.co/4GbpzVzUeA"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128617096003350710",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128439267009741005",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "狐的行事方针就是在不给他人造成物理上实质困扰的前提下法无禁止皆可为 https://t.co/4GbpzVzUeA"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1942,
+        "media_key": "3_2128439248487669761",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYm8ODQbYAEAQzL.jpg",
+        "width": 1248
+      },
+      {
+        "height": 2056,
+        "media_key": "3_2128439252765782016",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYm8OTMaMAAzYzJ.jpg",
+        "width": 1248
+      },
+      {
+        "height": 1991,
+        "media_key": "3_2128439256700121088",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYm8Oh2bcAA2awr.jpg",
+        "width": 1248
+      },
+      {
+        "height": 2007,
+        "media_key": "3_2128439259816407041",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYm8OtdaMAEQ83n.jpg",
+        "width": 1248
+      },
+      {
+        "height": 2610,
+        "media_key": "3_2128439263301894144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYm8O6cagAAZdSW.jpg",
+        "width": 1248
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1620506107306479617",
+        "conversation_id": "2128617096003350710",
+        "created_at": "2026-12-03T22:27:18.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T23:27:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128617096003350710"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Moutai_H_Maple…",
+              "end": 57,
+              "expanded_url": "https://twitter.com/Moutai_H_Maple/status/2128439267009741005",
+              "start": 34,
+              "url": "https://t.co/4GbpzVzUeA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128617096003350710",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128439267009741005",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "狐的行事方针就是在不给他人造成物理上实质困扰的前提下法无禁止皆可为 https://t.co/4GbpzVzUeA"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128439248487669761",
+            "3_2128439252765782016",
+            "3_2128439256700121088",
+            "3_2128439259816407041",
+            "3_2128439263301894144"
+          ]
+        },
+        "author_id": "1561753484512612353",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2128439267009741005",
+        "created_at": "2026-12-03T10:40:40.000Z",
+        "display_text_range": [
+          0,
+          122
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T11:40:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128439267009741005"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Apd1yVCmlj",
+              "end": 146,
+              "expanded_url": "https://x.com/Moutai_H_Maple/status/2128439267009741005/photo/1",
+              "media_key": "3_2128439248487669761",
+              "start": 123,
+              "url": "https://t.co/Apd1yVCmlj"
+            },
+            {
+              "display_url": "pic.x.com/Apd1yVCmlj",
+              "end": 146,
+              "expanded_url": "https://x.com/Moutai_H_Maple/status/2128439267009741005/photo/2",
+              "media_key": "3_2128439252765782016",
+              "start": 123,
+              "url": "https://t.co/Apd1yVCmlj"
+            },
+            {
+              "display_url": "pic.x.com/Apd1yVCmlj",
+              "end": 146,
+              "expanded_url": "https://x.com/Moutai_H_Maple/status/2128439267009741005/photo/3",
+              "media_key": "3_2128439256700121088",
+              "start": 123,
+              "url": "https://t.co/Apd1yVCmlj"
+            },
+            {
+              "display_url": "pic.x.com/Apd1yVCmlj",
+              "end": 146,
+              "expanded_url": "https://x.com/Moutai_H_Maple/status/2128439267009741005/photo/4",
+              "media_key": "3_2128439259816407041",
+              "start": 123,
+              "url": "https://t.co/Apd1yVCmlj"
+            },
+            {
+              "display_url": "pic.x.com/Apd1yVCmlj",
+              "end": 146,
+              "expanded_url": "https://x.com/Moutai_H_Maple/status/2128439267009741005/photo/5",
+              "media_key": "3_2128439263301894144",
+              "start": 123,
+              "url": "https://t.co/Apd1yVCmlj"
+            },
+            {
+              "display_url": "x.com/nil_yume/statu…",
+              "end": 170,
+              "expanded_url": "https://twitter.com/nil_yume/status/2128393950516097117",
+              "start": 147,
+              "url": "https://t.co/bfIS9RLdSX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128439267009741005",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128439248487669761"
+          },
+          {
+            "media_key": "3_2128439252765782016"
+          },
+          {
+            "media_key": "3_2128439256700121088"
+          },
+          {
+            "media_key": "3_2128439259816407041"
+          },
+          {
+            "media_key": "3_2128439263301894144"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "我能明显感觉到，日本和一些亚洲国家对“公共场合”的定义和欧美国家是相反的。\n\n我举个例子，很多人去日本大街上站着玩手机，后面会有人说“别挡路，社区是公共场合，是给所有人的。不是给你的，你不能想站多久站多久。”\n\n但是我本人是长期生活在加拿大的。\n加拿大公园里就是你想在这里躺着站着，玩吉他做音乐演讲，出cos随便你，你爱干嘛干嘛。\n\n因为“社区是公共的，是所有人的，每个人都可以公开的最大化展示自己，只要不影响别人”。\n\n就我感觉，日本这种“公共”像是在用一个抽象的“集体”去压制每个个体，而非是“每个人的自由发展是一切人的自由发展的条件。”\n\n而中国的公共社区则同时有上述两种形态，但就我来看，很多时候“包容”来自于居民对执法权的“让渡”。\n\n即一个大爷再怎么看二次元不爽，也知道收拾精日文化应该是警察和党的事情，他一个小老百姓没资格上去指手画脚（虽然这种人也不少）。\n\n日本就很奇怪了，所有人自觉的维护抽象的集体秩序，即便没有威权者。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 159,
+          "impression_count": 73901,
+          "like_count": 661,
+          "quote_count": 7,
+          "reply_count": 53,
+          "retweet_count": 40
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128393950516097117",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我能明显感觉到，日本和一些亚洲国家对“公共场合”的定义和欧美国家是相反的。\n\n我举个例子，很多人去日本大街上站着玩手机，后面会有人说“别挡路，社区是公共场合，是给所有人的。不是给你的，你不能想站多久站多久。”\n\n但是我本人是长期生活在加拿大的。 https://t.co/Apd1yVCmlj https://t.co/bfIS9RLdSX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "afdian.com/a/KiriakigawaN…",
+                "end": 23,
+                "expanded_url": "https://afdian.com/a/KiriakigawaNozomi",
+                "start": 0,
+                "url": "https://t.co/B6FMQpNXft"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2128617096003350710",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1946,
+          "following_count": 1588,
+          "like_count": 32394,
+          "listed_count": 5,
+          "media_count": 991,
+          "tweet_count": 8937
+        },
+        "url": "https://t.co/B6FMQpNXft",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-22T16:34:03.000Z",
+        "description": "男同性恋，弗萨克帝国留学生｜学徒途径，由占卜家跳转的旅法师｜本体是土豆猫｜「七叶寂照秘密主」坐下最忠诚的星之天使",
+        "id": "1561753484512612353",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2128539377672581350",
+        "name": "茅茅taiiiiii",
+        "pinned_tweet_id": "2115624208231457256",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1561753484512612353/1757178668",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090202101708382208/2SwrHCYr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2653,
+          "following_count": 388,
+          "like_count": 3134,
+          "listed_count": 2,
+          "media_count": 769,
+          "tweet_count": 3931
+        },
+        "url": "",
+        "username": "Moutai_H_Maple",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

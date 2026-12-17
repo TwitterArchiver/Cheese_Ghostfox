@@ -1,0 +1,242 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1620506107306479617",
+    "conversation_id": "2127961976001462782",
+    "created_at": "2026-12-02T03:04:05.000Z",
+    "display_text_range": [
+      0,
+      126
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T04:04:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127961976001462782"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1141928049849425921",
+          "start": 3,
+          "username": "zhangsheng5w"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127961976001462782",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 80
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127653105160310902",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @zhangsheng5w: 只要是稍微深入学过一点数学、物理或者计算机的人，几乎都经历过那个“顿悟时刻”，以前看中文书看得云里雾里，结果一切换到英文原版资料，瞬间就豁然开朗了。这事儿背后其实有两个特别硬核的原因。\n第一个，就是术语的语境损耗。…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1620506107306479617",
+        "conversation_id": "2127961976001462782",
+        "created_at": "2026-12-02T03:04:05.000Z",
+        "display_text_range": [
+          0,
+          126
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T04:04:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127961976001462782"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1141928049849425921",
+              "start": 3,
+              "username": "zhangsheng5w"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127961976001462782",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 80
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127653105160310902",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @zhangsheng5w: 只要是稍微深入学过一点数学、物理或者计算机的人，几乎都经历过那个“顿悟时刻”，以前看中文书看得云里雾里，结果一切换到英文原版资料，瞬间就豁然开朗了。这事儿背后其实有两个特别硬核的原因。\n第一个，就是术语的语境损耗。…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1141928049849425921",
+        "conversation_id": "2127653105160310902",
+        "created_at": "2026-12-01T06:36:44.000Z",
+        "display_text_range": [
+          0,
+          107
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T07:36:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127653105160310902"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/DarkMary1029/s…",
+              "end": 131,
+              "expanded_url": "https://twitter.com/DarkMary1029/status/2127476625755292073",
+              "start": 108,
+              "url": "https://t.co/H74FIcXG9s"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127653105160310902",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "只要是稍微深入学过一点数学、物理或者计算机的人，几乎都经历过那个“顿悟时刻”，以前看中文书看得云里雾里，结果一切换到英文原版资料，瞬间就豁然开朗了。这事儿背后其实有两个特别硬核的原因。\n第一个，就是术语的语境损耗。\n现代科学的绝大多数概念都是在英语语境里长出来的，很多词本身就带着极强的物理直觉，甚至就是生活里的隐喻。你想啊，计算机里的 closure、pointer、thread、callback，还有数学里的 gradient、manifold，在英文里你一看词面大概就能猜出它在干嘛。可一旦翻译成中文，要么变成不知所云的音译，比如把 robust 翻成“鲁棒性”；要么就变成特别抽象、脱离直觉的书面语，更要命的是不同教材译法还不统一。\n所以你读英文的时候，是在直接调用人类最底层的经验去理解概念；可你读中文的时候，大脑得先干一件事，把那股“翻译腔”给反编译一遍。\n\n第二个原因，也是很多人容易忽略的：你觉得英文书“好懂”，很大程度上真不是英语这门语言的功劳，而是教材编写范式的代差。\n我们国内很多经典的理工科教材，深受以前苏联体系的影响，讲究的是“定义、定理、证明”那套极其严密的公理化推导。\n翻开书，上来就给你甩公式，很少耐着性子告诉你当初为什么要发明这玩意儿。\n但英美那些顶尖教材不一样，比如 Gilbert Strang 的线性代数、费曼物理学讲义，还有 CSAPP，它们普遍是“问题驱动、直觉优先”的思路。\n人家先给你讲动机、画图、举反例，把你带进那个场景里，最后再给严格定义。所以你换到英文资料，本质上不是换了门语言，而是同时切换到了全球最顶尖的教学法。\n但是，如果据此就推论说“咱们从基础教育开始，除了语文全科英语教学，中国科技就能指数级崛起”，这个跨度在现实里是完全站不住脚的，甚至可能会适得其反。\n其实都不用猜，非母语国家搞全科英语教学，早就有现成的对照组了。\n你看印度、菲律宾、马来西亚，还有不少非洲国家，人家的中小学和大学，数理化生普遍就是英语教学，直接对接国际教材。结果怎么样呢？\n这种模式确实极大地利好了金字塔尖上那 5% 家庭条件好、从小有语言环境的精英，你看印度确实向硅谷输送了大量的高管和顶尖工程师。\n但对绝大多数普通孩子来说，用一门非母语去啃高度抽象的数理逻辑，构成的其实是双重认知壁垒。\n孩子还没搞懂微积分或者电磁学呢，先被阅读理解给卡死了。这根本不会带来全民科技水平的指数级提升，反而会制造出极其残酷的教育分层。\n反过来，你再看看日本和德国。\n这两个国家在基础教育阶段，那都是坚持全母语教学的，可这丝毫不影响他们成为顶级的科技强国。认知科学里有个基本共识：人类在母语环境下，建立底层逻辑和抽象思维的效率是最高的。\n中文其实一点都不缺乏表达精密逻辑的能力，真正拖后腿的，是落后的教材编写逻辑、僵化的应试导向，还有劣质的翻译生态。\n\n往更深一层说，我们缺的根本不是英语，而是中国从来没有人真正掀起过一场纯粹的“真理运动”，就像现在马斯克等这些人正在推的那种，把“极致求真”、第一性原理和开源透明重新摆回台面上的浪潮。\n 你看西方现代科学和那些顶尖教材背后的底色，是对为什么的极致追问，是为了求真本身而去探索世界。\n但在我们这套体系里，知识往往被异化成了筛选工具、升学敲门砖和实用主义的手段，大家习惯了背结论、认权威，却很少有人发自内心地去质疑、去追问事物最底层的真相。\n没有这种求真的文化底色，哪怕你把教材全换成英文，最后大概率也只是换了一种语言，继续搞应试、背模板和刷题罢了。\n\n更何况，咱们现在已经站在 AI 迈向 RSI（递归自我改进）的临界点上了。把这个变量加进来，全科英语化就更显得刻舟求剑了。\n你想啊，AI 一旦跑通递归自我改进，它自己优化代码、自己做科研、自己迭代认知的速度是指数级的。这直接改变了两件事：\n第一，所谓的“语言壁垒”和“翻译腔”，正在被 AI 暴力抹平。以前你得硬啃英文原版，才能绕过烂翻译和僵化的中文教材；但现在，顶尖的 AI 已经能直接把英文原版里的物理直觉和“问题驱动”的思路，用最地道、最符合你认知习惯的中文，给你掰开了揉碎了讲，相当于给每个孩子配了一个全天候的费曼。在这个节骨眼上，为了解决翻译损耗，去让十几亿孩子在基础教育阶段用外语学数理化，简直就是拿大炮打蚊子，而且打的还是一个正在迅速消失的旧靶子。\n\n第二，在 AI 自己都在飞速自我迭代的时代，靠死记硬背公式、或者靠双语刷题卷出来的那点优势，很快就会归零。未来人类真正稀缺的，不是你用英语读懂一段定义有多快，而是你底层的抽象建模能力、第一性原理思考，以及向 AI 提出好问题、定义新问题的能力。而这套最底层的思维地基，恰恰只有在母语环境下，配合真正求真的土壤，才能建得最牢、最深。\n\n所以我觉得，把“全科英语化”当成解药，不仅把精英科研阶段的需求错配到了大众基础教育阶段，更是拿工业时代的旧地图，在找 AI 时代的新大陆。\n\n更优的解法其实特别清晰：在 K12 阶段，踏踏实实用母语把思维地基打牢，同时彻底革新中文教材的编写逻辑——少点那种莫名其妙的“装深沉”，多点对真理本身的敬畏和好奇，借助 AI 把直觉和推导过程讲透；等到了大学理工科和前沿科研阶段，再果断拥抱英文原版教材、一手论文和英文技术文档，直接接入全球最前沿的 AI 与科研生态。\n\n说到底，对你我这样的个人而言，既然已经跨过了语言门槛，直接看英文原版加上驾驭前沿 AI，绝对是降维打击；但对一个十几亿人口的教育体系来说，在 AI 都要递归自我改进的今天，不去补上求真思维的课，反而想着让所有孩子用外语去学数理化，这个代价，远比我们想象的要沉重得多。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 369,
+          "impression_count": 39708,
+          "like_count": 538,
+          "quote_count": 5,
+          "reply_count": 17,
+          "retweet_count": 80
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127476625755292073",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "只要是稍微深入学过一点数学、物理或者计算机的人，几乎都经历过那个“顿悟时刻”，以前看中文书看得云里雾里，结果一切换到英文原版资料，瞬间就豁然开朗了。这事儿背后其实有两个特别硬核的原因。\n第一个，就是术语的语境损耗。 https://t.co/H74FIcXG9s"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T19:36:01.000Z",
+        "description": "狐狐「霧開川 望」与您同在~ 丨自号「银钥道人」☯Survivalist 工業魔法師 后煉金時代治愈術士 電磁陣法專家 現代應用煉金術學者 電陣輔助設計師 裡世界藝術家丨INTP–T丨非二元 MtX 无证药娘🏳️‍⚧️丨She/Her丨技術加速主義/超友好🥰丨「願愛與健康常伴汝身」丨裡推@HEX_Ghostfox",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 144,
+                "username": "HEX_Ghostfox"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "afdian.com/a/KiriakigawaN…",
+                "end": 23,
+                "expanded_url": "https://afdian.com/a/KiriakigawaNozomi",
+                "start": 0,
+                "url": "https://t.co/B6FMQpNXft"
+              }
+            ]
+          }
+        },
+        "id": "1620506107306479617",
+        "is_identity_verified": true,
+        "location": "-0.15m",
+        "most_recent_tweet_id": "2127961976001462782",
+        "name": "☯️🧬霊狐製作所 公式ツイッター",
+        "pinned_tweet_id": "2096990959309553720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620506107306479617/1753888709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058699765781798912/ImX2UQtX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1944,
+          "following_count": 1586,
+          "like_count": 32095,
+          "listed_count": 5,
+          "media_count": 984,
+          "tweet_count": 8898
+        },
+        "url": "https://t.co/B6FMQpNXft",
+        "username": "Cheese_Ghostfox",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-06-21T04:37:17.000Z",
+        "description": "从粉红到清醒的路上。分享社保、体制与年轻人的真实处境。真诚交流，互相成就",
+        "id": "1141928049849425921",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127960393993662587",
+        "name": "zhangsheng",
+        "pinned_tweet_id": "2124058057420288213",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1141928049849425921/1565432172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2069104588674760705/8shzws79_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4379,
+          "following_count": 1067,
+          "like_count": 13600,
+          "listed_count": 17,
+          "media_count": 779,
+          "tweet_count": 20960
+        },
+        "url": "",
+        "username": "zhangsheng5w",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
